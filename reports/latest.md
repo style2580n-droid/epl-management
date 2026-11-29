@@ -1,6 +1,6 @@
-# ⚽ 유럽 축구 데이터 센터 — 데일리 리포트 2026-11-28
+# ⚽ 유럽 축구 데이터 센터 — 데일리 리포트 2026-11-29
 
-생성(UTC): 2026-11-28 22:15
+생성(UTC): 2026-11-29 11:51
 
 ## 🏆 리그 순위 (상위 4팀)
 
@@ -1578,6 +1578,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | FC 신시내티 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 52.6% |
 | 내슈빌 SC | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 47.4% |
+
+### FC신시내티_내슈빌SC_655474
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| FC 신시내티 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 61.5% |
+| 내슈빌 SC | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 38.5% |
 
 ### FC신시내티_뉴욕레드불스_5049
 
@@ -6891,6 +6898,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 로스앤젤레스 FC | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 58.3% |
 | 세인트루이스 시티 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 41.7% |
+
+### 로스앤젤레스FC_세인트루이스시티_654260
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 로스앤젤레스 FC | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+| 세인트루이스 시티 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
 
 ### 로스앤젤레스FC_스포르팅캔자스시티_5166
 
@@ -20892,6 +20906,13 @@
 | 포틀랜드 팀버스 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
 | FC 댈러스 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
 
+### 포틀랜드팀버스_FC댈러스_654261
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 포틀랜드 팀버스 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 52.4% |
+| FC 댈러스 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 47.6% |
+
 ### 포틀랜드팀버스_LA갤럭시_4986
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -21851,6 +21872,13 @@
 | 필라델피아 유니온 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 35.7% |
 | 뉴잉글랜드 레볼루션 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 64.3% |
 
+### 필라델피아유니온_뉴잉글랜드레볼루션_654259
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 필라델피아 유니온 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+| 뉴잉글랜드 레볼루션 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+
 ### 필라델피아유니온_리얼솔트레이크_5325
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -22540,6 +22568,7 @@
 - **FC신시내티_CF몬트리올_4984**: [heatmap(CF 몬트리올)](viz/FC신시내티_CF몬트리올_4984_CF 몬트리올_heatmap.svg) · [network(CF 몬트리올)](viz/FC신시내티_CF몬트리올_4984_CF 몬트리올_network.svg) · [shotmap(CF 몬트리올)](viz/FC신시내티_CF몬트리올_4984_CF 몬트리올_shotmap.svg) · [heatmap(FC 신시내티)](viz/FC신시내티_CF몬트리올_4984_FC 신시내티_heatmap.svg) · [network(FC 신시내티)](viz/FC신시내티_CF몬트리올_4984_FC 신시내티_network.svg) · [shotmap(FC 신시내티)](viz/FC신시내티_CF몬트리올_4984_FC 신시내티_shotmap.svg)
 - **FC신시내티_DC유나이티드_604411**: [heatmap(DC 유나이티드)](viz/FC신시내티_DC유나이티드_604411_DC 유나이티드_heatmap.svg) · [network(DC 유나이티드)](viz/FC신시내티_DC유나이티드_604411_DC 유나이티드_network.svg) · [shotmap(DC 유나이티드)](viz/FC신시내티_DC유나이티드_604411_DC 유나이티드_shotmap.svg) · [heatmap(FC 신시내티)](viz/FC신시내티_DC유나이티드_604411_FC 신시내티_heatmap.svg) · [network(FC 신시내티)](viz/FC신시내티_DC유나이티드_604411_FC 신시내티_network.svg) · [shotmap(FC 신시내티)](viz/FC신시내티_DC유나이티드_604411_FC 신시내티_shotmap.svg)
 - **FC신시내티_내슈빌SC_5409**: [heatmap(FC 신시내티)](viz/FC신시내티_내슈빌SC_5409_FC 신시내티_heatmap.svg) · [network(FC 신시내티)](viz/FC신시내티_내슈빌SC_5409_FC 신시내티_network.svg) · [shotmap(FC 신시내티)](viz/FC신시내티_내슈빌SC_5409_FC 신시내티_shotmap.svg) · [heatmap(내슈빌 SC)](viz/FC신시내티_내슈빌SC_5409_내슈빌 SC_heatmap.svg) · [network(내슈빌 SC)](viz/FC신시내티_내슈빌SC_5409_내슈빌 SC_network.svg) · [shotmap(내슈빌 SC)](viz/FC신시내티_내슈빌SC_5409_내슈빌 SC_shotmap.svg)
+- **FC신시내티_내슈빌SC_655474**: [heatmap(FC 신시내티)](viz/FC신시내티_내슈빌SC_655474_FC 신시내티_heatmap.svg) · [network(FC 신시내티)](viz/FC신시내티_내슈빌SC_655474_FC 신시내티_network.svg) · [shotmap(FC 신시내티)](viz/FC신시내티_내슈빌SC_655474_FC 신시내티_shotmap.svg) · [heatmap(내슈빌 SC)](viz/FC신시내티_내슈빌SC_655474_내슈빌 SC_heatmap.svg) · [network(내슈빌 SC)](viz/FC신시내티_내슈빌SC_655474_내슈빌 SC_network.svg) · [shotmap(내슈빌 SC)](viz/FC신시내티_내슈빌SC_655474_내슈빌 SC_shotmap.svg)
 - **FC신시내티_뉴욕레드불스_5049**: [heatmap(FC 신시내티)](viz/FC신시내티_뉴욕레드불스_5049_FC 신시내티_heatmap.svg) · [network(FC 신시내티)](viz/FC신시내티_뉴욕레드불스_5049_FC 신시내티_network.svg) · [shotmap(FC 신시내티)](viz/FC신시내티_뉴욕레드불스_5049_FC 신시내티_shotmap.svg) · [heatmap(뉴욕 레드불스)](viz/FC신시내티_뉴욕레드불스_5049_뉴욕 레드불스_heatmap.svg) · [network(뉴욕 레드불스)](viz/FC신시내티_뉴욕레드불스_5049_뉴욕 레드불스_network.svg) · [shotmap(뉴욕 레드불스)](viz/FC신시내티_뉴욕레드불스_5049_뉴욕 레드불스_shotmap.svg)
 - **FC신시내티_뉴욕시티FC_5200**: [heatmap(FC 신시내티)](viz/FC신시내티_뉴욕시티FC_5200_FC 신시내티_heatmap.svg) · [network(FC 신시내티)](viz/FC신시내티_뉴욕시티FC_5200_FC 신시내티_network.svg) · [shotmap(FC 신시내티)](viz/FC신시내티_뉴욕시티FC_5200_FC 신시내티_shotmap.svg) · [heatmap(뉴욕 시티 FC)](viz/FC신시내티_뉴욕시티FC_5200_뉴욕 시티 FC_heatmap.svg) · [network(뉴욕 시티 FC)](viz/FC신시내티_뉴욕시티FC_5200_뉴욕 시티 FC_network.svg) · [shotmap(뉴욕 시티 FC)](viz/FC신시내티_뉴욕시티FC_5200_뉴욕 시티 FC_shotmap.svg)
 - **FC신시내티_뉴잉글랜드레볼루션_5336**: [heatmap(FC 신시내티)](viz/FC신시내티_뉴잉글랜드레볼루션_5336_FC 신시내티_heatmap.svg) · [network(FC 신시내티)](viz/FC신시내티_뉴잉글랜드레볼루션_5336_FC 신시내티_network.svg) · [shotmap(FC 신시내티)](viz/FC신시내티_뉴잉글랜드레볼루션_5336_FC 신시내티_shotmap.svg) · [heatmap(뉴잉글랜드 레볼루션)](viz/FC신시내티_뉴잉글랜드레볼루션_5336_뉴잉글랜드 레볼루션_heatmap.svg) · [network(뉴잉글랜드 레볼루션)](viz/FC신시내티_뉴잉글랜드레볼루션_5336_뉴잉글랜드 레볼루션_network.svg) · [shotmap(뉴잉글랜드 레볼루션)](viz/FC신시내티_뉴잉글랜드레볼루션_5336_뉴잉글랜드 레볼루션_shotmap.svg)
@@ -23299,6 +23328,7 @@
 - **로스앤젤레스FC_산호세어스퀘이크스_5032**: [heatmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_산호세어스퀘이크스_5032_로스앤젤레스 FC_heatmap.svg) · [network(로스앤젤레스 FC)](viz/로스앤젤레스FC_산호세어스퀘이크스_5032_로스앤젤레스 FC_network.svg) · [shotmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_산호세어스퀘이크스_5032_로스앤젤레스 FC_shotmap.svg) · [heatmap(산호세 어스퀘이크스)](viz/로스앤젤레스FC_산호세어스퀘이크스_5032_산호세 어스퀘이크스_heatmap.svg) · [network(산호세 어스퀘이크스)](viz/로스앤젤레스FC_산호세어스퀘이크스_5032_산호세 어스퀘이크스_network.svg) · [shotmap(산호세 어스퀘이크스)](viz/로스앤젤레스FC_산호세어스퀘이크스_5032_산호세 어스퀘이크스_shotmap.svg)
 - **로스앤젤레스FC_샌디에이고FC_5194**: [heatmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_샌디에이고FC_5194_로스앤젤레스 FC_heatmap.svg) · [network(로스앤젤레스 FC)](viz/로스앤젤레스FC_샌디에이고FC_5194_로스앤젤레스 FC_network.svg) · [shotmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_샌디에이고FC_5194_로스앤젤레스 FC_shotmap.svg) · [heatmap(샌디에이고 FC)](viz/로스앤젤레스FC_샌디에이고FC_5194_샌디에이고 FC_heatmap.svg) · [network(샌디에이고 FC)](viz/로스앤젤레스FC_샌디에이고FC_5194_샌디에이고 FC_network.svg) · [shotmap(샌디에이고 FC)](viz/로스앤젤레스FC_샌디에이고FC_5194_샌디에이고 FC_shotmap.svg)
 - **로스앤젤레스FC_세인트루이스시티_4969**: [heatmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_세인트루이스시티_4969_로스앤젤레스 FC_heatmap.svg) · [network(로스앤젤레스 FC)](viz/로스앤젤레스FC_세인트루이스시티_4969_로스앤젤레스 FC_network.svg) · [shotmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_세인트루이스시티_4969_로스앤젤레스 FC_shotmap.svg) · [heatmap(세인트루이스 시티)](viz/로스앤젤레스FC_세인트루이스시티_4969_세인트루이스 시티_heatmap.svg) · [network(세인트루이스 시티)](viz/로스앤젤레스FC_세인트루이스시티_4969_세인트루이스 시티_network.svg) · [shotmap(세인트루이스 시티)](viz/로스앤젤레스FC_세인트루이스시티_4969_세인트루이스 시티_shotmap.svg)
+- **로스앤젤레스FC_세인트루이스시티_654260**: [heatmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_세인트루이스시티_654260_로스앤젤레스 FC_heatmap.svg) · [network(로스앤젤레스 FC)](viz/로스앤젤레스FC_세인트루이스시티_654260_로스앤젤레스 FC_network.svg) · [shotmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_세인트루이스시티_654260_로스앤젤레스 FC_shotmap.svg) · [heatmap(세인트루이스 시티)](viz/로스앤젤레스FC_세인트루이스시티_654260_세인트루이스 시티_heatmap.svg) · [network(세인트루이스 시티)](viz/로스앤젤레스FC_세인트루이스시티_654260_세인트루이스 시티_network.svg) · [shotmap(세인트루이스 시티)](viz/로스앤젤레스FC_세인트루이스시티_654260_세인트루이스 시티_shotmap.svg)
 - **로스앤젤레스FC_스포르팅캔자스시티_5166**: [heatmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_스포르팅캔자스시티_5166_로스앤젤레스 FC_heatmap.svg) · [network(로스앤젤레스 FC)](viz/로스앤젤레스FC_스포르팅캔자스시티_5166_로스앤젤레스 FC_network.svg) · [shotmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_스포르팅캔자스시티_5166_로스앤젤레스 FC_shotmap.svg) · [heatmap(스포르팅 캔자스시티)](viz/로스앤젤레스FC_스포르팅캔자스시티_5166_스포르팅 캔자스시티_heatmap.svg) · [network(스포르팅 캔자스시티)](viz/로스앤젤레스FC_스포르팅캔자스시티_5166_스포르팅 캔자스시티_network.svg) · [shotmap(스포르팅 캔자스시티)](viz/로스앤젤레스FC_스포르팅캔자스시티_5166_스포르팅 캔자스시티_shotmap.svg)
 - **로스앤젤레스FC_시애틀사운더스_5132**: [heatmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_시애틀사운더스_5132_로스앤젤레스 FC_heatmap.svg) · [network(로스앤젤레스 FC)](viz/로스앤젤레스FC_시애틀사운더스_5132_로스앤젤레스 FC_network.svg) · [shotmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_시애틀사운더스_5132_로스앤젤레스 FC_shotmap.svg) · [heatmap(시애틀 사운더스)](viz/로스앤젤레스FC_시애틀사운더스_5132_시애틀 사운더스_heatmap.svg) · [network(시애틀 사운더스)](viz/로스앤젤레스FC_시애틀사운더스_5132_시애틀 사운더스_network.svg) · [shotmap(시애틀 사운더스)](viz/로스앤젤레스FC_시애틀사운더스_5132_시애틀 사운더스_shotmap.svg)
 - **로스앤젤레스FC_오스틴FC_5346**: [heatmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_오스틴FC_5346_로스앤젤레스 FC_heatmap.svg) · [network(로스앤젤레스 FC)](viz/로스앤젤레스FC_오스틴FC_5346_로스앤젤레스 FC_network.svg) · [shotmap(로스앤젤레스 FC)](viz/로스앤젤레스FC_오스틴FC_5346_로스앤젤레스 FC_shotmap.svg) · [heatmap(오스틴 FC)](viz/로스앤젤레스FC_오스틴FC_5346_오스틴 FC_heatmap.svg) · [network(오스틴 FC)](viz/로스앤젤레스FC_오스틴FC_5346_오스틴 FC_network.svg) · [shotmap(오스틴 FC)](viz/로스앤젤레스FC_오스틴FC_5346_오스틴 FC_shotmap.svg)
@@ -25299,6 +25329,7 @@
 - **포츠머스_웨스트햄유나이티드_214171**: [heatmap(웨스트햄 유나이티드)](viz/포츠머스_웨스트햄유나이티드_214171_웨스트햄 유나이티드_heatmap.svg) · [network(웨스트햄 유나이티드)](viz/포츠머스_웨스트햄유나이티드_214171_웨스트햄 유나이티드_network.svg) · [shotmap(웨스트햄 유나이티드)](viz/포츠머스_웨스트햄유나이티드_214171_웨스트햄 유나이티드_shotmap.svg) · [heatmap(포츠머스)](viz/포츠머스_웨스트햄유나이티드_214171_포츠머스_heatmap.svg) · [network(포츠머스)](viz/포츠머스_웨스트햄유나이티드_214171_포츠머스_network.svg) · [shotmap(포츠머스)](viz/포츠머스_웨스트햄유나이티드_214171_포츠머스_shotmap.svg)
 - **포츠머스_카디프시티_214027**: [heatmap(카디프 시티)](viz/포츠머스_카디프시티_214027_카디프 시티_heatmap.svg) · [network(카디프 시티)](viz/포츠머스_카디프시티_214027_카디프 시티_network.svg) · [shotmap(카디프 시티)](viz/포츠머스_카디프시티_214027_카디프 시티_shotmap.svg) · [heatmap(포츠머스)](viz/포츠머스_카디프시티_214027_포츠머스_heatmap.svg) · [network(포츠머스)](viz/포츠머스_카디프시티_214027_포츠머스_network.svg) · [shotmap(포츠머스)](viz/포츠머스_카디프시티_214027_포츠머스_shotmap.svg)
 - **포틀랜드팀버스_FC댈러스_5153**: [heatmap(FC 댈러스)](viz/포틀랜드팀버스_FC댈러스_5153_FC 댈러스_heatmap.svg) · [network(FC 댈러스)](viz/포틀랜드팀버스_FC댈러스_5153_FC 댈러스_network.svg) · [shotmap(FC 댈러스)](viz/포틀랜드팀버스_FC댈러스_5153_FC 댈러스_shotmap.svg) · [heatmap(포틀랜드 팀버스)](viz/포틀랜드팀버스_FC댈러스_5153_포틀랜드 팀버스_heatmap.svg) · [network(포틀랜드 팀버스)](viz/포틀랜드팀버스_FC댈러스_5153_포틀랜드 팀버스_network.svg) · [shotmap(포틀랜드 팀버스)](viz/포틀랜드팀버스_FC댈러스_5153_포틀랜드 팀버스_shotmap.svg)
+- **포틀랜드팀버스_FC댈러스_654261**: [heatmap(FC 댈러스)](viz/포틀랜드팀버스_FC댈러스_654261_FC 댈러스_heatmap.svg) · [network(FC 댈러스)](viz/포틀랜드팀버스_FC댈러스_654261_FC 댈러스_network.svg) · [shotmap(FC 댈러스)](viz/포틀랜드팀버스_FC댈러스_654261_FC 댈러스_shotmap.svg) · [heatmap(포틀랜드 팀버스)](viz/포틀랜드팀버스_FC댈러스_654261_포틀랜드 팀버스_heatmap.svg) · [network(포틀랜드 팀버스)](viz/포틀랜드팀버스_FC댈러스_654261_포틀랜드 팀버스_network.svg) · [shotmap(포틀랜드 팀버스)](viz/포틀랜드팀버스_FC댈러스_654261_포틀랜드 팀버스_shotmap.svg)
 - **포틀랜드팀버스_LA갤럭시_4986**: [heatmap(LA 갤럭시)](viz/포틀랜드팀버스_LA갤럭시_4986_LA 갤럭시_heatmap.svg) · [network(LA 갤럭시)](viz/포틀랜드팀버스_LA갤럭시_4986_LA 갤럭시_network.svg) · [shotmap(LA 갤럭시)](viz/포틀랜드팀버스_LA갤럭시_4986_LA 갤럭시_shotmap.svg) · [heatmap(포틀랜드 팀버스)](viz/포틀랜드팀버스_LA갤럭시_4986_포틀랜드 팀버스_heatmap.svg) · [network(포틀랜드 팀버스)](viz/포틀랜드팀버스_LA갤럭시_4986_포틀랜드 팀버스_network.svg) · [shotmap(포틀랜드 팀버스)](viz/포틀랜드팀버스_LA갤럭시_4986_포틀랜드 팀버스_shotmap.svg)
 - **포틀랜드팀버스_로스앤젤레스FC_5006**: [heatmap(로스앤젤레스 FC)](viz/포틀랜드팀버스_로스앤젤레스FC_5006_로스앤젤레스 FC_heatmap.svg) · [network(로스앤젤레스 FC)](viz/포틀랜드팀버스_로스앤젤레스FC_5006_로스앤젤레스 FC_network.svg) · [shotmap(로스앤젤레스 FC)](viz/포틀랜드팀버스_로스앤젤레스FC_5006_로스앤젤레스 FC_shotmap.svg) · [heatmap(포틀랜드 팀버스)](viz/포틀랜드팀버스_로스앤젤레스FC_5006_포틀랜드 팀버스_heatmap.svg) · [network(포틀랜드 팀버스)](viz/포틀랜드팀버스_로스앤젤레스FC_5006_포틀랜드 팀버스_network.svg) · [shotmap(포틀랜드 팀버스)](viz/포틀랜드팀버스_로스앤젤레스FC_5006_포틀랜드 팀버스_shotmap.svg)
 - **포틀랜드팀버스_리얼솔트레이크_5168**: [heatmap(리얼 솔트레이크)](viz/포틀랜드팀버스_리얼솔트레이크_5168_리얼 솔트레이크_heatmap.svg) · [network(리얼 솔트레이크)](viz/포틀랜드팀버스_리얼솔트레이크_5168_리얼 솔트레이크_network.svg) · [shotmap(리얼 솔트레이크)](viz/포틀랜드팀버스_리얼솔트레이크_5168_리얼 솔트레이크_shotmap.svg) · [heatmap(포틀랜드 팀버스)](viz/포틀랜드팀버스_리얼솔트레이크_5168_포틀랜드 팀버스_heatmap.svg) · [network(포틀랜드 팀버스)](viz/포틀랜드팀버스_리얼솔트레이크_5168_포틀랜드 팀버스_network.svg) · [shotmap(포틀랜드 팀버스)](viz/포틀랜드팀버스_리얼솔트레이크_5168_포틀랜드 팀버스_shotmap.svg)
@@ -25436,6 +25467,7 @@
 - **필라델피아유니온_뉴욕레드불스_5142**: [heatmap(뉴욕 레드불스)](viz/필라델피아유니온_뉴욕레드불스_5142_뉴욕 레드불스_heatmap.svg) · [network(뉴욕 레드불스)](viz/필라델피아유니온_뉴욕레드불스_5142_뉴욕 레드불스_network.svg) · [shotmap(뉴욕 레드불스)](viz/필라델피아유니온_뉴욕레드불스_5142_뉴욕 레드불스_shotmap.svg) · [heatmap(필라델피아 유니온)](viz/필라델피아유니온_뉴욕레드불스_5142_필라델피아 유니온_heatmap.svg) · [network(필라델피아 유니온)](viz/필라델피아유니온_뉴욕레드불스_5142_필라델피아 유니온_network.svg) · [shotmap(필라델피아 유니온)](viz/필라델피아유니온_뉴욕레드불스_5142_필라델피아 유니온_shotmap.svg)
 - **필라델피아유니온_뉴욕시티FC_4940**: [heatmap(뉴욕 시티 FC)](viz/필라델피아유니온_뉴욕시티FC_4940_뉴욕 시티 FC_heatmap.svg) · [network(뉴욕 시티 FC)](viz/필라델피아유니온_뉴욕시티FC_4940_뉴욕 시티 FC_network.svg) · [shotmap(뉴욕 시티 FC)](viz/필라델피아유니온_뉴욕시티FC_4940_뉴욕 시티 FC_shotmap.svg) · [heatmap(필라델피아 유니온)](viz/필라델피아유니온_뉴욕시티FC_4940_필라델피아 유니온_heatmap.svg) · [network(필라델피아 유니온)](viz/필라델피아유니온_뉴욕시티FC_4940_필라델피아 유니온_network.svg) · [shotmap(필라델피아 유니온)](viz/필라델피아유니온_뉴욕시티FC_4940_필라델피아 유니온_shotmap.svg)
 - **필라델피아유니온_뉴잉글랜드레볼루션_5369**: [heatmap(뉴잉글랜드 레볼루션)](viz/필라델피아유니온_뉴잉글랜드레볼루션_5369_뉴잉글랜드 레볼루션_heatmap.svg) · [network(뉴잉글랜드 레볼루션)](viz/필라델피아유니온_뉴잉글랜드레볼루션_5369_뉴잉글랜드 레볼루션_network.svg) · [shotmap(뉴잉글랜드 레볼루션)](viz/필라델피아유니온_뉴잉글랜드레볼루션_5369_뉴잉글랜드 레볼루션_shotmap.svg) · [heatmap(필라델피아 유니온)](viz/필라델피아유니온_뉴잉글랜드레볼루션_5369_필라델피아 유니온_heatmap.svg) · [network(필라델피아 유니온)](viz/필라델피아유니온_뉴잉글랜드레볼루션_5369_필라델피아 유니온_network.svg) · [shotmap(필라델피아 유니온)](viz/필라델피아유니온_뉴잉글랜드레볼루션_5369_필라델피아 유니온_shotmap.svg)
+- **필라델피아유니온_뉴잉글랜드레볼루션_654259**: [heatmap(뉴잉글랜드 레볼루션)](viz/필라델피아유니온_뉴잉글랜드레볼루션_654259_뉴잉글랜드 레볼루션_heatmap.svg) · [network(뉴잉글랜드 레볼루션)](viz/필라델피아유니온_뉴잉글랜드레볼루션_654259_뉴잉글랜드 레볼루션_network.svg) · [shotmap(뉴잉글랜드 레볼루션)](viz/필라델피아유니온_뉴잉글랜드레볼루션_654259_뉴잉글랜드 레볼루션_shotmap.svg) · [heatmap(필라델피아 유니온)](viz/필라델피아유니온_뉴잉글랜드레볼루션_654259_필라델피아 유니온_heatmap.svg) · [network(필라델피아 유니온)](viz/필라델피아유니온_뉴잉글랜드레볼루션_654259_필라델피아 유니온_network.svg) · [shotmap(필라델피아 유니온)](viz/필라델피아유니온_뉴잉글랜드레볼루션_654259_필라델피아 유니온_shotmap.svg)
 - **필라델피아유니온_리얼솔트레이크_5325**: [heatmap(리얼 솔트레이크)](viz/필라델피아유니온_리얼솔트레이크_5325_리얼 솔트레이크_heatmap.svg) · [network(리얼 솔트레이크)](viz/필라델피아유니온_리얼솔트레이크_5325_리얼 솔트레이크_network.svg) · [shotmap(리얼 솔트레이크)](viz/필라델피아유니온_리얼솔트레이크_5325_리얼 솔트레이크_shotmap.svg) · [heatmap(필라델피아 유니온)](viz/필라델피아유니온_리얼솔트레이크_5325_필라델피아 유니온_heatmap.svg) · [network(필라델피아 유니온)](viz/필라델피아유니온_리얼솔트레이크_5325_필라델피아 유니온_network.svg) · [shotmap(필라델피아 유니온)](viz/필라델피아유니온_리얼솔트레이크_5325_필라델피아 유니온_shotmap.svg)
 - **필라델피아유니온_산호세어스퀘이크스_4947**: [heatmap(산호세 어스퀘이크스)](viz/필라델피아유니온_산호세어스퀘이크스_4947_산호세 어스퀘이크스_heatmap.svg) · [network(산호세 어스퀘이크스)](viz/필라델피아유니온_산호세어스퀘이크스_4947_산호세 어스퀘이크스_network.svg) · [shotmap(산호세 어스퀘이크스)](viz/필라델피아유니온_산호세어스퀘이크스_4947_산호세 어스퀘이크스_shotmap.svg) · [heatmap(필라델피아 유니온)](viz/필라델피아유니온_산호세어스퀘이크스_4947_필라델피아 유니온_heatmap.svg) · [network(필라델피아 유니온)](viz/필라델피아유니온_산호세어스퀘이크스_4947_필라델피아 유니온_network.svg) · [shotmap(필라델피아 유니온)](viz/필라델피아유니온_산호세어스퀘이크스_4947_필라델피아 유니온_shotmap.svg)
 - **필라델피아유니온_샬럿FC_5349**: [heatmap(샬럿 FC)](viz/필라델피아유니온_샬럿FC_5349_샬럿 FC_heatmap.svg) · [network(샬럿 FC)](viz/필라델피아유니온_샬럿FC_5349_샬럿 FC_network.svg) · [shotmap(샬럿 FC)](viz/필라델피아유니온_샬럿FC_5349_샬럿 FC_shotmap.svg) · [heatmap(필라델피아 유니온)](viz/필라델피아유니온_샬럿FC_5349_필라델피아 유니온_heatmap.svg) · [network(필라델피아 유니온)](viz/필라델피아유니온_샬럿FC_5349_필라델피아 유니온_network.svg) · [shotmap(필라델피아 유니온)](viz/필라델피아유니온_샬럿FC_5349_필라델피아 유니온_shotmap.svg)

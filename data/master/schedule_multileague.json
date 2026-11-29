@@ -27246,7 +27246,7 @@
    "home": "리얼 솔트레이크",
    "away": "밴쿠버 화이트캡스",
    "date": "2026-11-28",
-   "time": "12:00",
+   "time": "12:15",
    "id": 655446,
    "friendly": false,
    "homeGoals": 0,
@@ -27278,7 +27278,9 @@
    "date": "2026-11-29",
    "time": "06:30",
    "id": 654259,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "home": "FC 신시내티",
@@ -27286,7 +27288,9 @@
    "date": "2026-11-29",
    "time": "08:30",
    "id": 655474,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 1,
+   "awayGoals": 0
   },
   {
    "home": "로스앤젤레스 FC",
@@ -27294,7 +27298,9 @@
    "date": "2026-11-29",
    "time": "10:30",
    "id": 654260,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 4,
+   "awayGoals": 1
   },
   {
    "home": "포틀랜드 팀버스",
@@ -27302,6 +27308,16 @@
    "date": "2026-11-29",
    "time": "12:45",
    "id": 654261,
+   "friendly": false,
+   "homeGoals": 2,
+   "awayGoals": 2
+  },
+  {
+   "home": "산호세 어스퀘이크스",
+   "away": "휴스턴 다이나모",
+   "date": "2026-12-03",
+   "time": "12:00",
+   "id": 656545,
    "friendly": false
   }
  ]
