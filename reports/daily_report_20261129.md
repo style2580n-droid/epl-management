@@ -1,6 +1,6 @@
 # ⚽ 유럽 축구 데이터 센터 — 데일리 리포트 2026-11-29
 
-생성(UTC): 2026-11-29 11:51
+생성(UTC): 2026-11-29 22:15
 
 ## 🏆 리그 순위 (상위 4팀)
 
@@ -172,6 +172,13 @@
 | AC밀란 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 52.2% |
 | 프로시노네 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 47.8% |
 
+### ADO덴하흐_FC위트레흐트_210916
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| ADO 덴하흐 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 41.7% |
+| FC 위트레흐트 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 58.3% |
+
 ### ADO덴하흐_FC흐로닝언_210813
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -256,6 +263,13 @@
 | AJ 오세르 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
 | 앙제SCO | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
 
+### AJ오세르_올랭피크마르세유_210537
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| AJ 오세르 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 56.2% |
+| 올랭피크 마르세유 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 43.8% |
+
 ### AJ오세르_파리FC_210519
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -283,6 +297,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | ASV Eppelheim | 0 | 0 | 0 | 0 | 0 | 0 | - | - | - |
 | SV Sandhausen | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | - |
+
+### AS로마_몬차_210177
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| AS로마 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 61.1% |
+| 몬차 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 38.9% |
 
 ### AS로마_사수올로_210157
 
@@ -2300,6 +2321,13 @@
 | IK 스타트 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 35.3% |
 | 비킹 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 64.7% |
 
+### IK스타트_사르프스보르그08_207126
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| IK 스타트 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+| 사르프스보르그 08 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+
 ### IK스타트_산네피오르_207417
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -2944,6 +2972,13 @@
 | Montpellier | 0 | 0 | 0 | 0 | 0 | 0 | - | - | - |
 | Le Puy-en-Velay | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | - |
 
+### N.E.C.네이메헌_FC트벤테_210921
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| N.E.C. 네이메헌 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+| FC 트벤테 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+
 ### N.E.C.네이메헌_FC흐로닝언_210885
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -3125,6 +3160,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | PEC 즈볼레 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 47.1% |
 | ADO 덴하흐 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 52.9% |
+
+### PEC즈볼레_AZ알크마르_210922
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| PEC 즈볼레 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 53.3% |
+| AZ 알크마르 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 46.7% |
 
 ### PEC즈볼레_N.E.C.네이메헌_210829
 
@@ -3707,6 +3749,13 @@
 | SC 파더보른07 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 46.7% |
 | 함부르크SV | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 53.3% |
 
+### SC프라이부르크_RB라이프치히_213762
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| SC 프라이부르크 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 38.9% |
+| RB 라이프치히 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 61.1% |
+
 ### SC프라이부르크_바이에른뮌헨_213727
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -4126,6 +4175,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | São Paulo | 0 | 0 | 0 | 0 | 0 | 0 | - | - | - |
 | Athletico | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | - |
+
+### TSG호펜하임_FC아우크스부르크_213765
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| TSG 호펜하임 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 38.9% |
+| FC 아우크스부르크 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 61.1% |
 
 ### TSG호펜하임_VfB슈투트가르트_213694
 
@@ -6353,6 +6409,13 @@
 | 데포르티보 라코루냐 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 46.7% |
 | 레알 베티스 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 53.3% |
 
+### 데포르티보라코루냐_바르셀로나_213651
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 데포르티보 라코루냐 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 40.0% |
+| 바르셀로나 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 60.0% |
+
 ### 데포르티보라코루냐_발렌시아_213542
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -6716,6 +6779,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 레알 소시에다드 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 47.1% |
 | 레반테 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 52.9% |
+
+### 레알소시에다드_세비야_215658
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 레알 소시에다드 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 36.4% |
+| 세비야 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 63.6% |
 
 ### 레알소시에다드_셀타비고_213579
 
@@ -10014,6 +10084,13 @@
 | 발렌시아 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
 | 아틀레틱 빌바오 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
 
+### 발렌시아_오사수나_215659
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 발렌시아 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+| 오사수나 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+
 ### 밴쿠버화이트캡스_DC유나이티드_5316
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -10468,6 +10545,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 보루시아 도르트문트 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 55.6% |
 | SV 엘버스베르크 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 44.4% |
+
+### 보루시아도르트문트_바이어레버쿠젠_213760
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 보루시아 도르트문트 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 53.3% |
+| 바이어 레버쿠젠 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 46.7% |
 
 ### 보루시아도르트문트_베르더브레멘_213707
 
@@ -11239,6 +11323,13 @@
 | 브라이튼 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | - |
 | 뉴캐슬 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | - |
 
+### 브라이튼_뉴캐슬_209646
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 브라이튼 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+| 뉴캐슬 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+
 ### 브라이튼_뉴캐슬_306998
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -11812,6 +11903,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 브란 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 46.2% |
 | 산네피오르 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 53.8% |
+
+### 브란_크리스티안순_207129
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 브란 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 46.7% |
+| 크리스티안순 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 53.3% |
 
 ### 브란_트롬쇠_206916
 
@@ -12597,6 +12695,13 @@
 | 비킹 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 59.1% |
 | 몰데 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 40.9% |
 
+### 비킹_발레렝가_207131
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 비킹 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 59.1% |
+| 발레렝가 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 40.9% |
+
 ### 비킹_보되글림트_206930
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -12800,6 +12905,13 @@
 | 사수올로 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 41.2% |
 | AC밀란 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 58.8% |
 
+### 사수올로_나폴리_210183
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 사수올로 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+| 나폴리 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+
 ### 사수올로_라치오_210144
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -12974,6 +13086,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 산네피오르 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 53.3% |
 | 크리스티안순 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 46.7% |
+
+### 산네피오르_트롬쇠_207130
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 산네피오르 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 53.8% |
+| 트롬쇠 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 46.2% |
 
 ### 산네피오르_프레드릭스타_206986
 
@@ -13521,6 +13640,13 @@
 | 선덜랜드 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 63.6% |
 | 크리스탈 팰리스 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 36.4% |
 
+### 선덜랜드_토트넘_209654
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 선덜랜드 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 47.1% |
+| 토트넘 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 52.9% |
+
 ### 선덜랜드_토트넘_322
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -13745,6 +13871,13 @@
 | 셀타 비고 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
 | 말라가 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
 
+### 셀타비고_비야레알_213650
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 셀타 비고 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 33.3% |
+| 비야레알 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 66.7% |
+
 ### 셀타비고_아틀레틱빌바오_213540
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -13884,6 +14017,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 스완지 시티 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 41.7% |
 | 웨스트햄 유나이티드 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 58.3% |
+
+### 스완지시티_카디프시티_214186
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 스완지 시티 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 76.9% |
+| 카디프 시티 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 23.1% |
 
 ### 스타드렌_AJ오세르_210489
 
@@ -14584,6 +14724,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 아스날 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | - |
 | 맨체스터 시티 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | - |
+
+### 아스날_맨체스터시티_209645
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 아스날 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 57.1% |
+| 맨체스터 시티 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 42.9% |
 
 ### 아스날_맨체스터시티_306890
 
@@ -16090,6 +16237,13 @@
 | 에버튼 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | - |
 | 리버풀 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | - |
 
+### 에버튼_리버풀_209648
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 에버튼 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 57.1% |
+| 리버풀 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 42.9% |
+
 ### 에버튼_리버풀_306801
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -17000,6 +17154,13 @@
 | 올랭피크 리옹 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 55.0% |
 | AJ 오세르 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 45.0% |
 
+### 올랭피크리옹_AS모나코_210541
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 올랭피크 리옹 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+| AS 모나코 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+
 ### 올랭피크리옹_OGC니스_210496
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -17314,6 +17475,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 우디네세 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 60.0% |
 | 코모 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 40.0% |
+
+### 우디네세_피오렌티나_210185
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 우디네세 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 46.2% |
+| 피오렌티나 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 53.8% |
 
 ### 울버햄튼원더러스_더비카운티_214173
 
@@ -18764,6 +18932,13 @@
 | 코모 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 56.2% |
 | 사수올로 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 43.8% |
 
+### 코모_유벤투스_210179
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 코모 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 62.5% |
+| 유벤투스 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 37.5% |
+
 ### 코모_칼리아리_210170
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -19617,6 +19792,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 크리스탈 팰리스 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | - |
 | 풀럼 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | - |
+
+### 크리스탈팰리스_헐시티_209647
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 크리스탈 팰리스 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 40.0% |
+| 헐 시티 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 60.0% |
 
 ### 크리스티안순_IK스타트_207023
 
@@ -20521,6 +20703,13 @@
 | 툴루즈 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 53.8% |
 | 릴OSC | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 46.2% |
 
+### 툴루즈_스타드렌_210544
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 툴루즈 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 47.4% |
+| 스타드 렌 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 52.6% |
+
 ### 툴루즈_올랭피크리옹_210444
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -20773,6 +20962,13 @@
 | 페예노르트 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 63.2% |
 | FC 위트레흐트 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 36.8% |
 
+### 페예노르트_아약스_210919
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 페예노르트 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 46.2% |
+| 아약스 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 53.8% |
+
 ### 페예노르트_엑셀시오르로테르담_210911
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -20814,6 +21010,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 포르투나 시타르드 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
 | SC 캄뷔르 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+
+### 포르투나시타르드_sc헤렌베인_210920
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 포르투나 시타르드 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 41.7% |
+| sc 헤렌베인 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 58.3% |
 
 ### 포르투나시타르드_아약스_210847
 
@@ -21235,6 +21438,13 @@
 | 풀럼 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | - |
 | 본머스 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | - |
 
+### 풀럼_본머스_209649
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 풀럼 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 36.4% |
+| 본머스 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 63.6% |
+
 ### 풀럼_본머스_306835
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -21647,6 +21857,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 프레드릭스타 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 58.3% |
 | 산네피오르 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 41.7% |
+
+### 프레드릭스타_올레순_207125
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 프레드릭스타 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 36.8% |
+| 올레순 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 63.2% |
 
 ### 프레드릭스타_크리스티안순_207046
 
@@ -22367,6 +22584,7 @@
 - **AC밀란_아탈란타_210117**: [heatmap(AC밀란)](viz/AC밀란_아탈란타_210117_AC밀란_heatmap.svg) · [network(AC밀란)](viz/AC밀란_아탈란타_210117_AC밀란_network.svg) · [shotmap(AC밀란)](viz/AC밀란_아탈란타_210117_AC밀란_shotmap.svg) · [heatmap(아탈란타)](viz/AC밀란_아탈란타_210117_아탈란타_heatmap.svg) · [network(아탈란타)](viz/AC밀란_아탈란타_210117_아탈란타_network.svg) · [shotmap(아탈란타)](viz/AC밀란_아탈란타_210117_아탈란타_shotmap.svg)
 - **AC밀란_인테르_210147**: [heatmap(AC밀란)](viz/AC밀란_인테르_210147_AC밀란_heatmap.svg) · [network(AC밀란)](viz/AC밀란_인테르_210147_AC밀란_network.svg) · [shotmap(AC밀란)](viz/AC밀란_인테르_210147_AC밀란_shotmap.svg) · [heatmap(인테르)](viz/AC밀란_인테르_210147_인테르_heatmap.svg) · [network(인테르)](viz/AC밀란_인테르_210147_인테르_network.svg) · [shotmap(인테르)](viz/AC밀란_인테르_210147_인테르_shotmap.svg)
 - **AC밀란_프로시노네_210167**: [heatmap(AC밀란)](viz/AC밀란_프로시노네_210167_AC밀란_heatmap.svg) · [network(AC밀란)](viz/AC밀란_프로시노네_210167_AC밀란_network.svg) · [shotmap(AC밀란)](viz/AC밀란_프로시노네_210167_AC밀란_shotmap.svg) · [heatmap(프로시노네)](viz/AC밀란_프로시노네_210167_프로시노네_heatmap.svg) · [network(프로시노네)](viz/AC밀란_프로시노네_210167_프로시노네_network.svg) · [shotmap(프로시노네)](viz/AC밀란_프로시노네_210167_프로시노네_shotmap.svg)
+- **ADO덴하흐_FC위트레흐트_210916**: [heatmap(ADO 덴하흐)](viz/ADO덴하흐_FC위트레흐트_210916_ADO 덴하흐_heatmap.svg) · [network(ADO 덴하흐)](viz/ADO덴하흐_FC위트레흐트_210916_ADO 덴하흐_network.svg) · [shotmap(ADO 덴하흐)](viz/ADO덴하흐_FC위트레흐트_210916_ADO 덴하흐_shotmap.svg) · [heatmap(FC 위트레흐트)](viz/ADO덴하흐_FC위트레흐트_210916_FC 위트레흐트_heatmap.svg) · [network(FC 위트레흐트)](viz/ADO덴하흐_FC위트레흐트_210916_FC 위트레흐트_network.svg) · [shotmap(FC 위트레흐트)](viz/ADO덴하흐_FC위트레흐트_210916_FC 위트레흐트_shotmap.svg)
 - **ADO덴하흐_FC흐로닝언_210813**: [heatmap(ADO 덴하흐)](viz/ADO덴하흐_FC흐로닝언_210813_ADO 덴하흐_heatmap.svg) · [network(ADO 덴하흐)](viz/ADO덴하흐_FC흐로닝언_210813_ADO 덴하흐_network.svg) · [shotmap(ADO 덴하흐)](viz/ADO덴하흐_FC흐로닝언_210813_ADO 덴하흐_shotmap.svg) · [heatmap(FC 흐로닝언)](viz/ADO덴하흐_FC흐로닝언_210813_FC 흐로닝언_heatmap.svg) · [network(FC 흐로닝언)](viz/ADO덴하흐_FC흐로닝언_210813_FC 흐로닝언_network.svg) · [shotmap(FC 흐로닝언)](viz/ADO덴하흐_FC흐로닝언_210813_FC 흐로닝언_shotmap.svg)
 - **ADO덴하흐_PSV에인트호번_210872**: [heatmap(ADO 덴하흐)](viz/ADO덴하흐_PSV에인트호번_210872_ADO 덴하흐_heatmap.svg) · [network(ADO 덴하흐)](viz/ADO덴하흐_PSV에인트호번_210872_ADO 덴하흐_network.svg) · [shotmap(ADO 덴하흐)](viz/ADO덴하흐_PSV에인트호번_210872_ADO 덴하흐_shotmap.svg) · [heatmap(PSV 에인트호번)](viz/ADO덴하흐_PSV에인트호번_210872_PSV 에인트호번_heatmap.svg) · [network(PSV 에인트호번)](viz/ADO덴하흐_PSV에인트호번_210872_PSV 에인트호번_network.svg) · [shotmap(PSV 에인트호번)](viz/ADO덴하흐_PSV에인트호번_210872_PSV 에인트호번_shotmap.svg)
 - **ADO덴하흐_SC캄뷔르_210854**: [heatmap(ADO 덴하흐)](viz/ADO덴하흐_SC캄뷔르_210854_ADO 덴하흐_heatmap.svg) · [network(ADO 덴하흐)](viz/ADO덴하흐_SC캄뷔르_210854_ADO 덴하흐_network.svg) · [shotmap(ADO 덴하흐)](viz/ADO덴하흐_SC캄뷔르_210854_ADO 덴하흐_shotmap.svg) · [heatmap(SC 캄뷔르)](viz/ADO덴하흐_SC캄뷔르_210854_SC 캄뷔르_heatmap.svg) · [network(SC 캄뷔르)](viz/ADO덴하흐_SC캄뷔르_210854_SC 캄뷔르_network.svg) · [shotmap(SC 캄뷔르)](viz/ADO덴하흐_SC캄뷔르_210854_SC 캄뷔르_shotmap.svg)
@@ -22379,10 +22597,12 @@
 - **AJ오세르_르망FC_210502**: [heatmap(AJ 오세르)](viz/AJ오세르_르망FC_210502_AJ 오세르_heatmap.svg) · [network(AJ 오세르)](viz/AJ오세르_르망FC_210502_AJ 오세르_network.svg) · [shotmap(AJ 오세르)](viz/AJ오세르_르망FC_210502_AJ 오세르_shotmap.svg) · [heatmap(르망FC)](viz/AJ오세르_르망FC_210502_르망FC_heatmap.svg) · [network(르망FC)](viz/AJ오세르_르망FC_210502_르망FC_network.svg) · [shotmap(르망FC)](viz/AJ오세르_르망FC_210502_르망FC_shotmap.svg)
 - **AJ오세르_스타드브레스투아29_210475**: [heatmap(AJ 오세르)](viz/AJ오세르_스타드브레스투아29_210475_AJ 오세르_heatmap.svg) · [network(AJ 오세르)](viz/AJ오세르_스타드브레스투아29_210475_AJ 오세르_network.svg) · [shotmap(AJ 오세르)](viz/AJ오세르_스타드브레스투아29_210475_AJ 오세르_shotmap.svg) · [heatmap(스타드 브레스투아29)](viz/AJ오세르_스타드브레스투아29_210475_스타드 브레스투아29_heatmap.svg) · [network(스타드 브레스투아29)](viz/AJ오세르_스타드브레스투아29_210475_스타드 브레스투아29_network.svg) · [shotmap(스타드 브레스투아29)](viz/AJ오세르_스타드브레스투아29_210475_스타드 브레스투아29_shotmap.svg)
 - **AJ오세르_앙제SCO_210447**: [heatmap(AJ 오세르)](viz/AJ오세르_앙제SCO_210447_AJ 오세르_heatmap.svg) · [network(AJ 오세르)](viz/AJ오세르_앙제SCO_210447_AJ 오세르_network.svg) · [shotmap(AJ 오세르)](viz/AJ오세르_앙제SCO_210447_AJ 오세르_shotmap.svg) · [heatmap(앙제SCO)](viz/AJ오세르_앙제SCO_210447_앙제SCO_heatmap.svg) · [network(앙제SCO)](viz/AJ오세르_앙제SCO_210447_앙제SCO_network.svg) · [shotmap(앙제SCO)](viz/AJ오세르_앙제SCO_210447_앙제SCO_shotmap.svg)
+- **AJ오세르_올랭피크마르세유_210537**: [heatmap(AJ 오세르)](viz/AJ오세르_올랭피크마르세유_210537_AJ 오세르_heatmap.svg) · [network(AJ 오세르)](viz/AJ오세르_올랭피크마르세유_210537_AJ 오세르_network.svg) · [shotmap(AJ 오세르)](viz/AJ오세르_올랭피크마르세유_210537_AJ 오세르_shotmap.svg) · [heatmap(올랭피크 마르세유)](viz/AJ오세르_올랭피크마르세유_210537_올랭피크 마르세유_heatmap.svg) · [network(올랭피크 마르세유)](viz/AJ오세르_올랭피크마르세유_210537_올랭피크 마르세유_network.svg) · [shotmap(올랭피크 마르세유)](viz/AJ오세르_올랭피크마르세유_210537_올랭피크 마르세유_shotmap.svg)
 - **AJ오세르_파리FC_210519**: [heatmap(AJ 오세르)](viz/AJ오세르_파리FC_210519_AJ 오세르_heatmap.svg) · [network(AJ 오세르)](viz/AJ오세르_파리FC_210519_AJ 오세르_network.svg) · [shotmap(AJ 오세르)](viz/AJ오세르_파리FC_210519_AJ 오세르_shotmap.svg) · [heatmap(파리 FC)](viz/AJ오세르_파리FC_210519_파리 FC_heatmap.svg) · [network(파리 FC)](viz/AJ오세르_파리FC_210519_파리 FC_network.svg) · [shotmap(파리 FC)](viz/AJ오세르_파리FC_210519_파리 FC_shotmap.svg)
 - **ASCannes_ASRoma_219423**: [heatmap(AS Cannes)](viz/ASCannes_ASRoma_219423_AS Cannes_heatmap.svg) · [network(AS Cannes)](viz/ASCannes_ASRoma_219423_AS Cannes_network.svg) · [shotmap(AS Cannes)](viz/ASCannes_ASRoma_219423_AS Cannes_shotmap.svg) · [heatmap(AS Roma)](viz/ASCannes_ASRoma_219423_AS Roma_heatmap.svg) · [network(AS Roma)](viz/ASCannes_ASRoma_219423_AS Roma_network.svg) · [shotmap(AS Roma)](viz/ASCannes_ASRoma_219423_AS Roma_shotmap.svg)
 - **ASMonaco_ASSaintPriest_219000**: [heatmap(AS Monaco)](viz/ASMonaco_ASSaintPriest_219000_AS Monaco_heatmap.svg) · [network(AS Monaco)](viz/ASMonaco_ASSaintPriest_219000_AS Monaco_network.svg) · [shotmap(AS Monaco)](viz/ASMonaco_ASSaintPriest_219000_AS Monaco_shotmap.svg) · [heatmap(AS Saint Priest)](viz/ASMonaco_ASSaintPriest_219000_AS Saint Priest_heatmap.svg) · [network(AS Saint Priest)](viz/ASMonaco_ASSaintPriest_219000_AS Saint Priest_network.svg) · [shotmap(AS Saint Priest)](viz/ASMonaco_ASSaintPriest_219000_AS Saint Priest_shotmap.svg)
 - **ASVEppelheim_SVSandhausen_220463**: [heatmap(ASV Eppelheim)](viz/ASVEppelheim_SVSandhausen_220463_ASV Eppelheim_heatmap.svg) · [network(ASV Eppelheim)](viz/ASVEppelheim_SVSandhausen_220463_ASV Eppelheim_network.svg) · [shotmap(ASV Eppelheim)](viz/ASVEppelheim_SVSandhausen_220463_ASV Eppelheim_shotmap.svg) · [heatmap(SV Sandhausen)](viz/ASVEppelheim_SVSandhausen_220463_SV Sandhausen_heatmap.svg) · [network(SV Sandhausen)](viz/ASVEppelheim_SVSandhausen_220463_SV Sandhausen_network.svg) · [shotmap(SV Sandhausen)](viz/ASVEppelheim_SVSandhausen_220463_SV Sandhausen_shotmap.svg)
+- **AS로마_몬차_210177**: [heatmap(AS로마)](viz/AS로마_몬차_210177_AS로마_heatmap.svg) · [network(AS로마)](viz/AS로마_몬차_210177_AS로마_network.svg) · [shotmap(AS로마)](viz/AS로마_몬차_210177_AS로마_shotmap.svg) · [heatmap(몬차)](viz/AS로마_몬차_210177_몬차_heatmap.svg) · [network(몬차)](viz/AS로마_몬차_210177_몬차_network.svg) · [shotmap(몬차)](viz/AS로마_몬차_210177_몬차_shotmap.svg)
 - **AS로마_사수올로_210157**: [heatmap(AS로마)](viz/AS로마_사수올로_210157_AS로마_heatmap.svg) · [network(AS로마)](viz/AS로마_사수올로_210157_AS로마_network.svg) · [shotmap(AS로마)](viz/AS로마_사수올로_210157_AS로마_shotmap.svg) · [heatmap(사수올로)](viz/AS로마_사수올로_210157_사수올로_heatmap.svg) · [network(사수올로)](viz/AS로마_사수올로_210157_사수올로_network.svg) · [shotmap(사수올로)](viz/AS로마_사수올로_210157_사수올로_shotmap.svg)
 - **AS로마_아탈란타_210077**: [heatmap(AS로마)](viz/AS로마_아탈란타_210077_AS로마_heatmap.svg) · [network(AS로마)](viz/AS로마_아탈란타_210077_AS로마_network.svg) · [shotmap(AS로마)](viz/AS로마_아탈란타_210077_AS로마_shotmap.svg) · [heatmap(아탈란타)](viz/AS로마_아탈란타_210077_아탈란타_heatmap.svg) · [network(아탈란타)](viz/AS로마_아탈란타_210077_아탈란타_network.svg) · [shotmap(아탈란타)](viz/AS로마_아탈란타_210077_아탈란타_shotmap.svg)
 - **AS로마_인테르_210098**: [heatmap(AS로마)](viz/AS로마_인테르_210098_AS로마_heatmap.svg) · [network(AS로마)](viz/AS로마_인테르_210098_AS로마_network.svg) · [shotmap(AS로마)](viz/AS로마_인테르_210098_AS로마_shotmap.svg) · [heatmap(인테르)](viz/AS로마_인테르_210098_인테르_heatmap.svg) · [network(인테르)](viz/AS로마_인테르_210098_인테르_network.svg) · [shotmap(인테르)](viz/AS로마_인테르_210098_인테르_shotmap.svg)
@@ -22671,6 +22891,7 @@
 - **IK스타트_보되글림트_206969**: [heatmap(IK 스타트)](viz/IK스타트_보되글림트_206969_IK 스타트_heatmap.svg) · [network(IK 스타트)](viz/IK스타트_보되글림트_206969_IK 스타트_network.svg) · [shotmap(IK 스타트)](viz/IK스타트_보되글림트_206969_IK 스타트_shotmap.svg) · [heatmap(보되글림트)](viz/IK스타트_보되글림트_206969_보되글림트_heatmap.svg) · [network(보되글림트)](viz/IK스타트_보되글림트_206969_보되글림트_network.svg) · [shotmap(보되글림트)](viz/IK스타트_보되글림트_206969_보되글림트_shotmap.svg)
 - **IK스타트_브란_207071**: [heatmap(IK 스타트)](viz/IK스타트_브란_207071_IK 스타트_heatmap.svg) · [network(IK 스타트)](viz/IK스타트_브란_207071_IK 스타트_network.svg) · [shotmap(IK 스타트)](viz/IK스타트_브란_207071_IK 스타트_shotmap.svg) · [heatmap(브란)](viz/IK스타트_브란_207071_브란_heatmap.svg) · [network(브란)](viz/IK스타트_브란_207071_브란_network.svg) · [shotmap(브란)](viz/IK스타트_브란_207071_브란_shotmap.svg)
 - **IK스타트_비킹_207031**: [heatmap(IK 스타트)](viz/IK스타트_비킹_207031_IK 스타트_heatmap.svg) · [network(IK 스타트)](viz/IK스타트_비킹_207031_IK 스타트_network.svg) · [shotmap(IK 스타트)](viz/IK스타트_비킹_207031_IK 스타트_shotmap.svg) · [heatmap(비킹)](viz/IK스타트_비킹_207031_비킹_heatmap.svg) · [network(비킹)](viz/IK스타트_비킹_207031_비킹_network.svg) · [shotmap(비킹)](viz/IK스타트_비킹_207031_비킹_shotmap.svg)
+- **IK스타트_사르프스보르그08_207126**: [heatmap(IK 스타트)](viz/IK스타트_사르프스보르그08_207126_IK 스타트_heatmap.svg) · [network(IK 스타트)](viz/IK스타트_사르프스보르그08_207126_IK 스타트_network.svg) · [shotmap(IK 스타트)](viz/IK스타트_사르프스보르그08_207126_IK 스타트_shotmap.svg) · [heatmap(사르프스보르그 08)](viz/IK스타트_사르프스보르그08_207126_사르프스보르그 08_heatmap.svg) · [network(사르프스보르그 08)](viz/IK스타트_사르프스보르그08_207126_사르프스보르그 08_network.svg) · [shotmap(사르프스보르그 08)](viz/IK스타트_사르프스보르그08_207126_사르프스보르그 08_shotmap.svg)
 - **IK스타트_산네피오르_207417**: [heatmap(IK 스타트)](viz/IK스타트_산네피오르_207417_IK 스타트_heatmap.svg) · [network(IK 스타트)](viz/IK스타트_산네피오르_207417_IK 스타트_network.svg) · [shotmap(IK 스타트)](viz/IK스타트_산네피오르_207417_IK 스타트_shotmap.svg) · [heatmap(산네피오르)](viz/IK스타트_산네피오르_207417_산네피오르_heatmap.svg) · [network(산네피오르)](viz/IK스타트_산네피오르_207417_산네피오르_network.svg) · [shotmap(산네피오르)](viz/IK스타트_산네피오르_207417_산네피오르_shotmap.svg)
 - **IK스타트_올레순_206910**: [heatmap(IK 스타트)](viz/IK스타트_올레순_206910_IK 스타트_heatmap.svg) · [network(IK 스타트)](viz/IK스타트_올레순_206910_IK 스타트_network.svg) · [shotmap(IK 스타트)](viz/IK스타트_올레순_206910_IK 스타트_shotmap.svg) · [heatmap(올레순)](viz/IK스타트_올레순_206910_올레순_heatmap.svg) · [network(올레순)](viz/IK스타트_올레순_206910_올레순_network.svg) · [shotmap(올레순)](viz/IK스타트_올레순_206910_올레순_shotmap.svg)
 - **IK스타트_트롬쇠_206956**: [heatmap(IK 스타트)](viz/IK스타트_트롬쇠_206956_IK 스타트_heatmap.svg) · [network(IK 스타트)](viz/IK스타트_트롬쇠_206956_IK 스타트_network.svg) · [shotmap(IK 스타트)](viz/IK스타트_트롬쇠_206956_IK 스타트_shotmap.svg) · [heatmap(트롬쇠)](viz/IK스타트_트롬쇠_206956_트롬쇠_heatmap.svg) · [network(트롬쇠)](viz/IK스타트_트롬쇠_206956_트롬쇠_network.svg) · [shotmap(트롬쇠)](viz/IK스타트_트롬쇠_206956_트롬쇠_shotmap.svg)
@@ -22763,6 +22984,7 @@
 - **MjällbyAIF_LincolnRedImps_216501**: [heatmap(Lincoln Red Imps)](viz/MjällbyAIF_LincolnRedImps_216501_Lincoln Red Imps_heatmap.svg) · [network(Lincoln Red Imps)](viz/MjällbyAIF_LincolnRedImps_216501_Lincoln Red Imps_network.svg) · [shotmap(Lincoln Red Imps)](viz/MjällbyAIF_LincolnRedImps_216501_Lincoln Red Imps_shotmap.svg) · [heatmap(Mjällby AIF)](viz/MjällbyAIF_LincolnRedImps_216501_Mjällby AIF_heatmap.svg) · [network(Mjällby AIF)](viz/MjällbyAIF_LincolnRedImps_216501_Mjällby AIF_network.svg) · [shotmap(Mjällby AIF)](viz/MjällbyAIF_LincolnRedImps_216501_Mjällby AIF_shotmap.svg)
 - **Montpellier_ASCannes_219280**: [heatmap(AS Cannes)](viz/Montpellier_ASCannes_219280_AS Cannes_heatmap.svg) · [network(AS Cannes)](viz/Montpellier_ASCannes_219280_AS Cannes_network.svg) · [shotmap(AS Cannes)](viz/Montpellier_ASCannes_219280_AS Cannes_shotmap.svg) · [heatmap(Montpellier)](viz/Montpellier_ASCannes_219280_Montpellier_heatmap.svg) · [network(Montpellier)](viz/Montpellier_ASCannes_219280_Montpellier_network.svg) · [shotmap(Montpellier)](viz/Montpellier_ASCannes_219280_Montpellier_shotmap.svg)
 - **Montpellier_LePuy-en-Velay_218948**: [heatmap(Le Puy-en-Velay)](viz/Montpellier_LePuy-en-Velay_218948_Le Puy-en-Velay_heatmap.svg) · [network(Le Puy-en-Velay)](viz/Montpellier_LePuy-en-Velay_218948_Le Puy-en-Velay_network.svg) · [shotmap(Le Puy-en-Velay)](viz/Montpellier_LePuy-en-Velay_218948_Le Puy-en-Velay_shotmap.svg) · [heatmap(Montpellier)](viz/Montpellier_LePuy-en-Velay_218948_Montpellier_heatmap.svg) · [network(Montpellier)](viz/Montpellier_LePuy-en-Velay_218948_Montpellier_network.svg) · [shotmap(Montpellier)](viz/Montpellier_LePuy-en-Velay_218948_Montpellier_shotmap.svg)
+- **N.E.C.네이메헌_FC트벤테_210921**: [heatmap(FC 트벤테)](viz/N.E.C.네이메헌_FC트벤테_210921_FC 트벤테_heatmap.svg) · [network(FC 트벤테)](viz/N.E.C.네이메헌_FC트벤테_210921_FC 트벤테_network.svg) · [shotmap(FC 트벤테)](viz/N.E.C.네이메헌_FC트벤테_210921_FC 트벤테_shotmap.svg) · [heatmap(N.E.C. 네이메헌)](viz/N.E.C.네이메헌_FC트벤테_210921_N.E.C. 네이메헌_heatmap.svg) · [network(N.E.C. 네이메헌)](viz/N.E.C.네이메헌_FC트벤테_210921_N.E.C. 네이메헌_network.svg) · [shotmap(N.E.C. 네이메헌)](viz/N.E.C.네이메헌_FC트벤테_210921_N.E.C. 네이메헌_shotmap.svg)
 - **N.E.C.네이메헌_FC흐로닝언_210885**: [heatmap(FC 흐로닝언)](viz/N.E.C.네이메헌_FC흐로닝언_210885_FC 흐로닝언_heatmap.svg) · [network(FC 흐로닝언)](viz/N.E.C.네이메헌_FC흐로닝언_210885_FC 흐로닝언_network.svg) · [shotmap(FC 흐로닝언)](viz/N.E.C.네이메헌_FC흐로닝언_210885_FC 흐로닝언_shotmap.svg) · [heatmap(N.E.C. 네이메헌)](viz/N.E.C.네이메헌_FC흐로닝언_210885_N.E.C. 네이메헌_heatmap.svg) · [network(N.E.C. 네이메헌)](viz/N.E.C.네이메헌_FC흐로닝언_210885_N.E.C. 네이메헌_network.svg) · [shotmap(N.E.C. 네이메헌)](viz/N.E.C.네이메헌_FC흐로닝언_210885_N.E.C. 네이메헌_shotmap.svg)
 - **N.E.C.네이메헌_PSV에인트호번_210913**: [heatmap(N.E.C. 네이메헌)](viz/N.E.C.네이메헌_PSV에인트호번_210913_N.E.C. 네이메헌_heatmap.svg) · [network(N.E.C. 네이메헌)](viz/N.E.C.네이메헌_PSV에인트호번_210913_N.E.C. 네이메헌_network.svg) · [shotmap(N.E.C. 네이메헌)](viz/N.E.C.네이메헌_PSV에인트호번_210913_N.E.C. 네이메헌_shotmap.svg) · [heatmap(PSV 에인트호번)](viz/N.E.C.네이메헌_PSV에인트호번_210913_PSV 에인트호번_heatmap.svg) · [network(PSV 에인트호번)](viz/N.E.C.네이메헌_PSV에인트호번_210913_PSV 에인트호번_network.svg) · [shotmap(PSV 에인트호번)](viz/N.E.C.네이메헌_PSV에인트호번_210913_PSV 에인트호번_shotmap.svg)
 - **N.E.C.네이메헌_엑셀시오르로테르담_601008**: [heatmap(N.E.C. 네이메헌)](viz/N.E.C.네이메헌_엑셀시오르로테르담_601008_N.E.C. 네이메헌_heatmap.svg) · [network(N.E.C. 네이메헌)](viz/N.E.C.네이메헌_엑셀시오르로테르담_601008_N.E.C. 네이메헌_network.svg) · [shotmap(N.E.C. 네이메헌)](viz/N.E.C.네이메헌_엑셀시오르로테르담_601008_N.E.C. 네이메헌_shotmap.svg) · [heatmap(엑셀시오르 로테르담)](viz/N.E.C.네이메헌_엑셀시오르로테르담_601008_엑셀시오르 로테르담_heatmap.svg) · [network(엑셀시오르 로테르담)](viz/N.E.C.네이메헌_엑셀시오르로테르담_601008_엑셀시오르 로테르담_network.svg) · [shotmap(엑셀시오르 로테르담)](viz/N.E.C.네이메헌_엑셀시오르로테르담_601008_엑셀시오르 로테르담_shotmap.svg)
@@ -22789,6 +23011,7 @@
 - **OrlandoPride_ChicagoStarsFC_216379**: [heatmap(Chicago Stars FC)](viz/OrlandoPride_ChicagoStarsFC_216379_Chicago Stars FC_heatmap.svg) · [network(Chicago Stars FC)](viz/OrlandoPride_ChicagoStarsFC_216379_Chicago Stars FC_network.svg) · [shotmap(Chicago Stars FC)](viz/OrlandoPride_ChicagoStarsFC_216379_Chicago Stars FC_shotmap.svg) · [heatmap(Orlando Pride)](viz/OrlandoPride_ChicagoStarsFC_216379_Orlando Pride_heatmap.svg) · [network(Orlando Pride)](viz/OrlandoPride_ChicagoStarsFC_216379_Orlando Pride_network.svg) · [shotmap(Orlando Pride)](viz/OrlandoPride_ChicagoStarsFC_216379_Orlando Pride_shotmap.svg)
 - **PECZwolle_AEKAthens_219420**: [heatmap(AEK Athens)](viz/PECZwolle_AEKAthens_219420_AEK Athens_heatmap.svg) · [network(AEK Athens)](viz/PECZwolle_AEKAthens_219420_AEK Athens_network.svg) · [shotmap(AEK Athens)](viz/PECZwolle_AEKAthens_219420_AEK Athens_shotmap.svg) · [heatmap(PEC Zwolle)](viz/PECZwolle_AEKAthens_219420_PEC Zwolle_heatmap.svg) · [network(PEC Zwolle)](viz/PECZwolle_AEKAthens_219420_PEC Zwolle_network.svg) · [shotmap(PEC Zwolle)](viz/PECZwolle_AEKAthens_219420_PEC Zwolle_shotmap.svg)
 - **PEC즈볼레_ADO덴하흐_210894**: [heatmap(ADO 덴하흐)](viz/PEC즈볼레_ADO덴하흐_210894_ADO 덴하흐_heatmap.svg) · [network(ADO 덴하흐)](viz/PEC즈볼레_ADO덴하흐_210894_ADO 덴하흐_network.svg) · [shotmap(ADO 덴하흐)](viz/PEC즈볼레_ADO덴하흐_210894_ADO 덴하흐_shotmap.svg) · [heatmap(PEC 즈볼레)](viz/PEC즈볼레_ADO덴하흐_210894_PEC 즈볼레_heatmap.svg) · [network(PEC 즈볼레)](viz/PEC즈볼레_ADO덴하흐_210894_PEC 즈볼레_network.svg) · [shotmap(PEC 즈볼레)](viz/PEC즈볼레_ADO덴하흐_210894_PEC 즈볼레_shotmap.svg)
+- **PEC즈볼레_AZ알크마르_210922**: [heatmap(AZ 알크마르)](viz/PEC즈볼레_AZ알크마르_210922_AZ 알크마르_heatmap.svg) · [network(AZ 알크마르)](viz/PEC즈볼레_AZ알크마르_210922_AZ 알크마르_network.svg) · [shotmap(AZ 알크마르)](viz/PEC즈볼레_AZ알크마르_210922_AZ 알크마르_shotmap.svg) · [heatmap(PEC 즈볼레)](viz/PEC즈볼레_AZ알크마르_210922_PEC 즈볼레_heatmap.svg) · [network(PEC 즈볼레)](viz/PEC즈볼레_AZ알크마르_210922_PEC 즈볼레_network.svg) · [shotmap(PEC 즈볼레)](viz/PEC즈볼레_AZ알크마르_210922_PEC 즈볼레_shotmap.svg)
 - **PEC즈볼레_N.E.C.네이메헌_210829**: [heatmap(N.E.C. 네이메헌)](viz/PEC즈볼레_N.E.C.네이메헌_210829_N.E.C. 네이메헌_heatmap.svg) · [network(N.E.C. 네이메헌)](viz/PEC즈볼레_N.E.C.네이메헌_210829_N.E.C. 네이메헌_network.svg) · [shotmap(N.E.C. 네이메헌)](viz/PEC즈볼레_N.E.C.네이메헌_210829_N.E.C. 네이메헌_shotmap.svg) · [heatmap(PEC 즈볼레)](viz/PEC즈볼레_N.E.C.네이메헌_210829_PEC 즈볼레_heatmap.svg) · [network(PEC 즈볼레)](viz/PEC즈볼레_N.E.C.네이메헌_210829_PEC 즈볼레_network.svg) · [shotmap(PEC 즈볼레)](viz/PEC즈볼레_N.E.C.네이메헌_210829_PEC 즈볼레_shotmap.svg)
 - **PEC즈볼레_SC캄뷔르_210868**: [heatmap(PEC 즈볼레)](viz/PEC즈볼레_SC캄뷔르_210868_PEC 즈볼레_heatmap.svg) · [network(PEC 즈볼레)](viz/PEC즈볼레_SC캄뷔르_210868_PEC 즈볼레_network.svg) · [shotmap(PEC 즈볼레)](viz/PEC즈볼레_SC캄뷔르_210868_PEC 즈볼레_shotmap.svg) · [heatmap(SC 캄뷔르)](viz/PEC즈볼레_SC캄뷔르_210868_SC 캄뷔르_heatmap.svg) · [network(SC 캄뷔르)](viz/PEC즈볼레_SC캄뷔르_210868_SC 캄뷔르_network.svg) · [shotmap(SC 캄뷔르)](viz/PEC즈볼레_SC캄뷔르_210868_SC 캄뷔르_shotmap.svg)
 - **PEC즈볼레_아약스_210806**: [heatmap(PEC 즈볼레)](viz/PEC즈볼레_아약스_210806_PEC 즈볼레_heatmap.svg) · [network(PEC 즈볼레)](viz/PEC즈볼레_아약스_210806_PEC 즈볼레_network.svg) · [shotmap(PEC 즈볼레)](viz/PEC즈볼레_아약스_210806_PEC 즈볼레_shotmap.svg) · [heatmap(아약스)](viz/PEC즈볼레_아약스_210806_아약스_heatmap.svg) · [network(아약스)](viz/PEC즈볼레_아약스_210806_아약스_network.svg) · [shotmap(아약스)](viz/PEC즈볼레_아약스_210806_아약스_shotmap.svg)
@@ -22872,6 +23095,7 @@
 - **SC파더보른07_샬케04_213763**: [heatmap(SC 파더보른07)](viz/SC파더보른07_샬케04_213763_SC 파더보른07_heatmap.svg) · [network(SC 파더보른07)](viz/SC파더보른07_샬케04_213763_SC 파더보른07_network.svg) · [shotmap(SC 파더보른07)](viz/SC파더보른07_샬케04_213763_SC 파더보른07_shotmap.svg) · [heatmap(샬케04)](viz/SC파더보른07_샬케04_213763_샬케04_heatmap.svg) · [network(샬케04)](viz/SC파더보른07_샬케04_213763_샬케04_network.svg) · [shotmap(샬케04)](viz/SC파더보른07_샬케04_213763_샬케04_shotmap.svg)
 - **SC파더보른07_아인트라흐트프랑크푸르트_213746**: [heatmap(SC 파더보른07)](viz/SC파더보른07_아인트라흐트프랑크푸르트_213746_SC 파더보른07_heatmap.svg) · [network(SC 파더보른07)](viz/SC파더보른07_아인트라흐트프랑크푸르트_213746_SC 파더보른07_network.svg) · [shotmap(SC 파더보른07)](viz/SC파더보른07_아인트라흐트프랑크푸르트_213746_SC 파더보른07_shotmap.svg) · [heatmap(아인트라흐트 프랑크푸르트)](viz/SC파더보른07_아인트라흐트프랑크푸르트_213746_아인트라흐트 프랑크푸르트_heatmap.svg) · [network(아인트라흐트 프랑크푸르트)](viz/SC파더보른07_아인트라흐트프랑크푸르트_213746_아인트라흐트 프랑크푸르트_network.svg) · [shotmap(아인트라흐트 프랑크푸르트)](viz/SC파더보른07_아인트라흐트프랑크푸르트_213746_아인트라흐트 프랑크푸르트_shotmap.svg)
 - **SC파더보른07_함부르크SV_213728**: [heatmap(SC 파더보른07)](viz/SC파더보른07_함부르크SV_213728_SC 파더보른07_heatmap.svg) · [network(SC 파더보른07)](viz/SC파더보른07_함부르크SV_213728_SC 파더보른07_network.svg) · [shotmap(SC 파더보른07)](viz/SC파더보른07_함부르크SV_213728_SC 파더보른07_shotmap.svg) · [heatmap(함부르크SV)](viz/SC파더보른07_함부르크SV_213728_함부르크SV_heatmap.svg) · [network(함부르크SV)](viz/SC파더보른07_함부르크SV_213728_함부르크SV_network.svg) · [shotmap(함부르크SV)](viz/SC파더보른07_함부르크SV_213728_함부르크SV_shotmap.svg)
+- **SC프라이부르크_RB라이프치히_213762**: [heatmap(RB 라이프치히)](viz/SC프라이부르크_RB라이프치히_213762_RB 라이프치히_heatmap.svg) · [network(RB 라이프치히)](viz/SC프라이부르크_RB라이프치히_213762_RB 라이프치히_network.svg) · [shotmap(RB 라이프치히)](viz/SC프라이부르크_RB라이프치히_213762_RB 라이프치히_shotmap.svg) · [heatmap(SC 프라이부르크)](viz/SC프라이부르크_RB라이프치히_213762_SC 프라이부르크_heatmap.svg) · [network(SC 프라이부르크)](viz/SC프라이부르크_RB라이프치히_213762_SC 프라이부르크_network.svg) · [shotmap(SC 프라이부르크)](viz/SC프라이부르크_RB라이프치히_213762_SC 프라이부르크_shotmap.svg)
 - **SC프라이부르크_바이에른뮌헨_213727**: [heatmap(SC 프라이부르크)](viz/SC프라이부르크_바이에른뮌헨_213727_SC 프라이부르크_heatmap.svg) · [network(SC 프라이부르크)](viz/SC프라이부르크_바이에른뮌헨_213727_SC 프라이부르크_network.svg) · [shotmap(SC 프라이부르크)](viz/SC프라이부르크_바이에른뮌헨_213727_SC 프라이부르크_shotmap.svg) · [heatmap(바이에른 뮌헨)](viz/SC프라이부르크_바이에른뮌헨_213727_바이에른 뮌헨_heatmap.svg) · [network(바이에른 뮌헨)](viz/SC프라이부르크_바이에른뮌헨_213727_바이에른 뮌헨_network.svg) · [shotmap(바이에른 뮌헨)](viz/SC프라이부르크_바이에른뮌헨_213727_바이에른 뮌헨_shotmap.svg)
 - **SC프라이부르크_베르더브레멘_213675**: [heatmap(SC 프라이부르크)](viz/SC프라이부르크_베르더브레멘_213675_SC 프라이부르크_heatmap.svg) · [network(SC 프라이부르크)](viz/SC프라이부르크_베르더브레멘_213675_SC 프라이부르크_network.svg) · [shotmap(SC 프라이부르크)](viz/SC프라이부르크_베르더브레멘_213675_SC 프라이부르크_shotmap.svg) · [heatmap(베르더 브레멘)](viz/SC프라이부르크_베르더브레멘_213675_베르더 브레멘_heatmap.svg) · [network(베르더 브레멘)](viz/SC프라이부르크_베르더브레멘_213675_베르더 브레멘_network.svg) · [shotmap(베르더 브레멘)](viz/SC프라이부르크_베르더브레멘_213675_베르더 브레멘_shotmap.svg)
 - **SC프라이부르크_보루시아묀헨글라드바흐_213692**: [heatmap(SC 프라이부르크)](viz/SC프라이부르크_보루시아묀헨글라드바흐_213692_SC 프라이부르크_heatmap.svg) · [network(SC 프라이부르크)](viz/SC프라이부르크_보루시아묀헨글라드바흐_213692_SC 프라이부르크_network.svg) · [shotmap(SC 프라이부르크)](viz/SC프라이부르크_보루시아묀헨글라드바흐_213692_SC 프라이부르크_shotmap.svg) · [heatmap(보루시아 묀헨글라드바흐)](viz/SC프라이부르크_보루시아묀헨글라드바흐_213692_보루시아 묀헨글라드바흐_heatmap.svg) · [network(보루시아 묀헨글라드바흐)](viz/SC프라이부르크_보루시아묀헨글라드바흐_213692_보루시아 묀헨글라드바흐_network.svg) · [shotmap(보루시아 묀헨글라드바흐)](viz/SC프라이부르크_보루시아묀헨글라드바흐_213692_보루시아 묀헨글라드바흐_shotmap.svg)
@@ -22932,6 +23156,7 @@
 - **SwindonTown_BristolCity_219360**: [heatmap(Bristol City)](viz/SwindonTown_BristolCity_219360_Bristol City_heatmap.svg) · [network(Bristol City)](viz/SwindonTown_BristolCity_219360_Bristol City_network.svg) · [shotmap(Bristol City)](viz/SwindonTown_BristolCity_219360_Bristol City_shotmap.svg) · [heatmap(Swindon Town)](viz/SwindonTown_BristolCity_219360_Swindon Town_heatmap.svg) · [network(Swindon Town)](viz/SwindonTown_BristolCity_219360_Swindon Town_network.svg) · [shotmap(Swindon Town)](viz/SwindonTown_BristolCity_219360_Swindon Town_shotmap.svg)
 - **SãoBernardo_Avaí_10033**: [heatmap(Avaí)](viz/SãoBernardo_Avaí_10033_Avaí_heatmap.svg) · [network(Avaí)](viz/SãoBernardo_Avaí_10033_Avaí_network.svg) · [shotmap(Avaí)](viz/SãoBernardo_Avaí_10033_Avaí_shotmap.svg) · [heatmap(São Bernardo)](viz/SãoBernardo_Avaí_10033_São Bernardo_heatmap.svg) · [network(São Bernardo)](viz/SãoBernardo_Avaí_10033_São Bernardo_network.svg) · [shotmap(São Bernardo)](viz/SãoBernardo_Avaí_10033_São Bernardo_shotmap.svg)
 - **SãoPaulo_Athletico_7182**: [heatmap(Athletico)](viz/SãoPaulo_Athletico_7182_Athletico_heatmap.svg) · [network(Athletico)](viz/SãoPaulo_Athletico_7182_Athletico_network.svg) · [shotmap(Athletico)](viz/SãoPaulo_Athletico_7182_Athletico_shotmap.svg) · [heatmap(São Paulo)](viz/SãoPaulo_Athletico_7182_São Paulo_heatmap.svg) · [network(São Paulo)](viz/SãoPaulo_Athletico_7182_São Paulo_network.svg) · [shotmap(São Paulo)](viz/SãoPaulo_Athletico_7182_São Paulo_shotmap.svg)
+- **TSG호펜하임_FC아우크스부르크_213765**: [heatmap(FC 아우크스부르크)](viz/TSG호펜하임_FC아우크스부르크_213765_FC 아우크스부르크_heatmap.svg) · [network(FC 아우크스부르크)](viz/TSG호펜하임_FC아우크스부르크_213765_FC 아우크스부르크_network.svg) · [shotmap(FC 아우크스부르크)](viz/TSG호펜하임_FC아우크스부르크_213765_FC 아우크스부르크_shotmap.svg) · [heatmap(TSG 호펜하임)](viz/TSG호펜하임_FC아우크스부르크_213765_TSG 호펜하임_heatmap.svg) · [network(TSG 호펜하임)](viz/TSG호펜하임_FC아우크스부르크_213765_TSG 호펜하임_network.svg) · [shotmap(TSG 호펜하임)](viz/TSG호펜하임_FC아우크스부르크_213765_TSG 호펜하임_shotmap.svg)
 - **TSG호펜하임_VfB슈투트가르트_213694**: [heatmap(TSG 호펜하임)](viz/TSG호펜하임_VfB슈투트가르트_213694_TSG 호펜하임_heatmap.svg) · [network(TSG 호펜하임)](viz/TSG호펜하임_VfB슈투트가르트_213694_TSG 호펜하임_network.svg) · [shotmap(TSG 호펜하임)](viz/TSG호펜하임_VfB슈투트가르트_213694_TSG 호펜하임_shotmap.svg) · [heatmap(VfB 슈투트가르트)](viz/TSG호펜하임_VfB슈투트가르트_213694_VfB 슈투트가르트_heatmap.svg) · [network(VfB 슈투트가르트)](viz/TSG호펜하임_VfB슈투트가르트_213694_VfB 슈투트가르트_network.svg) · [shotmap(VfB 슈투트가르트)](viz/TSG호펜하임_VfB슈투트가르트_213694_VfB 슈투트가르트_shotmap.svg)
 - **TSG호펜하임_바이어레버쿠젠_213729**: [heatmap(TSG 호펜하임)](viz/TSG호펜하임_바이어레버쿠젠_213729_TSG 호펜하임_heatmap.svg) · [network(TSG 호펜하임)](viz/TSG호펜하임_바이어레버쿠젠_213729_TSG 호펜하임_network.svg) · [shotmap(TSG 호펜하임)](viz/TSG호펜하임_바이어레버쿠젠_213729_TSG 호펜하임_shotmap.svg) · [heatmap(바이어 레버쿠젠)](viz/TSG호펜하임_바이어레버쿠젠_213729_바이어 레버쿠젠_heatmap.svg) · [network(바이어 레버쿠젠)](viz/TSG호펜하임_바이어레버쿠젠_213729_바이어 레버쿠젠_network.svg) · [shotmap(바이어 레버쿠젠)](viz/TSG호펜하임_바이어레버쿠젠_213729_바이어 레버쿠젠_shotmap.svg)
 - **TSG호펜하임_보루시아도르트문트_213684**: [heatmap(TSG 호펜하임)](viz/TSG호펜하임_보루시아도르트문트_213684_TSG 호펜하임_heatmap.svg) · [network(TSG 호펜하임)](viz/TSG호펜하임_보루시아도르트문트_213684_TSG 호펜하임_network.svg) · [shotmap(TSG 호펜하임)](viz/TSG호펜하임_보루시아도르트문트_213684_TSG 호펜하임_shotmap.svg) · [heatmap(보루시아 도르트문트)](viz/TSG호펜하임_보루시아도르트문트_213684_보루시아 도르트문트_heatmap.svg) · [network(보루시아 도르트문트)](viz/TSG호펜하임_보루시아도르트문트_213684_보루시아 도르트문트_network.svg) · [shotmap(보루시아 도르트문트)](viz/TSG호펜하임_보루시아도르트문트_213684_보루시아 도르트문트_shotmap.svg)
@@ -23250,6 +23475,7 @@
 - **더비카운티_카디프시티_213990**: [heatmap(더비 카운티)](viz/더비카운티_카디프시티_213990_더비 카운티_heatmap.svg) · [network(더비 카운티)](viz/더비카운티_카디프시티_213990_더비 카운티_network.svg) · [shotmap(더비 카운티)](viz/더비카운티_카디프시티_213990_더비 카운티_shotmap.svg) · [heatmap(카디프 시티)](viz/더비카운티_카디프시티_213990_카디프 시티_heatmap.svg) · [network(카디프 시티)](viz/더비카운티_카디프시티_213990_카디프 시티_network.svg) · [shotmap(카디프 시티)](viz/더비카운티_카디프시티_213990_카디프 시티_shotmap.svg)
 - **데포르티보라코루냐_레반테_213601**: [heatmap(데포르티보 라코루냐)](viz/데포르티보라코루냐_레반테_213601_데포르티보 라코루냐_heatmap.svg) · [network(데포르티보 라코루냐)](viz/데포르티보라코루냐_레반테_213601_데포르티보 라코루냐_network.svg) · [shotmap(데포르티보 라코루냐)](viz/데포르티보라코루냐_레반테_213601_데포르티보 라코루냐_shotmap.svg) · [heatmap(레반테)](viz/데포르티보라코루냐_레반테_213601_레반테_heatmap.svg) · [network(레반테)](viz/데포르티보라코루냐_레반테_213601_레반테_network.svg) · [shotmap(레반테)](viz/데포르티보라코루냐_레반테_213601_레반테_shotmap.svg)
 - **데포르티보라코루냐_레알베티스_213583**: [heatmap(데포르티보 라코루냐)](viz/데포르티보라코루냐_레알베티스_213583_데포르티보 라코루냐_heatmap.svg) · [network(데포르티보 라코루냐)](viz/데포르티보라코루냐_레알베티스_213583_데포르티보 라코루냐_network.svg) · [shotmap(데포르티보 라코루냐)](viz/데포르티보라코루냐_레알베티스_213583_데포르티보 라코루냐_shotmap.svg) · [heatmap(레알 베티스)](viz/데포르티보라코루냐_레알베티스_213583_레알 베티스_heatmap.svg) · [network(레알 베티스)](viz/데포르티보라코루냐_레알베티스_213583_레알 베티스_network.svg) · [shotmap(레알 베티스)](viz/데포르티보라코루냐_레알베티스_213583_레알 베티스_shotmap.svg)
+- **데포르티보라코루냐_바르셀로나_213651**: [heatmap(데포르티보 라코루냐)](viz/데포르티보라코루냐_바르셀로나_213651_데포르티보 라코루냐_heatmap.svg) · [network(데포르티보 라코루냐)](viz/데포르티보라코루냐_바르셀로나_213651_데포르티보 라코루냐_network.svg) · [shotmap(데포르티보 라코루냐)](viz/데포르티보라코루냐_바르셀로나_213651_데포르티보 라코루냐_shotmap.svg) · [heatmap(바르셀로나)](viz/데포르티보라코루냐_바르셀로나_213651_바르셀로나_heatmap.svg) · [network(바르셀로나)](viz/데포르티보라코루냐_바르셀로나_213651_바르셀로나_network.svg) · [shotmap(바르셀로나)](viz/데포르티보라코루냐_바르셀로나_213651_바르셀로나_shotmap.svg)
 - **데포르티보라코루냐_발렌시아_213542**: [heatmap(데포르티보 라코루냐)](viz/데포르티보라코루냐_발렌시아_213542_데포르티보 라코루냐_heatmap.svg) · [network(데포르티보 라코루냐)](viz/데포르티보라코루냐_발렌시아_213542_데포르티보 라코루냐_network.svg) · [shotmap(데포르티보 라코루냐)](viz/데포르티보라코루냐_발렌시아_213542_데포르티보 라코루냐_shotmap.svg) · [heatmap(발렌시아)](viz/데포르티보라코루냐_발렌시아_213542_발렌시아_heatmap.svg) · [network(발렌시아)](viz/데포르티보라코루냐_발렌시아_213542_발렌시아_network.svg) · [shotmap(발렌시아)](viz/데포르티보라코루냐_발렌시아_213542_발렌시아_shotmap.svg)
 - **데포르티보라코루냐_세비야_213572**: [heatmap(데포르티보 라코루냐)](viz/데포르티보라코루냐_세비야_213572_데포르티보 라코루냐_heatmap.svg) · [network(데포르티보 라코루냐)](viz/데포르티보라코루냐_세비야_213572_데포르티보 라코루냐_network.svg) · [shotmap(데포르티보 라코루냐)](viz/데포르티보라코루냐_세비야_213572_데포르티보 라코루냐_shotmap.svg) · [heatmap(세비야)](viz/데포르티보라코루냐_세비야_213572_세비야_heatmap.svg) · [network(세비야)](viz/데포르티보라코루냐_세비야_213572_세비야_network.svg) · [shotmap(세비야)](viz/데포르티보라코루냐_세비야_213572_세비야_shotmap.svg)
 - **데포르티보라코루냐_엘체_213523**: [heatmap(데포르티보 라코루냐)](viz/데포르티보라코루냐_엘체_213523_데포르티보 라코루냐_heatmap.svg) · [network(데포르티보 라코루냐)](viz/데포르티보라코루냐_엘체_213523_데포르티보 라코루냐_network.svg) · [shotmap(데포르티보 라코루냐)](viz/데포르티보라코루냐_엘체_213523_데포르티보 라코루냐_shotmap.svg) · [heatmap(엘체)](viz/데포르티보라코루냐_엘체_213523_엘체_heatmap.svg) · [network(엘체)](viz/데포르티보라코루냐_엘체_213523_엘체_network.svg) · [shotmap(엘체)](viz/데포르티보라코루냐_엘체_213523_엘체_shotmap.svg)
@@ -23302,6 +23528,7 @@
 - **레알소시에다드_데포르티보라코루냐_213599**: [heatmap(데포르티보 라코루냐)](viz/레알소시에다드_데포르티보라코루냐_213599_데포르티보 라코루냐_heatmap.svg) · [network(데포르티보 라코루냐)](viz/레알소시에다드_데포르티보라코루냐_213599_데포르티보 라코루냐_network.svg) · [shotmap(데포르티보 라코루냐)](viz/레알소시에다드_데포르티보라코루냐_213599_데포르티보 라코루냐_shotmap.svg) · [heatmap(레알 소시에다드)](viz/레알소시에다드_데포르티보라코루냐_213599_레알 소시에다드_heatmap.svg) · [network(레알 소시에다드)](viz/레알소시에다드_데포르티보라코루냐_213599_레알 소시에다드_network.svg) · [shotmap(레알 소시에다드)](viz/레알소시에다드_데포르티보라코루냐_213599_레알 소시에다드_shotmap.svg)
 - **레알소시에다드_라요바예카노_213636**: [heatmap(라요 바예카노)](viz/레알소시에다드_라요바예카노_213636_라요 바예카노_heatmap.svg) · [network(라요 바예카노)](viz/레알소시에다드_라요바예카노_213636_라요 바예카노_network.svg) · [shotmap(라요 바예카노)](viz/레알소시에다드_라요바예카노_213636_라요 바예카노_shotmap.svg) · [heatmap(레알 소시에다드)](viz/레알소시에다드_라요바예카노_213636_레알 소시에다드_heatmap.svg) · [network(레알 소시에다드)](viz/레알소시에다드_라요바예카노_213636_레알 소시에다드_network.svg) · [shotmap(레알 소시에다드)](viz/레알소시에다드_라요바예카노_213636_레알 소시에다드_shotmap.svg)
 - **레알소시에다드_레반테_213617**: [heatmap(레반테)](viz/레알소시에다드_레반테_213617_레반테_heatmap.svg) · [network(레반테)](viz/레알소시에다드_레반테_213617_레반테_network.svg) · [shotmap(레반테)](viz/레알소시에다드_레반테_213617_레반테_shotmap.svg) · [heatmap(레알 소시에다드)](viz/레알소시에다드_레반테_213617_레알 소시에다드_heatmap.svg) · [network(레알 소시에다드)](viz/레알소시에다드_레반테_213617_레알 소시에다드_network.svg) · [shotmap(레알 소시에다드)](viz/레알소시에다드_레반테_213617_레알 소시에다드_shotmap.svg)
+- **레알소시에다드_세비야_215658**: [heatmap(레알 소시에다드)](viz/레알소시에다드_세비야_215658_레알 소시에다드_heatmap.svg) · [network(레알 소시에다드)](viz/레알소시에다드_세비야_215658_레알 소시에다드_network.svg) · [shotmap(레알 소시에다드)](viz/레알소시에다드_세비야_215658_레알 소시에다드_shotmap.svg) · [heatmap(세비야)](viz/레알소시에다드_세비야_215658_세비야_heatmap.svg) · [network(세비야)](viz/레알소시에다드_세비야_215658_세비야_network.svg) · [shotmap(세비야)](viz/레알소시에다드_세비야_215658_세비야_shotmap.svg)
 - **레알소시에다드_셀타비고_213579**: [heatmap(레알 소시에다드)](viz/레알소시에다드_셀타비고_213579_레알 소시에다드_heatmap.svg) · [network(레알 소시에다드)](viz/레알소시에다드_셀타비고_213579_레알 소시에다드_network.svg) · [shotmap(레알 소시에다드)](viz/레알소시에다드_셀타비고_213579_레알 소시에다드_shotmap.svg) · [heatmap(셀타 비고)](viz/레알소시에다드_셀타비고_213579_셀타 비고_heatmap.svg) · [network(셀타 비고)](viz/레알소시에다드_셀타비고_213579_셀타 비고_network.svg) · [shotmap(셀타 비고)](viz/레알소시에다드_셀타비고_213579_셀타 비고_shotmap.svg)
 - **레알소시에다드_아틀레티코마드리드_213567**: [heatmap(레알 소시에다드)](viz/레알소시에다드_아틀레티코마드리드_213567_레알 소시에다드_heatmap.svg) · [network(레알 소시에다드)](viz/레알소시에다드_아틀레티코마드리드_213567_레알 소시에다드_network.svg) · [shotmap(레알 소시에다드)](viz/레알소시에다드_아틀레티코마드리드_213567_레알 소시에다드_shotmap.svg) · [heatmap(아틀레티코 마드리드)](viz/레알소시에다드_아틀레티코마드리드_213567_아틀레티코 마드리드_heatmap.svg) · [network(아틀레티코 마드리드)](viz/레알소시에다드_아틀레티코마드리드_213567_아틀레티코 마드리드_network.svg) · [shotmap(아틀레티코 마드리드)](viz/레알소시에다드_아틀레티코마드리드_213567_아틀레티코 마드리드_shotmap.svg)
 - **레알소시에다드_에스파뇰_213548**: [heatmap(레알 소시에다드)](viz/레알소시에다드_에스파뇰_213548_레알 소시에다드_heatmap.svg) · [network(레알 소시에다드)](viz/레알소시에다드_에스파뇰_213548_레알 소시에다드_network.svg) · [shotmap(레알 소시에다드)](viz/레알소시에다드_에스파뇰_213548_레알 소시에다드_shotmap.svg) · [heatmap(에스파뇰)](viz/레알소시에다드_에스파뇰_213548_에스파뇰_heatmap.svg) · [network(에스파뇰)](viz/레알소시에다드_에스파뇰_213548_에스파뇰_network.svg) · [shotmap(에스파뇰)](viz/레알소시에다드_에스파뇰_213548_에스파뇰_shotmap.svg)
@@ -23773,6 +24000,7 @@
 - **발렌시아_비야레알_213619**: [heatmap(발렌시아)](viz/발렌시아_비야레알_213619_발렌시아_heatmap.svg) · [network(발렌시아)](viz/발렌시아_비야레알_213619_발렌시아_network.svg) · [shotmap(발렌시아)](viz/발렌시아_비야레알_213619_발렌시아_shotmap.svg) · [heatmap(비야레알)](viz/발렌시아_비야레알_213619_비야레알_heatmap.svg) · [network(비야레알)](viz/발렌시아_비야레알_213619_비야레알_network.svg) · [shotmap(비야레알)](viz/발렌시아_비야레알_213619_비야레알_shotmap.svg)
 - **발렌시아_셀타비고_213539**: [heatmap(발렌시아)](viz/발렌시아_셀타비고_213539_발렌시아_heatmap.svg) · [network(발렌시아)](viz/발렌시아_셀타비고_213539_발렌시아_network.svg) · [shotmap(발렌시아)](viz/발렌시아_셀타비고_213539_발렌시아_shotmap.svg) · [heatmap(셀타 비고)](viz/발렌시아_셀타비고_213539_셀타 비고_heatmap.svg) · [network(셀타 비고)](viz/발렌시아_셀타비고_213539_셀타 비고_network.svg) · [shotmap(셀타 비고)](viz/발렌시아_셀타비고_213539_셀타 비고_shotmap.svg)
 - **발렌시아_아틀레틱빌바오_213608**: [heatmap(발렌시아)](viz/발렌시아_아틀레틱빌바오_213608_발렌시아_heatmap.svg) · [network(발렌시아)](viz/발렌시아_아틀레틱빌바오_213608_발렌시아_network.svg) · [shotmap(발렌시아)](viz/발렌시아_아틀레틱빌바오_213608_발렌시아_shotmap.svg) · [heatmap(아틀레틱 빌바오)](viz/발렌시아_아틀레틱빌바오_213608_아틀레틱 빌바오_heatmap.svg) · [network(아틀레틱 빌바오)](viz/발렌시아_아틀레틱빌바오_213608_아틀레틱 빌바오_network.svg) · [shotmap(아틀레틱 빌바오)](viz/발렌시아_아틀레틱빌바오_213608_아틀레틱 빌바오_shotmap.svg)
+- **발렌시아_오사수나_215659**: [heatmap(발렌시아)](viz/발렌시아_오사수나_215659_발렌시아_heatmap.svg) · [network(발렌시아)](viz/발렌시아_오사수나_215659_발렌시아_network.svg) · [shotmap(발렌시아)](viz/발렌시아_오사수나_215659_발렌시아_shotmap.svg) · [heatmap(오사수나)](viz/발렌시아_오사수나_215659_오사수나_heatmap.svg) · [network(오사수나)](viz/발렌시아_오사수나_215659_오사수나_network.svg) · [shotmap(오사수나)](viz/발렌시아_오사수나_215659_오사수나_shotmap.svg)
 - **밴쿠버화이트캡스_DC유나이티드_5316**: [heatmap(DC 유나이티드)](viz/밴쿠버화이트캡스_DC유나이티드_5316_DC 유나이티드_heatmap.svg) · [network(DC 유나이티드)](viz/밴쿠버화이트캡스_DC유나이티드_5316_DC 유나이티드_network.svg) · [shotmap(DC 유나이티드)](viz/밴쿠버화이트캡스_DC유나이티드_5316_DC 유나이티드_shotmap.svg) · [heatmap(밴쿠버 화이트캡스)](viz/밴쿠버화이트캡스_DC유나이티드_5316_밴쿠버 화이트캡스_heatmap.svg) · [network(밴쿠버 화이트캡스)](viz/밴쿠버화이트캡스_DC유나이티드_5316_밴쿠버 화이트캡스_network.svg) · [shotmap(밴쿠버 화이트캡스)](viz/밴쿠버화이트캡스_DC유나이티드_5316_밴쿠버 화이트캡스_shotmap.svg)
 - **밴쿠버화이트캡스_FC댈러스_5223**: [heatmap(FC 댈러스)](viz/밴쿠버화이트캡스_FC댈러스_5223_FC 댈러스_heatmap.svg) · [network(FC 댈러스)](viz/밴쿠버화이트캡스_FC댈러스_5223_FC 댈러스_network.svg) · [shotmap(FC 댈러스)](viz/밴쿠버화이트캡스_FC댈러스_5223_FC 댈러스_shotmap.svg) · [heatmap(밴쿠버 화이트캡스)](viz/밴쿠버화이트캡스_FC댈러스_5223_밴쿠버 화이트캡스_heatmap.svg) · [network(밴쿠버 화이트캡스)](viz/밴쿠버화이트캡스_FC댈러스_5223_밴쿠버 화이트캡스_network.svg) · [shotmap(밴쿠버 화이트캡스)](viz/밴쿠버화이트캡스_FC댈러스_5223_밴쿠버 화이트캡스_shotmap.svg)
 - **밴쿠버화이트캡스_LA갤럭시_5270**: [heatmap(LA 갤럭시)](viz/밴쿠버화이트캡스_LA갤럭시_5270_LA 갤럭시_heatmap.svg) · [network(LA 갤럭시)](viz/밴쿠버화이트캡스_LA갤럭시_5270_LA 갤럭시_network.svg) · [shotmap(LA 갤럭시)](viz/밴쿠버화이트캡스_LA갤럭시_5270_LA 갤럭시_shotmap.svg) · [heatmap(밴쿠버 화이트캡스)](viz/밴쿠버화이트캡스_LA갤럭시_5270_밴쿠버 화이트캡스_heatmap.svg) · [network(밴쿠버 화이트캡스)](viz/밴쿠버화이트캡스_LA갤럭시_5270_밴쿠버 화이트캡스_network.svg) · [shotmap(밴쿠버 화이트캡스)](viz/밴쿠버화이트캡스_LA갤럭시_5270_밴쿠버 화이트캡스_shotmap.svg)
@@ -23838,6 +24066,7 @@
 - **보되글림트_함캄_206919**: [heatmap(보되글림트)](viz/보되글림트_함캄_206919_보되글림트_heatmap.svg) · [network(보되글림트)](viz/보되글림트_함캄_206919_보되글림트_network.svg) · [shotmap(보되글림트)](viz/보되글림트_함캄_206919_보되글림트_shotmap.svg) · [heatmap(함캄)](viz/보되글림트_함캄_206919_함캄_heatmap.svg) · [network(함캄)](viz/보되글림트_함캄_206919_함캄_network.svg) · [shotmap(함캄)](viz/보되글림트_함캄_206919_함캄_shotmap.svg)
 - **보루시아도르트문트_SC파더보른07_213689**: [heatmap(SC 파더보른07)](viz/보루시아도르트문트_SC파더보른07_213689_SC 파더보른07_heatmap.svg) · [network(SC 파더보른07)](viz/보루시아도르트문트_SC파더보른07_213689_SC 파더보른07_network.svg) · [shotmap(SC 파더보른07)](viz/보루시아도르트문트_SC파더보른07_213689_SC 파더보른07_shotmap.svg) · [heatmap(보루시아 도르트문트)](viz/보루시아도르트문트_SC파더보른07_213689_보루시아 도르트문트_heatmap.svg) · [network(보루시아 도르트문트)](viz/보루시아도르트문트_SC파더보른07_213689_보루시아 도르트문트_network.svg) · [shotmap(보루시아 도르트문트)](viz/보루시아도르트문트_SC파더보른07_213689_보루시아 도르트문트_shotmap.svg)
 - **보루시아도르트문트_SV엘버스베르크_213742**: [heatmap(SV 엘버스베르크)](viz/보루시아도르트문트_SV엘버스베르크_213742_SV 엘버스베르크_heatmap.svg) · [network(SV 엘버스베르크)](viz/보루시아도르트문트_SV엘버스베르크_213742_SV 엘버스베르크_network.svg) · [shotmap(SV 엘버스베르크)](viz/보루시아도르트문트_SV엘버스베르크_213742_SV 엘버스베르크_shotmap.svg) · [heatmap(보루시아 도르트문트)](viz/보루시아도르트문트_SV엘버스베르크_213742_보루시아 도르트문트_heatmap.svg) · [network(보루시아 도르트문트)](viz/보루시아도르트문트_SV엘버스베르크_213742_보루시아 도르트문트_network.svg) · [shotmap(보루시아 도르트문트)](viz/보루시아도르트문트_SV엘버스베르크_213742_보루시아 도르트문트_shotmap.svg)
+- **보루시아도르트문트_바이어레버쿠젠_213760**: [heatmap(바이어 레버쿠젠)](viz/보루시아도르트문트_바이어레버쿠젠_213760_바이어 레버쿠젠_heatmap.svg) · [network(바이어 레버쿠젠)](viz/보루시아도르트문트_바이어레버쿠젠_213760_바이어 레버쿠젠_network.svg) · [shotmap(바이어 레버쿠젠)](viz/보루시아도르트문트_바이어레버쿠젠_213760_바이어 레버쿠젠_shotmap.svg) · [heatmap(보루시아 도르트문트)](viz/보루시아도르트문트_바이어레버쿠젠_213760_보루시아 도르트문트_heatmap.svg) · [network(보루시아 도르트문트)](viz/보루시아도르트문트_바이어레버쿠젠_213760_보루시아 도르트문트_network.svg) · [shotmap(보루시아 도르트문트)](viz/보루시아도르트문트_바이어레버쿠젠_213760_보루시아 도르트문트_shotmap.svg)
 - **보루시아도르트문트_베르더브레멘_213707**: [heatmap(베르더 브레멘)](viz/보루시아도르트문트_베르더브레멘_213707_베르더 브레멘_heatmap.svg) · [network(베르더 브레멘)](viz/보루시아도르트문트_베르더브레멘_213707_베르더 브레멘_network.svg) · [shotmap(베르더 브레멘)](viz/보루시아도르트문트_베르더브레멘_213707_베르더 브레멘_shotmap.svg) · [heatmap(보루시아 도르트문트)](viz/보루시아도르트문트_베르더브레멘_213707_보루시아 도르트문트_heatmap.svg) · [network(보루시아 도르트문트)](viz/보루시아도르트문트_베르더브레멘_213707_보루시아 도르트문트_network.svg) · [shotmap(보루시아 도르트문트)](viz/보루시아도르트문트_베르더브레멘_213707_보루시아 도르트문트_shotmap.svg)
 - **보루시아도르트문트_아인트라흐트프랑크푸르트_213724**: [heatmap(보루시아 도르트문트)](viz/보루시아도르트문트_아인트라흐트프랑크푸르트_213724_보루시아 도르트문트_heatmap.svg) · [network(보루시아 도르트문트)](viz/보루시아도르트문트_아인트라흐트프랑크푸르트_213724_보루시아 도르트문트_network.svg) · [shotmap(보루시아 도르트문트)](viz/보루시아도르트문트_아인트라흐트프랑크푸르트_213724_보루시아 도르트문트_shotmap.svg) · [heatmap(아인트라흐트 프랑크푸르트)](viz/보루시아도르트문트_아인트라흐트프랑크푸르트_213724_아인트라흐트 프랑크푸르트_heatmap.svg) · [network(아인트라흐트 프랑크푸르트)](viz/보루시아도르트문트_아인트라흐트프랑크푸르트_213724_아인트라흐트 프랑크푸르트_network.svg) · [shotmap(아인트라흐트 프랑크푸르트)](viz/보루시아도르트문트_아인트라흐트프랑크푸르트_213724_아인트라흐트 프랑크푸르트_shotmap.svg)
 - **보루시아도르트문트_함부르크SV_213672**: [heatmap(보루시아 도르트문트)](viz/보루시아도르트문트_함부르크SV_213672_보루시아 도르트문트_heatmap.svg) · [network(보루시아 도르트문트)](viz/보루시아도르트문트_함부르크SV_213672_보루시아 도르트문트_network.svg) · [shotmap(보루시아 도르트문트)](viz/보루시아도르트문트_함부르크SV_213672_보루시아 도르트문트_shotmap.svg) · [heatmap(함부르크SV)](viz/보루시아도르트문트_함부르크SV_213672_함부르크SV_heatmap.svg) · [network(함부르크SV)](viz/보루시아도르트문트_함부르크SV_213672_함부르크SV_network.svg) · [shotmap(함부르크SV)](viz/보루시아도르트문트_함부르크SV_213672_함부르크SV_shotmap.svg)
@@ -23948,6 +24177,7 @@
 - **브라이튼_노팅엄포레스트_312399**: [heatmap(노팅엄 포레스트)](viz/브라이튼_노팅엄포레스트_312399_노팅엄 포레스트_heatmap.svg) · [network(노팅엄 포레스트)](viz/브라이튼_노팅엄포레스트_312399_노팅엄 포레스트_network.svg) · [shotmap(노팅엄 포레스트)](viz/브라이튼_노팅엄포레스트_312399_노팅엄 포레스트_shotmap.svg) · [heatmap(브라이튼)](viz/브라이튼_노팅엄포레스트_312399_브라이튼_heatmap.svg) · [network(브라이튼)](viz/브라이튼_노팅엄포레스트_312399_브라이튼_network.svg) · [shotmap(브라이튼)](viz/브라이튼_노팅엄포레스트_312399_브라이튼_shotmap.svg)
 - **브라이튼_뉴캐슬_159828**: [heatmap(뉴캐슬)](viz/브라이튼_뉴캐슬_159828_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/브라이튼_뉴캐슬_159828_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/브라이튼_뉴캐슬_159828_뉴캐슬_shotmap.svg) · [heatmap(브라이튼)](viz/브라이튼_뉴캐슬_159828_브라이튼_heatmap.svg) · [network(브라이튼)](viz/브라이튼_뉴캐슬_159828_브라이튼_network.svg) · [shotmap(브라이튼)](viz/브라이튼_뉴캐슬_159828_브라이튼_shotmap.svg)
 - **브라이튼_뉴캐슬_160519**: [heatmap(뉴캐슬)](viz/브라이튼_뉴캐슬_160519_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/브라이튼_뉴캐슬_160519_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/브라이튼_뉴캐슬_160519_뉴캐슬_shotmap.svg) · [heatmap(브라이튼)](viz/브라이튼_뉴캐슬_160519_브라이튼_heatmap.svg) · [network(브라이튼)](viz/브라이튼_뉴캐슬_160519_브라이튼_network.svg) · [shotmap(브라이튼)](viz/브라이튼_뉴캐슬_160519_브라이튼_shotmap.svg)
+- **브라이튼_뉴캐슬_209646**: [heatmap(뉴캐슬)](viz/브라이튼_뉴캐슬_209646_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/브라이튼_뉴캐슬_209646_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/브라이튼_뉴캐슬_209646_뉴캐슬_shotmap.svg) · [heatmap(브라이튼)](viz/브라이튼_뉴캐슬_209646_브라이튼_heatmap.svg) · [network(브라이튼)](viz/브라이튼_뉴캐슬_209646_브라이튼_network.svg) · [shotmap(브라이튼)](viz/브라이튼_뉴캐슬_209646_브라이튼_shotmap.svg)
 - **브라이튼_뉴캐슬_306998**: [heatmap(뉴캐슬)](viz/브라이튼_뉴캐슬_306998_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/브라이튼_뉴캐슬_306998_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/브라이튼_뉴캐슬_306998_뉴캐슬_shotmap.svg) · [heatmap(브라이튼)](viz/브라이튼_뉴캐슬_306998_브라이튼_heatmap.svg) · [network(브라이튼)](viz/브라이튼_뉴캐슬_306998_브라이튼_network.svg) · [shotmap(브라이튼)](viz/브라이튼_뉴캐슬_306998_브라이튼_shotmap.svg)
 - **브라이튼_뉴캐슬_312159**: [heatmap(뉴캐슬)](viz/브라이튼_뉴캐슬_312159_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/브라이튼_뉴캐슬_312159_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/브라이튼_뉴캐슬_312159_뉴캐슬_shotmap.svg) · [heatmap(브라이튼)](viz/브라이튼_뉴캐슬_312159_브라이튼_heatmap.svg) · [network(브라이튼)](viz/브라이튼_뉴캐슬_312159_브라이튼_network.svg) · [shotmap(브라이튼)](viz/브라이튼_뉴캐슬_312159_브라이튼_shotmap.svg)
 - **브라이튼_뉴캐슬_72**: [heatmap(뉴캐슬)](viz/브라이튼_뉴캐슬_72_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/브라이튼_뉴캐슬_72_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/브라이튼_뉴캐슬_72_뉴캐슬_shotmap.svg) · [heatmap(브라이튼)](viz/브라이튼_뉴캐슬_72_브라이튼_heatmap.svg) · [network(브라이튼)](viz/브라이튼_뉴캐슬_72_브라이튼_network.svg) · [shotmap(브라이튼)](viz/브라이튼_뉴캐슬_72_브라이튼_shotmap.svg)
@@ -24030,6 +24260,7 @@
 - **브란_비킹_207091**: [heatmap(브란)](viz/브란_비킹_207091_브란_heatmap.svg) · [network(브란)](viz/브란_비킹_207091_브란_network.svg) · [shotmap(브란)](viz/브란_비킹_207091_브란_shotmap.svg) · [heatmap(비킹)](viz/브란_비킹_207091_비킹_heatmap.svg) · [network(비킹)](viz/브란_비킹_207091_비킹_network.svg) · [shotmap(비킹)](viz/브란_비킹_207091_비킹_shotmap.svg)
 - **브란_사르프스보르그08_206991**: [heatmap(브란)](viz/브란_사르프스보르그08_206991_브란_heatmap.svg) · [network(브란)](viz/브란_사르프스보르그08_206991_브란_network.svg) · [shotmap(브란)](viz/브란_사르프스보르그08_206991_브란_shotmap.svg) · [heatmap(사르프스보르그 08)](viz/브란_사르프스보르그08_206991_사르프스보르그 08_heatmap.svg) · [network(사르프스보르그 08)](viz/브란_사르프스보르그08_206991_사르프스보르그 08_network.svg) · [shotmap(사르프스보르그 08)](viz/브란_사르프스보르그08_206991_사르프스보르그 08_shotmap.svg)
 - **브란_산네피오르_206935**: [heatmap(브란)](viz/브란_산네피오르_206935_브란_heatmap.svg) · [network(브란)](viz/브란_산네피오르_206935_브란_network.svg) · [shotmap(브란)](viz/브란_산네피오르_206935_브란_shotmap.svg) · [heatmap(산네피오르)](viz/브란_산네피오르_206935_산네피오르_heatmap.svg) · [network(산네피오르)](viz/브란_산네피오르_206935_산네피오르_network.svg) · [shotmap(산네피오르)](viz/브란_산네피오르_206935_산네피오르_shotmap.svg)
+- **브란_크리스티안순_207129**: [heatmap(브란)](viz/브란_크리스티안순_207129_브란_heatmap.svg) · [network(브란)](viz/브란_크리스티안순_207129_브란_network.svg) · [shotmap(브란)](viz/브란_크리스티안순_207129_브란_shotmap.svg) · [heatmap(크리스티안순)](viz/브란_크리스티안순_207129_크리스티안순_heatmap.svg) · [network(크리스티안순)](viz/브란_크리스티안순_207129_크리스티안순_network.svg) · [shotmap(크리스티안순)](viz/브란_크리스티안순_207129_크리스티안순_shotmap.svg)
 - **브란_트롬쇠_206916**: [heatmap(브란)](viz/브란_트롬쇠_206916_브란_heatmap.svg) · [network(브란)](viz/브란_트롬쇠_206916_브란_network.svg) · [shotmap(브란)](viz/브란_트롬쇠_206916_브란_shotmap.svg) · [heatmap(트롬쇠)](viz/브란_트롬쇠_206916_트롬쇠_heatmap.svg) · [network(트롬쇠)](viz/브란_트롬쇠_206916_트롬쇠_network.svg) · [shotmap(트롬쇠)](viz/브란_트롬쇠_206916_트롬쇠_shotmap.svg)
 - **브란_프레드릭스타_206954**: [heatmap(브란)](viz/브란_프레드릭스타_206954_브란_heatmap.svg) · [network(브란)](viz/브란_프레드릭스타_206954_브란_network.svg) · [shotmap(브란)](viz/브란_프레드릭스타_206954_브란_shotmap.svg) · [heatmap(프레드릭스타)](viz/브란_프레드릭스타_206954_프레드릭스타_heatmap.svg) · [network(프레드릭스타)](viz/브란_프레드릭스타_206954_프레드릭스타_network.svg) · [shotmap(프레드릭스타)](viz/브란_프레드릭스타_206954_프레드릭스타_shotmap.svg)
 - **브란_함캄_207050**: [heatmap(브란)](viz/브란_함캄_207050_브란_heatmap.svg) · [network(브란)](viz/브란_함캄_207050_브란_network.svg) · [shotmap(브란)](viz/브란_함캄_207050_브란_shotmap.svg) · [heatmap(함캄)](viz/브란_함캄_207050_함캄_heatmap.svg) · [network(함캄)](viz/브란_함캄_207050_함캄_network.svg) · [shotmap(함캄)](viz/브란_함캄_207050_함캄_shotmap.svg)
@@ -24142,6 +24373,7 @@
 - **비킹_로젠보르그_206953**: [heatmap(로젠보르그)](viz/비킹_로젠보르그_206953_로젠보르그_heatmap.svg) · [network(로젠보르그)](viz/비킹_로젠보르그_206953_로젠보르그_network.svg) · [shotmap(로젠보르그)](viz/비킹_로젠보르그_206953_로젠보르그_shotmap.svg) · [heatmap(비킹)](viz/비킹_로젠보르그_206953_비킹_heatmap.svg) · [network(비킹)](viz/비킹_로젠보르그_206953_비킹_network.svg) · [shotmap(비킹)](viz/비킹_로젠보르그_206953_비킹_shotmap.svg)
 - **비킹_릴레스트룀_207082**: [heatmap(릴레스트룀)](viz/비킹_릴레스트룀_207082_릴레스트룀_heatmap.svg) · [network(릴레스트룀)](viz/비킹_릴레스트룀_207082_릴레스트룀_network.svg) · [shotmap(릴레스트룀)](viz/비킹_릴레스트룀_207082_릴레스트룀_shotmap.svg) · [heatmap(비킹)](viz/비킹_릴레스트룀_207082_비킹_heatmap.svg) · [network(비킹)](viz/비킹_릴레스트룀_207082_비킹_network.svg) · [shotmap(비킹)](viz/비킹_릴레스트룀_207082_비킹_shotmap.svg)
 - **비킹_몰데_206913**: [heatmap(몰데)](viz/비킹_몰데_206913_몰데_heatmap.svg) · [network(몰데)](viz/비킹_몰데_206913_몰데_network.svg) · [shotmap(몰데)](viz/비킹_몰데_206913_몰데_shotmap.svg) · [heatmap(비킹)](viz/비킹_몰데_206913_비킹_heatmap.svg) · [network(비킹)](viz/비킹_몰데_206913_비킹_network.svg) · [shotmap(비킹)](viz/비킹_몰데_206913_비킹_shotmap.svg)
+- **비킹_발레렝가_207131**: [heatmap(발레렝가)](viz/비킹_발레렝가_207131_발레렝가_heatmap.svg) · [network(발레렝가)](viz/비킹_발레렝가_207131_발레렝가_network.svg) · [shotmap(발레렝가)](viz/비킹_발레렝가_207131_발레렝가_shotmap.svg) · [heatmap(비킹)](viz/비킹_발레렝가_207131_비킹_heatmap.svg) · [network(비킹)](viz/비킹_발레렝가_207131_비킹_network.svg) · [shotmap(비킹)](viz/비킹_발레렝가_207131_비킹_shotmap.svg)
 - **비킹_보되글림트_206930**: [heatmap(보되글림트)](viz/비킹_보되글림트_206930_보되글림트_heatmap.svg) · [network(보되글림트)](viz/비킹_보되글림트_206930_보되글림트_network.svg) · [shotmap(보되글림트)](viz/비킹_보되글림트_206930_보되글림트_shotmap.svg) · [heatmap(비킹)](viz/비킹_보되글림트_206930_비킹_heatmap.svg) · [network(비킹)](viz/비킹_보되글림트_206930_비킹_network.svg) · [shotmap(비킹)](viz/비킹_보되글림트_206930_비킹_shotmap.svg)
 - **비킹_브란_206938**: [heatmap(브란)](viz/비킹_브란_206938_브란_heatmap.svg) · [network(브란)](viz/비킹_브란_206938_브란_network.svg) · [shotmap(브란)](viz/비킹_브란_206938_브란_shotmap.svg) · [heatmap(비킹)](viz/비킹_브란_206938_비킹_heatmap.svg) · [network(비킹)](viz/비킹_브란_206938_비킹_network.svg) · [shotmap(비킹)](viz/비킹_브란_206938_비킹_shotmap.svg)
 - **비킹_사르프스보르그08_207042**: [heatmap(비킹)](viz/비킹_사르프스보르그08_207042_비킹_heatmap.svg) · [network(비킹)](viz/비킹_사르프스보르그08_207042_비킹_network.svg) · [shotmap(비킹)](viz/비킹_사르프스보르그08_207042_비킹_shotmap.svg) · [heatmap(사르프스보르그 08)](viz/비킹_사르프스보르그08_207042_사르프스보르그 08_heatmap.svg) · [network(사르프스보르그 08)](viz/비킹_사르프스보르그08_207042_사르프스보르그 08_network.svg) · [shotmap(사르프스보르그 08)](viz/비킹_사르프스보르그08_207042_사르프스보르그 08_shotmap.svg)
@@ -24171,6 +24403,7 @@
 - **사르프스보르그08_프레드릭스타_206962**: [heatmap(사르프스보르그 08)](viz/사르프스보르그08_프레드릭스타_206962_사르프스보르그 08_heatmap.svg) · [network(사르프스보르그 08)](viz/사르프스보르그08_프레드릭스타_206962_사르프스보르그 08_network.svg) · [shotmap(사르프스보르그 08)](viz/사르프스보르그08_프레드릭스타_206962_사르프스보르그 08_shotmap.svg) · [heatmap(프레드릭스타)](viz/사르프스보르그08_프레드릭스타_206962_프레드릭스타_heatmap.svg) · [network(프레드릭스타)](viz/사르프스보르그08_프레드릭스타_206962_프레드릭스타_network.svg) · [shotmap(프레드릭스타)](viz/사르프스보르그08_프레드릭스타_206962_프레드릭스타_shotmap.svg)
 - **사르프스보르그08_함캄_207027**: [heatmap(사르프스보르그 08)](viz/사르프스보르그08_함캄_207027_사르프스보르그 08_heatmap.svg) · [network(사르프스보르그 08)](viz/사르프스보르그08_함캄_207027_사르프스보르그 08_network.svg) · [shotmap(사르프스보르그 08)](viz/사르프스보르그08_함캄_207027_사르프스보르그 08_shotmap.svg) · [heatmap(함캄)](viz/사르프스보르그08_함캄_207027_함캄_heatmap.svg) · [network(함캄)](viz/사르프스보르그08_함캄_207027_함캄_network.svg) · [shotmap(함캄)](viz/사르프스보르그08_함캄_207027_함캄_shotmap.svg)
 - **사수올로_AC밀란_210115**: [heatmap(AC밀란)](viz/사수올로_AC밀란_210115_AC밀란_heatmap.svg) · [network(AC밀란)](viz/사수올로_AC밀란_210115_AC밀란_network.svg) · [shotmap(AC밀란)](viz/사수올로_AC밀란_210115_AC밀란_shotmap.svg) · [heatmap(사수올로)](viz/사수올로_AC밀란_210115_사수올로_heatmap.svg) · [network(사수올로)](viz/사수올로_AC밀란_210115_사수올로_network.svg) · [shotmap(사수올로)](viz/사수올로_AC밀란_210115_사수올로_shotmap.svg)
+- **사수올로_나폴리_210183**: [heatmap(나폴리)](viz/사수올로_나폴리_210183_나폴리_heatmap.svg) · [network(나폴리)](viz/사수올로_나폴리_210183_나폴리_network.svg) · [shotmap(나폴리)](viz/사수올로_나폴리_210183_나폴리_shotmap.svg) · [heatmap(사수올로)](viz/사수올로_나폴리_210183_사수올로_heatmap.svg) · [network(사수올로)](viz/사수올로_나폴리_210183_사수올로_network.svg) · [shotmap(사수올로)](viz/사수올로_나폴리_210183_사수올로_shotmap.svg)
 - **사수올로_라치오_210144**: [heatmap(라치오)](viz/사수올로_라치오_210144_라치오_heatmap.svg) · [network(라치오)](viz/사수올로_라치오_210144_라치오_network.svg) · [shotmap(라치오)](viz/사수올로_라치오_210144_라치오_shotmap.svg) · [heatmap(사수올로)](viz/사수올로_라치오_210144_사수올로_heatmap.svg) · [network(사수올로)](viz/사수올로_라치오_210144_사수올로_network.svg) · [shotmap(사수올로)](viz/사수올로_라치오_210144_사수올로_shotmap.svg)
 - **사수올로_유벤투스_210094**: [heatmap(사수올로)](viz/사수올로_유벤투스_210094_사수올로_heatmap.svg) · [network(사수올로)](viz/사수올로_유벤투스_210094_사수올로_network.svg) · [shotmap(사수올로)](viz/사수올로_유벤투스_210094_사수올로_shotmap.svg) · [heatmap(유벤투스)](viz/사수올로_유벤투스_210094_유벤투스_heatmap.svg) · [network(유벤투스)](viz/사수올로_유벤투스_210094_유벤투스_network.svg) · [shotmap(유벤투스)](viz/사수올로_유벤투스_210094_유벤투스_shotmap.svg)
 - **사수올로_제노아_210176**: [heatmap(사수올로)](viz/사수올로_제노아_210176_사수올로_heatmap.svg) · [network(사수올로)](viz/사수올로_제노아_210176_사수올로_network.svg) · [shotmap(사수올로)](viz/사수올로_제노아_210176_사수올로_shotmap.svg) · [heatmap(제노아)](viz/사수올로_제노아_210176_제노아_heatmap.svg) · [network(제노아)](viz/사수올로_제노아_210176_제노아_network.svg) · [shotmap(제노아)](viz/사수올로_제노아_210176_제노아_shotmap.svg)
@@ -24196,6 +24429,7 @@
 - **산네피오르_사르프스보르그08_206917**: [heatmap(사르프스보르그 08)](viz/산네피오르_사르프스보르그08_206917_사르프스보르그 08_heatmap.svg) · [network(사르프스보르그 08)](viz/산네피오르_사르프스보르그08_206917_사르프스보르그 08_network.svg) · [shotmap(사르프스보르그 08)](viz/산네피오르_사르프스보르그08_206917_사르프스보르그 08_shotmap.svg) · [heatmap(산네피오르)](viz/산네피오르_사르프스보르그08_206917_산네피오르_heatmap.svg) · [network(산네피오르)](viz/산네피오르_사르프스보르그08_206917_산네피오르_network.svg) · [shotmap(산네피오르)](viz/산네피오르_사르프스보르그08_206917_산네피오르_shotmap.svg)
 - **산네피오르_올레순_206958**: [heatmap(산네피오르)](viz/산네피오르_올레순_206958_산네피오르_heatmap.svg) · [network(산네피오르)](viz/산네피오르_올레순_206958_산네피오르_network.svg) · [shotmap(산네피오르)](viz/산네피오르_올레순_206958_산네피오르_shotmap.svg) · [heatmap(올레순)](viz/산네피오르_올레순_206958_올레순_heatmap.svg) · [network(올레순)](viz/산네피오르_올레순_206958_올레순_network.svg) · [shotmap(올레순)](viz/산네피오르_올레순_206958_올레순_shotmap.svg)
 - **산네피오르_크리스티안순_206966**: [heatmap(산네피오르)](viz/산네피오르_크리스티안순_206966_산네피오르_heatmap.svg) · [network(산네피오르)](viz/산네피오르_크리스티안순_206966_산네피오르_network.svg) · [shotmap(산네피오르)](viz/산네피오르_크리스티안순_206966_산네피오르_shotmap.svg) · [heatmap(크리스티안순)](viz/산네피오르_크리스티안순_206966_크리스티안순_heatmap.svg) · [network(크리스티안순)](viz/산네피오르_크리스티안순_206966_크리스티안순_network.svg) · [shotmap(크리스티안순)](viz/산네피오르_크리스티안순_206966_크리스티안순_shotmap.svg)
+- **산네피오르_트롬쇠_207130**: [heatmap(산네피오르)](viz/산네피오르_트롬쇠_207130_산네피오르_heatmap.svg) · [network(산네피오르)](viz/산네피오르_트롬쇠_207130_산네피오르_network.svg) · [shotmap(산네피오르)](viz/산네피오르_트롬쇠_207130_산네피오르_shotmap.svg) · [heatmap(트롬쇠)](viz/산네피오르_트롬쇠_207130_트롬쇠_heatmap.svg) · [network(트롬쇠)](viz/산네피오르_트롬쇠_207130_트롬쇠_network.svg) · [shotmap(트롬쇠)](viz/산네피오르_트롬쇠_207130_트롬쇠_shotmap.svg)
 - **산네피오르_프레드릭스타_206986**: [heatmap(산네피오르)](viz/산네피오르_프레드릭스타_206986_산네피오르_heatmap.svg) · [network(산네피오르)](viz/산네피오르_프레드릭스타_206986_산네피오르_network.svg) · [shotmap(산네피오르)](viz/산네피오르_프레드릭스타_206986_산네피오르_shotmap.svg) · [heatmap(프레드릭스타)](viz/산네피오르_프레드릭스타_206986_프레드릭스타_heatmap.svg) · [network(프레드릭스타)](viz/산네피오르_프레드릭스타_206986_프레드릭스타_network.svg) · [shotmap(프레드릭스타)](viz/산네피오르_프레드릭스타_206986_프레드릭스타_shotmap.svg)
 - **산네피오르_함캄_207009**: [heatmap(산네피오르)](viz/산네피오르_함캄_207009_산네피오르_heatmap.svg) · [network(산네피오르)](viz/산네피오르_함캄_207009_산네피오르_network.svg) · [shotmap(산네피오르)](viz/산네피오르_함캄_207009_산네피오르_shotmap.svg) · [heatmap(함캄)](viz/산네피오르_함캄_207009_함캄_heatmap.svg) · [network(함캄)](viz/산네피오르_함캄_207009_함캄_network.svg) · [shotmap(함캄)](viz/산네피오르_함캄_207009_함캄_shotmap.svg)
 - **산호세어스퀘이크스_FC댈러스_5115**: [heatmap(FC 댈러스)](viz/산호세어스퀘이크스_FC댈러스_5115_FC 댈러스_heatmap.svg) · [network(FC 댈러스)](viz/산호세어스퀘이크스_FC댈러스_5115_FC 댈러스_network.svg) · [shotmap(FC 댈러스)](viz/산호세어스퀘이크스_FC댈러스_5115_FC 댈러스_shotmap.svg) · [heatmap(산호세 어스퀘이크스)](viz/산호세어스퀘이크스_FC댈러스_5115_산호세 어스퀘이크스_heatmap.svg) · [network(산호세 어스퀘이크스)](viz/산호세어스퀘이크스_FC댈러스_5115_산호세 어스퀘이크스_network.svg) · [shotmap(산호세 어스퀘이크스)](viz/산호세어스퀘이크스_FC댈러스_5115_산호세 어스퀘이크스_shotmap.svg)
@@ -24274,6 +24508,7 @@
 - **선덜랜드_첼시_209634**: [heatmap(선덜랜드)](viz/선덜랜드_첼시_209634_선덜랜드_heatmap.svg) · [network(선덜랜드)](viz/선덜랜드_첼시_209634_선덜랜드_network.svg) · [shotmap(선덜랜드)](viz/선덜랜드_첼시_209634_선덜랜드_shotmap.svg) · [heatmap(첼시)](viz/선덜랜드_첼시_209634_첼시_heatmap.svg) · [network(첼시)](viz/선덜랜드_첼시_209634_첼시_network.svg) · [shotmap(첼시)](viz/선덜랜드_첼시_209634_첼시_shotmap.svg)
 - **선덜랜드_첼시_381**: [heatmap(선덜랜드)](viz/선덜랜드_첼시_381_선덜랜드_heatmap.svg) · [network(선덜랜드)](viz/선덜랜드_첼시_381_선덜랜드_network.svg) · [shotmap(선덜랜드)](viz/선덜랜드_첼시_381_선덜랜드_shotmap.svg) · [heatmap(첼시)](viz/선덜랜드_첼시_381_첼시_heatmap.svg) · [network(첼시)](viz/선덜랜드_첼시_381_첼시_network.svg) · [shotmap(첼시)](viz/선덜랜드_첼시_381_첼시_shotmap.svg)
 - **선덜랜드_크리스탈팰리스_216**: [heatmap(선덜랜드)](viz/선덜랜드_크리스탈팰리스_216_선덜랜드_heatmap.svg) · [network(선덜랜드)](viz/선덜랜드_크리스탈팰리스_216_선덜랜드_network.svg) · [shotmap(선덜랜드)](viz/선덜랜드_크리스탈팰리스_216_선덜랜드_shotmap.svg) · [heatmap(크리스탈 팰리스)](viz/선덜랜드_크리스탈팰리스_216_크리스탈 팰리스_heatmap.svg) · [network(크리스탈 팰리스)](viz/선덜랜드_크리스탈팰리스_216_크리스탈 팰리스_network.svg) · [shotmap(크리스탈 팰리스)](viz/선덜랜드_크리스탈팰리스_216_크리스탈 팰리스_shotmap.svg)
+- **선덜랜드_토트넘_209654**: [heatmap(선덜랜드)](viz/선덜랜드_토트넘_209654_선덜랜드_heatmap.svg) · [network(선덜랜드)](viz/선덜랜드_토트넘_209654_선덜랜드_network.svg) · [shotmap(선덜랜드)](viz/선덜랜드_토트넘_209654_선덜랜드_shotmap.svg) · [heatmap(토트넘)](viz/선덜랜드_토트넘_209654_토트넘_heatmap.svg) · [network(토트넘)](viz/선덜랜드_토트넘_209654_토트넘_network.svg) · [shotmap(토트넘)](viz/선덜랜드_토트넘_209654_토트넘_shotmap.svg)
 - **선덜랜드_토트넘_322**: [heatmap(선덜랜드)](viz/선덜랜드_토트넘_322_선덜랜드_heatmap.svg) · [network(선덜랜드)](viz/선덜랜드_토트넘_322_선덜랜드_network.svg) · [shotmap(선덜랜드)](viz/선덜랜드_토트넘_322_선덜랜드_shotmap.svg) · [heatmap(토트넘)](viz/선덜랜드_토트넘_322_토트넘_heatmap.svg) · [network(토트넘)](viz/선덜랜드_토트넘_322_토트넘_network.svg) · [shotmap(토트넘)](viz/선덜랜드_토트넘_322_토트넘_shotmap.svg)
 - **선덜랜드_풀럼_209553**: [heatmap(선덜랜드)](viz/선덜랜드_풀럼_209553_선덜랜드_heatmap.svg) · [network(선덜랜드)](viz/선덜랜드_풀럼_209553_선덜랜드_network.svg) · [shotmap(선덜랜드)](viz/선덜랜드_풀럼_209553_선덜랜드_shotmap.svg) · [heatmap(풀럼)](viz/선덜랜드_풀럼_209553_풀럼_heatmap.svg) · [network(풀럼)](viz/선덜랜드_풀럼_209553_풀럼_network.svg) · [shotmap(풀럼)](viz/선덜랜드_풀럼_209553_풀럼_shotmap.svg)
 - **선덜랜드_풀럼_271**: [heatmap(선덜랜드)](viz/선덜랜드_풀럼_271_선덜랜드_heatmap.svg) · [network(선덜랜드)](viz/선덜랜드_풀럼_271_선덜랜드_network.svg) · [shotmap(선덜랜드)](viz/선덜랜드_풀럼_271_선덜랜드_shotmap.svg) · [heatmap(풀럼)](viz/선덜랜드_풀럼_271_풀럼_heatmap.svg) · [network(풀럼)](viz/선덜랜드_풀럼_271_풀럼_network.svg) · [shotmap(풀럼)](viz/선덜랜드_풀럼_271_풀럼_shotmap.svg)
@@ -24306,6 +24541,7 @@
 - **셀타비고_레반테_213631**: [heatmap(레반테)](viz/셀타비고_레반테_213631_레반테_heatmap.svg) · [network(레반테)](viz/셀타비고_레반테_213631_레반테_network.svg) · [shotmap(레반테)](viz/셀타비고_레반테_213631_레반테_shotmap.svg) · [heatmap(셀타 비고)](viz/셀타비고_레반테_213631_셀타 비고_heatmap.svg) · [network(셀타 비고)](viz/셀타비고_레반테_213631_셀타 비고_network.svg) · [shotmap(셀타 비고)](viz/셀타비고_레반테_213631_셀타 비고_shotmap.svg)
 - **셀타비고_레알베티스_213612**: [heatmap(레알 베티스)](viz/셀타비고_레알베티스_213612_레알 베티스_heatmap.svg) · [network(레알 베티스)](viz/셀타비고_레알베티스_213612_레알 베티스_network.svg) · [shotmap(레알 베티스)](viz/셀타비고_레알베티스_213612_레알 베티스_shotmap.svg) · [heatmap(셀타 비고)](viz/셀타비고_레알베티스_213612_셀타 비고_heatmap.svg) · [network(셀타 비고)](viz/셀타비고_레알베티스_213612_셀타 비고_network.svg) · [shotmap(셀타 비고)](viz/셀타비고_레알베티스_213612_셀타 비고_shotmap.svg)
 - **셀타비고_말라가_213561**: [heatmap(말라가)](viz/셀타비고_말라가_213561_말라가_heatmap.svg) · [network(말라가)](viz/셀타비고_말라가_213561_말라가_network.svg) · [shotmap(말라가)](viz/셀타비고_말라가_213561_말라가_shotmap.svg) · [heatmap(셀타 비고)](viz/셀타비고_말라가_213561_셀타 비고_heatmap.svg) · [network(셀타 비고)](viz/셀타비고_말라가_213561_셀타 비고_network.svg) · [shotmap(셀타 비고)](viz/셀타비고_말라가_213561_셀타 비고_shotmap.svg)
+- **셀타비고_비야레알_213650**: [heatmap(비야레알)](viz/셀타비고_비야레알_213650_비야레알_heatmap.svg) · [network(비야레알)](viz/셀타비고_비야레알_213650_비야레알_network.svg) · [shotmap(비야레알)](viz/셀타비고_비야레알_213650_비야레알_shotmap.svg) · [heatmap(셀타 비고)](viz/셀타비고_비야레알_213650_셀타 비고_heatmap.svg) · [network(셀타 비고)](viz/셀타비고_비야레알_213650_셀타 비고_network.svg) · [shotmap(셀타 비고)](viz/셀타비고_비야레알_213650_셀타 비고_shotmap.svg)
 - **셀타비고_아틀레틱빌바오_213540**: [heatmap(셀타 비고)](viz/셀타비고_아틀레틱빌바오_213540_셀타 비고_heatmap.svg) · [network(셀타 비고)](viz/셀타비고_아틀레틱빌바오_213540_셀타 비고_network.svg) · [shotmap(셀타 비고)](viz/셀타비고_아틀레틱빌바오_213540_셀타 비고_shotmap.svg) · [heatmap(아틀레틱 빌바오)](viz/셀타비고_아틀레틱빌바오_213540_아틀레틱 빌바오_heatmap.svg) · [network(아틀레틱 빌바오)](viz/셀타비고_아틀레틱빌바오_213540_아틀레틱 빌바오_network.svg) · [shotmap(아틀레틱 빌바오)](viz/셀타비고_아틀레틱빌바오_213540_아틀레틱 빌바오_shotmap.svg)
 - **셀타비고_알라베스_213600**: [heatmap(셀타 비고)](viz/셀타비고_알라베스_213600_셀타 비고_heatmap.svg) · [network(셀타 비고)](viz/셀타비고_알라베스_213600_셀타 비고_network.svg) · [shotmap(셀타 비고)](viz/셀타비고_알라베스_213600_셀타 비고_shotmap.svg) · [heatmap(알라베스)](viz/셀타비고_알라베스_213600_알라베스_heatmap.svg) · [network(알라베스)](viz/셀타비고_알라베스_213600_알라베스_network.svg) · [shotmap(알라베스)](viz/셀타비고_알라베스_213600_알라베스_shotmap.svg)
 - **셀타비고_오사수나_587840**: [heatmap(셀타 비고)](viz/셀타비고_오사수나_587840_셀타 비고_heatmap.svg) · [network(셀타 비고)](viz/셀타비고_오사수나_587840_셀타 비고_network.svg) · [shotmap(셀타 비고)](viz/셀타비고_오사수나_587840_셀타 비고_shotmap.svg) · [heatmap(오사수나)](viz/셀타비고_오사수나_587840_오사수나_heatmap.svg) · [network(오사수나)](viz/셀타비고_오사수나_587840_오사수나_network.svg) · [shotmap(오사수나)](viz/셀타비고_오사수나_587840_오사수나_shotmap.svg)
@@ -24326,6 +24562,7 @@
 - **스완지시티_왓포드_214015**: [heatmap(스완지 시티)](viz/스완지시티_왓포드_214015_스완지 시티_heatmap.svg) · [network(스완지 시티)](viz/스완지시티_왓포드_214015_스완지 시티_network.svg) · [shotmap(스완지 시티)](viz/스완지시티_왓포드_214015_스완지 시티_shotmap.svg) · [heatmap(왓포드)](viz/스완지시티_왓포드_214015_왓포드_heatmap.svg) · [network(왓포드)](viz/스완지시티_왓포드_214015_왓포드_network.svg) · [shotmap(왓포드)](viz/스완지시티_왓포드_214015_왓포드_shotmap.svg)
 - **스완지시티_웨스트브롬위치알비온_214163**: [heatmap(스완지 시티)](viz/스완지시티_웨스트브롬위치알비온_214163_스완지 시티_heatmap.svg) · [network(스완지 시티)](viz/스완지시티_웨스트브롬위치알비온_214163_스완지 시티_network.svg) · [shotmap(스완지 시티)](viz/스완지시티_웨스트브롬위치알비온_214163_스완지 시티_shotmap.svg) · [heatmap(웨스트브롬위치 알비온)](viz/스완지시티_웨스트브롬위치알비온_214163_웨스트브롬위치 알비온_heatmap.svg) · [network(웨스트브롬위치 알비온)](viz/스완지시티_웨스트브롬위치알비온_214163_웨스트브롬위치 알비온_network.svg) · [shotmap(웨스트브롬위치 알비온)](viz/스완지시티_웨스트브롬위치알비온_214163_웨스트브롬위치 알비온_shotmap.svg)
 - **스완지시티_웨스트햄유나이티드_214102**: [heatmap(스완지 시티)](viz/스완지시티_웨스트햄유나이티드_214102_스완지 시티_heatmap.svg) · [network(스완지 시티)](viz/스완지시티_웨스트햄유나이티드_214102_스완지 시티_network.svg) · [shotmap(스완지 시티)](viz/스완지시티_웨스트햄유나이티드_214102_스완지 시티_shotmap.svg) · [heatmap(웨스트햄 유나이티드)](viz/스완지시티_웨스트햄유나이티드_214102_웨스트햄 유나이티드_heatmap.svg) · [network(웨스트햄 유나이티드)](viz/스완지시티_웨스트햄유나이티드_214102_웨스트햄 유나이티드_network.svg) · [shotmap(웨스트햄 유나이티드)](viz/스완지시티_웨스트햄유나이티드_214102_웨스트햄 유나이티드_shotmap.svg)
+- **스완지시티_카디프시티_214186**: [heatmap(스완지 시티)](viz/스완지시티_카디프시티_214186_스완지 시티_heatmap.svg) · [network(스완지 시티)](viz/스완지시티_카디프시티_214186_스완지 시티_network.svg) · [shotmap(스완지 시티)](viz/스완지시티_카디프시티_214186_스완지 시티_shotmap.svg) · [heatmap(카디프 시티)](viz/스완지시티_카디프시티_214186_카디프 시티_heatmap.svg) · [network(카디프 시티)](viz/스완지시티_카디프시티_214186_카디프 시티_network.svg) · [shotmap(카디프 시티)](viz/스완지시티_카디프시티_214186_카디프 시티_shotmap.svg)
 - **스타드렌_AJ오세르_210489**: [heatmap(AJ 오세르)](viz/스타드렌_AJ오세르_210489_AJ 오세르_heatmap.svg) · [network(AJ 오세르)](viz/스타드렌_AJ오세르_210489_AJ 오세르_network.svg) · [shotmap(AJ 오세르)](viz/스타드렌_AJ오세르_210489_AJ 오세르_shotmap.svg) · [heatmap(스타드 렌)](viz/스타드렌_AJ오세르_210489_스타드 렌_heatmap.svg) · [network(스타드 렌)](viz/스타드렌_AJ오세르_210489_스타드 렌_network.svg) · [shotmap(스타드 렌)](viz/스타드렌_AJ오세르_210489_스타드 렌_shotmap.svg)
 - **스타드렌_라싱스트라스부르_210507**: [heatmap(라싱 스트라스부르)](viz/스타드렌_라싱스트라스부르_210507_라싱 스트라스부르_heatmap.svg) · [network(라싱 스트라스부르)](viz/스타드렌_라싱스트라스부르_210507_라싱 스트라스부르_network.svg) · [shotmap(라싱 스트라스부르)](viz/스타드렌_라싱스트라스부르_210507_라싱 스트라스부르_shotmap.svg) · [heatmap(스타드 렌)](viz/스타드렌_라싱스트라스부르_210507_스타드 렌_heatmap.svg) · [network(스타드 렌)](viz/스타드렌_라싱스트라스부르_210507_스타드 렌_network.svg) · [shotmap(스타드 렌)](viz/스타드렌_라싱스트라스부르_210507_스타드 렌_shotmap.svg)
 - **스타드렌_르망FC_210454**: [heatmap(르망FC)](viz/스타드렌_르망FC_210454_르망FC_heatmap.svg) · [network(르망FC)](viz/스타드렌_르망FC_210454_르망FC_network.svg) · [shotmap(르망FC)](viz/스타드렌_르망FC_210454_르망FC_shotmap.svg) · [heatmap(스타드 렌)](viz/스타드렌_르망FC_210454_스타드 렌_heatmap.svg) · [network(스타드 렌)](viz/스타드렌_르망FC_210454_스타드 렌_network.svg) · [shotmap(스타드 렌)](viz/스타드렌_르망FC_210454_스타드 렌_shotmap.svg)
@@ -24426,6 +24663,7 @@
 - **아스날_리즈유나이티드_209585**: [heatmap(리즈 유나이티드)](viz/아스날_리즈유나이티드_209585_리즈 유나이티드_heatmap.svg) · [network(리즈 유나이티드)](viz/아스날_리즈유나이티드_209585_리즈 유나이티드_network.svg) · [shotmap(리즈 유나이티드)](viz/아스날_리즈유나이티드_209585_리즈 유나이티드_shotmap.svg) · [heatmap(아스날)](viz/아스날_리즈유나이티드_209585_아스날_heatmap.svg) · [network(아스날)](viz/아스날_리즈유나이티드_209585_아스날_network.svg) · [shotmap(아스날)](viz/아스날_리즈유나이티드_209585_아스날_shotmap.svg)
 - **아스날_맨체스터시티_159872**: [heatmap(맨체스터 시티)](viz/아스날_맨체스터시티_159872_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/아스날_맨체스터시티_159872_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/아스날_맨체스터시티_159872_맨체스터 시티_shotmap.svg) · [heatmap(아스날)](viz/아스날_맨체스터시티_159872_아스날_heatmap.svg) · [network(아스날)](viz/아스날_맨체스터시티_159872_아스날_network.svg) · [shotmap(아스날)](viz/아스날_맨체스터시티_159872_아스날_shotmap.svg)
 - **아스날_맨체스터시티_160410**: [heatmap(맨체스터 시티)](viz/아스날_맨체스터시티_160410_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/아스날_맨체스터시티_160410_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/아스날_맨체스터시티_160410_맨체스터 시티_shotmap.svg) · [heatmap(아스날)](viz/아스날_맨체스터시티_160410_아스날_heatmap.svg) · [network(아스날)](viz/아스날_맨체스터시티_160410_아스날_network.svg) · [shotmap(아스날)](viz/아스날_맨체스터시티_160410_아스날_shotmap.svg)
+- **아스날_맨체스터시티_209645**: [heatmap(맨체스터 시티)](viz/아스날_맨체스터시티_209645_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/아스날_맨체스터시티_209645_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/아스날_맨체스터시티_209645_맨체스터 시티_shotmap.svg) · [heatmap(아스날)](viz/아스날_맨체스터시티_209645_아스날_heatmap.svg) · [network(아스날)](viz/아스날_맨체스터시티_209645_아스날_network.svg) · [shotmap(아스날)](viz/아스날_맨체스터시티_209645_아스날_shotmap.svg)
 - **아스날_맨체스터시티_306890**: [heatmap(맨체스터 시티)](viz/아스날_맨체스터시티_306890_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/아스날_맨체스터시티_306890_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/아스날_맨체스터시티_306890_맨체스터 시티_shotmap.svg) · [heatmap(아스날)](viz/아스날_맨체스터시티_306890_아스날_heatmap.svg) · [network(아스날)](viz/아스날_맨체스터시티_306890_아스날_network.svg) · [shotmap(아스날)](viz/아스날_맨체스터시티_306890_아스날_shotmap.svg)
 - **아스날_맨체스터시티_312202**: [heatmap(맨체스터 시티)](viz/아스날_맨체스터시티_312202_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/아스날_맨체스터시티_312202_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/아스날_맨체스터시티_312202_맨체스터 시티_shotmap.svg) · [heatmap(아스날)](viz/아스날_맨체스터시티_312202_아스날_heatmap.svg) · [network(아스날)](viz/아스날_맨체스터시티_312202_아스날_network.svg) · [shotmap(아스날)](viz/아스날_맨체스터시티_312202_아스날_shotmap.svg)
 - **아스날_맨체스터시티_50**: [heatmap(맨체스터 시티)](viz/아스날_맨체스터시티_50_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/아스날_맨체스터시티_50_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/아스날_맨체스터시티_50_맨체스터 시티_shotmap.svg) · [heatmap(아스날)](viz/아스날_맨체스터시티_50_아스날_heatmap.svg) · [network(아스날)](viz/아스날_맨체스터시티_50_아스날_network.svg) · [shotmap(아스날)](viz/아스날_맨체스터시티_50_아스날_shotmap.svg)
@@ -24641,6 +24879,7 @@
 - **에버튼_뉴캐슬_312271**: [heatmap(뉴캐슬)](viz/에버튼_뉴캐슬_312271_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/에버튼_뉴캐슬_312271_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/에버튼_뉴캐슬_312271_뉴캐슬_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_뉴캐슬_312271_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_뉴캐슬_312271_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_뉴캐슬_312271_에버튼_shotmap.svg)
 - **에버튼_리버풀_160126**: [heatmap(리버풀)](viz/에버튼_리버풀_160126_리버풀_heatmap.svg) · [network(리버풀)](viz/에버튼_리버풀_160126_리버풀_network.svg) · [shotmap(리버풀)](viz/에버튼_리버풀_160126_리버풀_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_리버풀_160126_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_리버풀_160126_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_리버풀_160126_에버튼_shotmap.svg)
 - **에버튼_리버풀_160412**: [heatmap(리버풀)](viz/에버튼_리버풀_160412_리버풀_heatmap.svg) · [network(리버풀)](viz/에버튼_리버풀_160412_리버풀_network.svg) · [shotmap(리버풀)](viz/에버튼_리버풀_160412_리버풀_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_리버풀_160412_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_리버풀_160412_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_리버풀_160412_에버튼_shotmap.svg)
+- **에버튼_리버풀_209648**: [heatmap(리버풀)](viz/에버튼_리버풀_209648_리버풀_heatmap.svg) · [network(리버풀)](viz/에버튼_리버풀_209648_리버풀_network.svg) · [shotmap(리버풀)](viz/에버튼_리버풀_209648_리버풀_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_리버풀_209648_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_리버풀_209648_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_리버풀_209648_에버튼_shotmap.svg)
 - **에버튼_리버풀_306801**: [heatmap(리버풀)](viz/에버튼_리버풀_306801_리버풀_heatmap.svg) · [network(리버풀)](viz/에버튼_리버풀_306801_리버풀_network.svg) · [shotmap(리버풀)](viz/에버튼_리버풀_306801_리버풀_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_리버풀_306801_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_리버풀_306801_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_리버풀_306801_에버튼_shotmap.svg)
 - **에버튼_리버풀_312410**: [heatmap(리버풀)](viz/에버튼_리버풀_312410_리버풀_heatmap.svg) · [network(리버풀)](viz/에버튼_리버풀_312410_리버풀_network.svg) · [shotmap(리버풀)](viz/에버튼_리버풀_312410_리버풀_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_리버풀_312410_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_리버풀_312410_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_리버풀_312410_에버튼_shotmap.svg)
 - **에버튼_리버풀_328**: [heatmap(리버풀)](viz/에버튼_리버풀_328_리버풀_heatmap.svg) · [network(리버풀)](viz/에버튼_리버풀_328_리버풀_network.svg) · [shotmap(리버풀)](viz/에버튼_리버풀_328_리버풀_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_리버풀_328_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_리버풀_328_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_리버풀_328_에버튼_shotmap.svg)
@@ -24771,6 +25010,7 @@
 - **올랜도시티_필라델피아유니온_5091**: [heatmap(올랜도 시티)](viz/올랜도시티_필라델피아유니온_5091_올랜도 시티_heatmap.svg) · [network(올랜도 시티)](viz/올랜도시티_필라델피아유니온_5091_올랜도 시티_network.svg) · [shotmap(올랜도 시티)](viz/올랜도시티_필라델피아유니온_5091_올랜도 시티_shotmap.svg) · [heatmap(필라델피아 유니온)](viz/올랜도시티_필라델피아유니온_5091_필라델피아 유니온_heatmap.svg) · [network(필라델피아 유니온)](viz/올랜도시티_필라델피아유니온_5091_필라델피아 유니온_network.svg) · [shotmap(필라델피아 유니온)](viz/올랜도시티_필라델피아유니온_5091_필라델피아 유니온_shotmap.svg)
 - **올랜도시티_휴스턴다이나모_5027**: [heatmap(올랜도 시티)](viz/올랜도시티_휴스턴다이나모_5027_올랜도 시티_heatmap.svg) · [network(올랜도 시티)](viz/올랜도시티_휴스턴다이나모_5027_올랜도 시티_network.svg) · [shotmap(올랜도 시티)](viz/올랜도시티_휴스턴다이나모_5027_올랜도 시티_shotmap.svg) · [heatmap(휴스턴 다이나모)](viz/올랜도시티_휴스턴다이나모_5027_휴스턴 다이나모_heatmap.svg) · [network(휴스턴 다이나모)](viz/올랜도시티_휴스턴다이나모_5027_휴스턴 다이나모_network.svg) · [shotmap(휴스턴 다이나모)](viz/올랜도시티_휴스턴다이나모_5027_휴스턴 다이나모_shotmap.svg)
 - **올랭피크리옹_AJ오세르_210458**: [heatmap(AJ 오세르)](viz/올랭피크리옹_AJ오세르_210458_AJ 오세르_heatmap.svg) · [network(AJ 오세르)](viz/올랭피크리옹_AJ오세르_210458_AJ 오세르_network.svg) · [shotmap(AJ 오세르)](viz/올랭피크리옹_AJ오세르_210458_AJ 오세르_shotmap.svg) · [heatmap(올랭피크 리옹)](viz/올랭피크리옹_AJ오세르_210458_올랭피크 리옹_heatmap.svg) · [network(올랭피크 리옹)](viz/올랭피크리옹_AJ오세르_210458_올랭피크 리옹_network.svg) · [shotmap(올랭피크 리옹)](viz/올랭피크리옹_AJ오세르_210458_올랭피크 리옹_shotmap.svg)
+- **올랭피크리옹_AS모나코_210541**: [heatmap(AS 모나코)](viz/올랭피크리옹_AS모나코_210541_AS 모나코_heatmap.svg) · [network(AS 모나코)](viz/올랭피크리옹_AS모나코_210541_AS 모나코_network.svg) · [shotmap(AS 모나코)](viz/올랭피크리옹_AS모나코_210541_AS 모나코_shotmap.svg) · [heatmap(올랭피크 리옹)](viz/올랭피크리옹_AS모나코_210541_올랭피크 리옹_heatmap.svg) · [network(올랭피크 리옹)](viz/올랭피크리옹_AS모나코_210541_올랭피크 리옹_network.svg) · [shotmap(올랭피크 리옹)](viz/올랭피크리옹_AS모나코_210541_올랭피크 리옹_shotmap.svg)
 - **올랭피크리옹_OGC니스_210496**: [heatmap(OGC 니스)](viz/올랭피크리옹_OGC니스_210496_OGC 니스_heatmap.svg) · [network(OGC 니스)](viz/올랭피크리옹_OGC니스_210496_OGC 니스_network.svg) · [shotmap(OGC 니스)](viz/올랭피크리옹_OGC니스_210496_OGC 니스_shotmap.svg) · [heatmap(올랭피크 리옹)](viz/올랭피크리옹_OGC니스_210496_올랭피크 리옹_heatmap.svg) · [network(올랭피크 리옹)](viz/올랭피크리옹_OGC니스_210496_올랭피크 리옹_network.svg) · [shotmap(올랭피크 리옹)](viz/올랭피크리옹_OGC니스_210496_올랭피크 리옹_shotmap.svg)
 - **올랭피크리옹_르아브르AC_210450**: [heatmap(르아브르AC)](viz/올랭피크리옹_르아브르AC_210450_르아브르AC_heatmap.svg) · [network(르아브르AC)](viz/올랭피크리옹_르아브르AC_210450_르아브르AC_network.svg) · [shotmap(르아브르AC)](viz/올랭피크리옹_르아브르AC_210450_르아브르AC_shotmap.svg) · [heatmap(올랭피크 리옹)](viz/올랭피크리옹_르아브르AC_210450_올랭피크 리옹_heatmap.svg) · [network(올랭피크 리옹)](viz/올랭피크리옹_르아브르AC_210450_올랭피크 리옹_network.svg) · [shotmap(올랭피크 리옹)](viz/올랭피크리옹_르아브르AC_210450_올랭피크 리옹_shotmap.svg)
 - **올랭피크리옹_스타드렌_210478**: [heatmap(스타드 렌)](viz/올랭피크리옹_스타드렌_210478_스타드 렌_heatmap.svg) · [network(스타드 렌)](viz/올랭피크리옹_스타드렌_210478_스타드 렌_network.svg) · [shotmap(스타드 렌)](viz/올랭피크리옹_스타드렌_210478_스타드 렌_shotmap.svg) · [heatmap(올랭피크 리옹)](viz/올랭피크리옹_스타드렌_210478_올랭피크 리옹_heatmap.svg) · [network(올랭피크 리옹)](viz/올랭피크리옹_스타드렌_210478_올랭피크 리옹_network.svg) · [shotmap(올랭피크 리옹)](viz/올랭피크리옹_스타드렌_210478_올랭피크 리옹_shotmap.svg)
@@ -24816,6 +25056,7 @@
 - **우디네세_레체_210125**: [heatmap(레체)](viz/우디네세_레체_210125_레체_heatmap.svg) · [network(레체)](viz/우디네세_레체_210125_레체_network.svg) · [shotmap(레체)](viz/우디네세_레체_210125_레체_shotmap.svg) · [heatmap(우디네세)](viz/우디네세_레체_210125_우디네세_heatmap.svg) · [network(우디네세)](viz/우디네세_레체_210125_우디네세_network.svg) · [shotmap(우디네세)](viz/우디네세_레체_210125_우디네세_shotmap.svg)
 - **우디네세_칼리아리_210105**: [heatmap(우디네세)](viz/우디네세_칼리아리_210105_우디네세_heatmap.svg) · [network(우디네세)](viz/우디네세_칼리아리_210105_우디네세_network.svg) · [shotmap(우디네세)](viz/우디네세_칼리아리_210105_우디네세_shotmap.svg) · [heatmap(칼리아리)](viz/우디네세_칼리아리_210105_칼리아리_heatmap.svg) · [network(칼리아리)](viz/우디네세_칼리아리_210105_칼리아리_network.svg) · [shotmap(칼리아리)](viz/우디네세_칼리아리_210105_칼리아리_shotmap.svg)
 - **우디네세_코모_210065**: [heatmap(우디네세)](viz/우디네세_코모_210065_우디네세_heatmap.svg) · [network(우디네세)](viz/우디네세_코모_210065_우디네세_network.svg) · [shotmap(우디네세)](viz/우디네세_코모_210065_우디네세_shotmap.svg) · [heatmap(코모)](viz/우디네세_코모_210065_코모_heatmap.svg) · [network(코모)](viz/우디네세_코모_210065_코모_network.svg) · [shotmap(코모)](viz/우디네세_코모_210065_코모_shotmap.svg)
+- **우디네세_피오렌티나_210185**: [heatmap(우디네세)](viz/우디네세_피오렌티나_210185_우디네세_heatmap.svg) · [network(우디네세)](viz/우디네세_피오렌티나_210185_우디네세_network.svg) · [shotmap(우디네세)](viz/우디네세_피오렌티나_210185_우디네세_shotmap.svg) · [heatmap(피오렌티나)](viz/우디네세_피오렌티나_210185_피오렌티나_heatmap.svg) · [network(피오렌티나)](viz/우디네세_피오렌티나_210185_피오렌티나_network.svg) · [shotmap(피오렌티나)](viz/우디네세_피오렌티나_210185_피오렌티나_shotmap.svg)
 - **울버햄튼원더러스_더비카운티_214173**: [heatmap(더비 카운티)](viz/울버햄튼원더러스_더비카운티_214173_더비 카운티_heatmap.svg) · [network(더비 카운티)](viz/울버햄튼원더러스_더비카운티_214173_더비 카운티_network.svg) · [shotmap(더비 카운티)](viz/울버햄튼원더러스_더비카운티_214173_더비 카운티_shotmap.svg) · [heatmap(울버햄튼 원더러스)](viz/울버햄튼원더러스_더비카운티_214173_울버햄튼 원더러스_heatmap.svg) · [network(울버햄튼 원더러스)](viz/울버햄튼원더러스_더비카운티_214173_울버햄튼 원더러스_network.svg) · [shotmap(울버햄튼 원더러스)](viz/울버햄튼원더러스_더비카운티_214173_울버햄튼 원더러스_shotmap.svg)
 - **울버햄튼원더러스_볼턴원더러스_214088**: [heatmap(볼턴 원더러스)](viz/울버햄튼원더러스_볼턴원더러스_214088_볼턴 원더러스_heatmap.svg) · [network(볼턴 원더러스)](viz/울버햄튼원더러스_볼턴원더러스_214088_볼턴 원더러스_network.svg) · [shotmap(볼턴 원더러스)](viz/울버햄튼원더러스_볼턴원더러스_214088_볼턴 원더러스_shotmap.svg) · [heatmap(울버햄튼 원더러스)](viz/울버햄튼원더러스_볼턴원더러스_214088_울버햄튼 원더러스_heatmap.svg) · [network(울버햄튼 원더러스)](viz/울버햄튼원더러스_볼턴원더러스_214088_울버햄튼 원더러스_network.svg) · [shotmap(울버햄튼 원더러스)](viz/울버햄튼원더러스_볼턴원더러스_214088_울버햄튼 원더러스_shotmap.svg)
 - **울버햄튼원더러스_블랙번로버스_213974**: [heatmap(블랙번 로버스)](viz/울버햄튼원더러스_블랙번로버스_213974_블랙번 로버스_heatmap.svg) · [network(블랙번 로버스)](viz/울버햄튼원더러스_블랙번로버스_213974_블랙번 로버스_network.svg) · [shotmap(블랙번 로버스)](viz/울버햄튼원더러스_블랙번로버스_213974_블랙번 로버스_shotmap.svg) · [heatmap(울버햄튼 원더러스)](viz/울버햄튼원더러스_블랙번로버스_213974_울버햄튼 원더러스_heatmap.svg) · [network(울버햄튼 원더러스)](viz/울버햄튼원더러스_블랙번로버스_213974_울버햄튼 원더러스_network.svg) · [shotmap(울버햄튼 원더러스)](viz/울버햄튼원더러스_블랙번로버스_213974_울버햄튼 원더러스_shotmap.svg)
@@ -25023,6 +25264,7 @@
 - **코모_AS로마_210109**: [heatmap(AS로마)](viz/코모_AS로마_210109_AS로마_heatmap.svg) · [network(AS로마)](viz/코모_AS로마_210109_AS로마_network.svg) · [shotmap(AS로마)](viz/코모_AS로마_210109_AS로마_shotmap.svg) · [heatmap(코모)](viz/코모_AS로마_210109_코모_heatmap.svg) · [network(코모)](viz/코모_AS로마_210109_코모_network.svg) · [shotmap(코모)](viz/코모_AS로마_210109_코모_shotmap.svg)
 - **코모_베네치아_210150**: [heatmap(베네치아)](viz/코모_베네치아_210150_베네치아_heatmap.svg) · [network(베네치아)](viz/코모_베네치아_210150_베네치아_network.svg) · [shotmap(베네치아)](viz/코모_베네치아_210150_베네치아_shotmap.svg) · [heatmap(코모)](viz/코모_베네치아_210150_코모_heatmap.svg) · [network(코모)](viz/코모_베네치아_210150_코모_network.svg) · [shotmap(코모)](viz/코모_베네치아_210150_코모_shotmap.svg)
 - **코모_사수올로_210129**: [heatmap(사수올로)](viz/코모_사수올로_210129_사수올로_heatmap.svg) · [network(사수올로)](viz/코모_사수올로_210129_사수올로_network.svg) · [shotmap(사수올로)](viz/코모_사수올로_210129_사수올로_shotmap.svg) · [heatmap(코모)](viz/코모_사수올로_210129_코모_heatmap.svg) · [network(코모)](viz/코모_사수올로_210129_코모_network.svg) · [shotmap(코모)](viz/코모_사수올로_210129_코모_shotmap.svg)
+- **코모_유벤투스_210179**: [heatmap(유벤투스)](viz/코모_유벤투스_210179_유벤투스_heatmap.svg) · [network(유벤투스)](viz/코모_유벤투스_210179_유벤투스_network.svg) · [shotmap(유벤투스)](viz/코모_유벤투스_210179_유벤투스_shotmap.svg) · [heatmap(코모)](viz/코모_유벤투스_210179_코모_heatmap.svg) · [network(코모)](viz/코모_유벤투스_210179_코모_network.svg) · [shotmap(코모)](viz/코모_유벤투스_210179_코모_shotmap.svg)
 - **코모_칼리아리_210170**: [heatmap(칼리아리)](viz/코모_칼리아리_210170_칼리아리_heatmap.svg) · [network(칼리아리)](viz/코모_칼리아리_210170_칼리아리_network.svg) · [shotmap(칼리아리)](viz/코모_칼리아리_210170_칼리아리_shotmap.svg) · [heatmap(코모)](viz/코모_칼리아리_210170_코모_heatmap.svg) · [network(코모)](viz/코모_칼리아리_210170_코모_network.svg) · [shotmap(코모)](viz/코모_칼리아리_210170_코모_shotmap.svg)
 - **코모_파르마_210088**: [heatmap(코모)](viz/코모_파르마_210088_코모_heatmap.svg) · [network(코모)](viz/코모_파르마_210088_코모_network.svg) · [shotmap(코모)](viz/코모_파르마_210088_코모_shotmap.svg) · [heatmap(파르마)](viz/코모_파르마_210088_파르마_heatmap.svg) · [network(파르마)](viz/코모_파르마_210088_파르마_network.svg) · [shotmap(파르마)](viz/코모_파르마_210088_파르마_shotmap.svg)
 - **코번트리시티_뉴캐슬_209588**: [heatmap(뉴캐슬)](viz/코번트리시티_뉴캐슬_209588_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/코번트리시티_뉴캐슬_209588_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/코번트리시티_뉴캐슬_209588_뉴캐슬_shotmap.svg) · [heatmap(코번트리 시티)](viz/코번트리시티_뉴캐슬_209588_코번트리 시티_heatmap.svg) · [network(코번트리 시티)](viz/코번트리시티_뉴캐슬_209588_코번트리 시티_network.svg) · [shotmap(코번트리 시티)](viz/코번트리시티_뉴캐슬_209588_코번트리 시티_shotmap.svg)
@@ -25145,6 +25387,7 @@
 - **크리스탈팰리스_풀럼_187**: [heatmap(크리스탈 팰리스)](viz/크리스탈팰리스_풀럼_187_크리스탈 팰리스_heatmap.svg) · [network(크리스탈 팰리스)](viz/크리스탈팰리스_풀럼_187_크리스탈 팰리스_network.svg) · [shotmap(크리스탈 팰리스)](viz/크리스탈팰리스_풀럼_187_크리스탈 팰리스_shotmap.svg) · [heatmap(풀럼)](viz/크리스탈팰리스_풀럼_187_풀럼_heatmap.svg) · [network(풀럼)](viz/크리스탈팰리스_풀럼_187_풀럼_network.svg) · [shotmap(풀럼)](viz/크리스탈팰리스_풀럼_187_풀럼_shotmap.svg)
 - **크리스탈팰리스_풀럼_306752**: [heatmap(크리스탈 팰리스)](viz/크리스탈팰리스_풀럼_306752_크리스탈 팰리스_heatmap.svg) · [network(크리스탈 팰리스)](viz/크리스탈팰리스_풀럼_306752_크리스탈 팰리스_network.svg) · [shotmap(크리스탈 팰리스)](viz/크리스탈팰리스_풀럼_306752_크리스탈 팰리스_shotmap.svg) · [heatmap(풀럼)](viz/크리스탈팰리스_풀럼_306752_풀럼_heatmap.svg) · [network(풀럼)](viz/크리스탈팰리스_풀럼_306752_풀럼_network.svg) · [shotmap(풀럼)](viz/크리스탈팰리스_풀럼_306752_풀럼_shotmap.svg)
 - **크리스탈팰리스_풀럼_312173**: [heatmap(크리스탈 팰리스)](viz/크리스탈팰리스_풀럼_312173_크리스탈 팰리스_heatmap.svg) · [network(크리스탈 팰리스)](viz/크리스탈팰리스_풀럼_312173_크리스탈 팰리스_network.svg) · [shotmap(크리스탈 팰리스)](viz/크리스탈팰리스_풀럼_312173_크리스탈 팰리스_shotmap.svg) · [heatmap(풀럼)](viz/크리스탈팰리스_풀럼_312173_풀럼_heatmap.svg) · [network(풀럼)](viz/크리스탈팰리스_풀럼_312173_풀럼_network.svg) · [shotmap(풀럼)](viz/크리스탈팰리스_풀럼_312173_풀럼_shotmap.svg)
+- **크리스탈팰리스_헐시티_209647**: [heatmap(크리스탈 팰리스)](viz/크리스탈팰리스_헐시티_209647_크리스탈 팰리스_heatmap.svg) · [network(크리스탈 팰리스)](viz/크리스탈팰리스_헐시티_209647_크리스탈 팰리스_network.svg) · [shotmap(크리스탈 팰리스)](viz/크리스탈팰리스_헐시티_209647_크리스탈 팰리스_shotmap.svg) · [heatmap(헐 시티)](viz/크리스탈팰리스_헐시티_209647_헐 시티_heatmap.svg) · [network(헐 시티)](viz/크리스탈팰리스_헐시티_209647_헐 시티_network.svg) · [shotmap(헐 시티)](viz/크리스탈팰리스_헐시티_209647_헐 시티_shotmap.svg)
 - **크리스티안순_IK스타트_207023**: [heatmap(IK 스타트)](viz/크리스티안순_IK스타트_207023_IK 스타트_heatmap.svg) · [network(IK 스타트)](viz/크리스티안순_IK스타트_207023_IK 스타트_network.svg) · [shotmap(IK 스타트)](viz/크리스티안순_IK스타트_207023_IK 스타트_shotmap.svg) · [heatmap(크리스티안순)](viz/크리스티안순_IK스타트_207023_크리스티안순_heatmap.svg) · [network(크리스티안순)](viz/크리스티안순_IK스타트_207023_크리스티안순_network.svg) · [shotmap(크리스티안순)](viz/크리스티안순_IK스타트_207023_크리스티안순_shotmap.svg)
 - **크리스티안순_KFUM오슬로_207418**: [heatmap(KFUM 오슬로)](viz/크리스티안순_KFUM오슬로_207418_KFUM 오슬로_heatmap.svg) · [network(KFUM 오슬로)](viz/크리스티안순_KFUM오슬로_207418_KFUM 오슬로_network.svg) · [shotmap(KFUM 오슬로)](viz/크리스티안순_KFUM오슬로_207418_KFUM 오슬로_shotmap.svg) · [heatmap(크리스티안순)](viz/크리스티안순_KFUM오슬로_207418_크리스티안순_heatmap.svg) · [network(크리스티안순)](viz/크리스티안순_KFUM오슬로_207418_크리스티안순_network.svg) · [shotmap(크리스티안순)](viz/크리스티안순_KFUM오슬로_207418_크리스티안순_shotmap.svg)
 - **크리스티안순_로젠보르그_207076**: [heatmap(로젠보르그)](viz/크리스티안순_로젠보르그_207076_로젠보르그_heatmap.svg) · [network(로젠보르그)](viz/크리스티안순_로젠보르그_207076_로젠보르그_network.svg) · [shotmap(로젠보르그)](viz/크리스티안순_로젠보르그_207076_로젠보르그_shotmap.svg) · [heatmap(크리스티안순)](viz/크리스티안순_로젠보르그_207076_크리스티안순_heatmap.svg) · [network(크리스티안순)](viz/크리스티안순_로젠보르그_207076_크리스티안순_network.svg) · [shotmap(크리스티안순)](viz/크리스티안순_로젠보르그_207076_크리스티안순_shotmap.svg)
@@ -25274,6 +25517,7 @@
 - **툴루즈_라싱스트라스부르_210526**: [heatmap(라싱 스트라스부르)](viz/툴루즈_라싱스트라스부르_210526_라싱 스트라스부르_heatmap.svg) · [network(라싱 스트라스부르)](viz/툴루즈_라싱스트라스부르_210526_라싱 스트라스부르_network.svg) · [shotmap(라싱 스트라스부르)](viz/툴루즈_라싱스트라스부르_210526_라싱 스트라스부르_shotmap.svg) · [heatmap(툴루즈)](viz/툴루즈_라싱스트라스부르_210526_툴루즈_heatmap.svg) · [network(툴루즈)](viz/툴루즈_라싱스트라스부르_210526_툴루즈_network.svg) · [shotmap(툴루즈)](viz/툴루즈_라싱스트라스부르_210526_툴루즈_shotmap.svg)
 - **툴루즈_르아브르AC_210481**: [heatmap(르아브르AC)](viz/툴루즈_르아브르AC_210481_르아브르AC_heatmap.svg) · [network(르아브르AC)](viz/툴루즈_르아브르AC_210481_르아브르AC_network.svg) · [shotmap(르아브르AC)](viz/툴루즈_르아브르AC_210481_르아브르AC_shotmap.svg) · [heatmap(툴루즈)](viz/툴루즈_르아브르AC_210481_툴루즈_heatmap.svg) · [network(툴루즈)](viz/툴루즈_르아브르AC_210481_툴루즈_network.svg) · [shotmap(툴루즈)](viz/툴루즈_르아브르AC_210481_툴루즈_shotmap.svg)
 - **툴루즈_릴OSC_210462**: [heatmap(릴OSC)](viz/툴루즈_릴OSC_210462_릴OSC_heatmap.svg) · [network(릴OSC)](viz/툴루즈_릴OSC_210462_릴OSC_network.svg) · [shotmap(릴OSC)](viz/툴루즈_릴OSC_210462_릴OSC_shotmap.svg) · [heatmap(툴루즈)](viz/툴루즈_릴OSC_210462_툴루즈_heatmap.svg) · [network(툴루즈)](viz/툴루즈_릴OSC_210462_툴루즈_network.svg) · [shotmap(툴루즈)](viz/툴루즈_릴OSC_210462_툴루즈_shotmap.svg)
+- **툴루즈_스타드렌_210544**: [heatmap(스타드 렌)](viz/툴루즈_스타드렌_210544_스타드 렌_heatmap.svg) · [network(스타드 렌)](viz/툴루즈_스타드렌_210544_스타드 렌_network.svg) · [shotmap(스타드 렌)](viz/툴루즈_스타드렌_210544_스타드 렌_shotmap.svg) · [heatmap(툴루즈)](viz/툴루즈_스타드렌_210544_툴루즈_heatmap.svg) · [network(툴루즈)](viz/툴루즈_스타드렌_210544_툴루즈_network.svg) · [shotmap(툴루즈)](viz/툴루즈_스타드렌_210544_툴루즈_shotmap.svg)
 - **툴루즈_올랭피크리옹_210444**: [heatmap(올랭피크 리옹)](viz/툴루즈_올랭피크리옹_210444_올랭피크 리옹_heatmap.svg) · [network(올랭피크 리옹)](viz/툴루즈_올랭피크리옹_210444_올랭피크 리옹_network.svg) · [shotmap(올랭피크 리옹)](viz/툴루즈_올랭피크리옹_210444_올랭피크 리옹_shotmap.svg) · [heatmap(툴루즈)](viz/툴루즈_올랭피크리옹_210444_툴루즈_heatmap.svg) · [network(툴루즈)](viz/툴루즈_올랭피크리옹_210444_툴루즈_network.svg) · [shotmap(툴루즈)](viz/툴루즈_올랭피크리옹_210444_툴루즈_shotmap.svg)
 - **트롬쇠_KFUM오슬로_207097**: [heatmap(KFUM 오슬로)](viz/트롬쇠_KFUM오슬로_207097_KFUM 오슬로_heatmap.svg) · [network(KFUM 오슬로)](viz/트롬쇠_KFUM오슬로_207097_KFUM 오슬로_network.svg) · [shotmap(KFUM 오슬로)](viz/트롬쇠_KFUM오슬로_207097_KFUM 오슬로_shotmap.svg) · [heatmap(트롬쇠)](viz/트롬쇠_KFUM오슬로_207097_트롬쇠_heatmap.svg) · [network(트롬쇠)](viz/트롬쇠_KFUM오슬로_207097_트롬쇠_network.svg) · [shotmap(트롬쇠)](viz/트롬쇠_KFUM오슬로_207097_트롬쇠_shotmap.svg)
 - **트롬쇠_로젠보르그_206925**: [heatmap(로젠보르그)](viz/트롬쇠_로젠보르그_206925_로젠보르그_heatmap.svg) · [network(로젠보르그)](viz/트롬쇠_로젠보르그_206925_로젠보르그_network.svg) · [shotmap(로젠보르그)](viz/트롬쇠_로젠보르그_206925_로젠보르그_shotmap.svg) · [heatmap(트롬쇠)](viz/트롬쇠_로젠보르그_206925_트롬쇠_heatmap.svg) · [network(트롬쇠)](viz/트롬쇠_로젠보르그_206925_트롬쇠_network.svg) · [shotmap(트롬쇠)](viz/트롬쇠_로젠보르그_206925_트롬쇠_shotmap.svg)
@@ -25310,12 +25554,14 @@
 - **페예노르트_ADO덴하흐_210831**: [heatmap(ADO 덴하흐)](viz/페예노르트_ADO덴하흐_210831_ADO 덴하흐_heatmap.svg) · [network(ADO 덴하흐)](viz/페예노르트_ADO덴하흐_210831_ADO 덴하흐_network.svg) · [shotmap(ADO 덴하흐)](viz/페예노르트_ADO덴하흐_210831_ADO 덴하흐_shotmap.svg) · [heatmap(페예노르트)](viz/페예노르트_ADO덴하흐_210831_페예노르트_heatmap.svg) · [network(페예노르트)](viz/페예노르트_ADO덴하흐_210831_페예노르트_network.svg) · [shotmap(페예노르트)](viz/페예노르트_ADO덴하흐_210831_페예노르트_shotmap.svg)
 - **페예노르트_AZ알크마르_210863**: [heatmap(AZ 알크마르)](viz/페예노르트_AZ알크마르_210863_AZ 알크마르_heatmap.svg) · [network(AZ 알크마르)](viz/페예노르트_AZ알크마르_210863_AZ 알크마르_network.svg) · [shotmap(AZ 알크마르)](viz/페예노르트_AZ알크마르_210863_AZ 알크마르_shotmap.svg) · [heatmap(페예노르트)](viz/페예노르트_AZ알크마르_210863_페예노르트_heatmap.svg) · [network(페예노르트)](viz/페예노르트_AZ알크마르_210863_페예노르트_network.svg) · [shotmap(페예노르트)](viz/페예노르트_AZ알크마르_210863_페예노르트_shotmap.svg)
 - **페예노르트_FC위트레흐트_210858**: [heatmap(FC 위트레흐트)](viz/페예노르트_FC위트레흐트_210858_FC 위트레흐트_heatmap.svg) · [network(FC 위트레흐트)](viz/페예노르트_FC위트레흐트_210858_FC 위트레흐트_network.svg) · [shotmap(FC 위트레흐트)](viz/페예노르트_FC위트레흐트_210858_FC 위트레흐트_shotmap.svg) · [heatmap(페예노르트)](viz/페예노르트_FC위트레흐트_210858_페예노르트_heatmap.svg) · [network(페예노르트)](viz/페예노르트_FC위트레흐트_210858_페예노르트_network.svg) · [shotmap(페예노르트)](viz/페예노르트_FC위트레흐트_210858_페예노르트_shotmap.svg)
+- **페예노르트_아약스_210919**: [heatmap(아약스)](viz/페예노르트_아약스_210919_아약스_heatmap.svg) · [network(아약스)](viz/페예노르트_아약스_210919_아약스_network.svg) · [shotmap(아약스)](viz/페예노르트_아약스_210919_아약스_shotmap.svg) · [heatmap(페예노르트)](viz/페예노르트_아약스_210919_페예노르트_heatmap.svg) · [network(페예노르트)](viz/페예노르트_아약스_210919_페예노르트_network.svg) · [shotmap(페예노르트)](viz/페예노르트_아약스_210919_페예노르트_shotmap.svg)
 - **페예노르트_엑셀시오르로테르담_210911**: [heatmap(엑셀시오르 로테르담)](viz/페예노르트_엑셀시오르로테르담_210911_엑셀시오르 로테르담_heatmap.svg) · [network(엑셀시오르 로테르담)](viz/페예노르트_엑셀시오르로테르담_210911_엑셀시오르 로테르담_network.svg) · [shotmap(엑셀시오르 로테르담)](viz/페예노르트_엑셀시오르로테르담_210911_엑셀시오르 로테르담_shotmap.svg) · [heatmap(페예노르트)](viz/페예노르트_엑셀시오르로테르담_210911_페예노르트_heatmap.svg) · [network(페예노르트)](viz/페예노르트_엑셀시오르로테르담_210911_페예노르트_network.svg) · [shotmap(페예노르트)](viz/페예노르트_엑셀시오르로테르담_210911_페예노르트_shotmap.svg)
 - **페예노르트_포르투나시타르드_210889**: [heatmap(페예노르트)](viz/페예노르트_포르투나시타르드_210889_페예노르트_heatmap.svg) · [network(페예노르트)](viz/페예노르트_포르투나시타르드_210889_페예노르트_network.svg) · [shotmap(페예노르트)](viz/페예노르트_포르투나시타르드_210889_페예노르트_shotmap.svg) · [heatmap(포르투나 시타르드)](viz/페예노르트_포르투나시타르드_210889_포르투나 시타르드_heatmap.svg) · [network(포르투나 시타르드)](viz/페예노르트_포르투나시타르드_210889_포르투나 시타르드_network.svg) · [shotmap(포르투나 시타르드)](viz/페예노르트_포르투나시타르드_210889_포르투나 시타르드_shotmap.svg)
 - **페예노르트_호어헤드이글스_210815**: [heatmap(페예노르트)](viz/페예노르트_호어헤드이글스_210815_페예노르트_heatmap.svg) · [network(페예노르트)](viz/페예노르트_호어헤드이글스_210815_페예노르트_network.svg) · [shotmap(페예노르트)](viz/페예노르트_호어헤드이글스_210815_페예노르트_shotmap.svg) · [heatmap(호 어헤드 이글스)](viz/페예노르트_호어헤드이글스_210815_호 어헤드 이글스_heatmap.svg) · [network(호 어헤드 이글스)](viz/페예노르트_호어헤드이글스_210815_호 어헤드 이글스_network.svg) · [shotmap(호 어헤드 이글스)](viz/페예노르트_호어헤드이글스_210815_호 어헤드 이글스_shotmap.svg)
 - **포르투나시타르드_AZ알크마르_210817**: [heatmap(AZ 알크마르)](viz/포르투나시타르드_AZ알크마르_210817_AZ 알크마르_heatmap.svg) · [network(AZ 알크마르)](viz/포르투나시타르드_AZ알크마르_210817_AZ 알크마르_network.svg) · [shotmap(AZ 알크마르)](viz/포르투나시타르드_AZ알크마르_210817_AZ 알크마르_shotmap.svg) · [heatmap(포르투나 시타르드)](viz/포르투나시타르드_AZ알크마르_210817_포르투나 시타르드_heatmap.svg) · [network(포르투나 시타르드)](viz/포르투나시타르드_AZ알크마르_210817_포르투나 시타르드_network.svg) · [shotmap(포르투나 시타르드)](viz/포르투나시타르드_AZ알크마르_210817_포르투나 시타르드_shotmap.svg)
 - **포르투나시타르드_FC트벤테_210866**: [heatmap(FC 트벤테)](viz/포르투나시타르드_FC트벤테_210866_FC 트벤테_heatmap.svg) · [network(FC 트벤테)](viz/포르투나시타르드_FC트벤테_210866_FC 트벤테_network.svg) · [shotmap(FC 트벤테)](viz/포르투나시타르드_FC트벤테_210866_FC 트벤테_shotmap.svg) · [heatmap(포르투나 시타르드)](viz/포르투나시타르드_FC트벤테_210866_포르투나 시타르드_heatmap.svg) · [network(포르투나 시타르드)](viz/포르투나시타르드_FC트벤테_210866_포르투나 시타르드_network.svg) · [shotmap(포르투나 시타르드)](viz/포르투나시타르드_FC트벤테_210866_포르투나 시타르드_shotmap.svg)
 - **포르투나시타르드_SC캄뷔르_210812**: [heatmap(SC 캄뷔르)](viz/포르투나시타르드_SC캄뷔르_210812_SC 캄뷔르_heatmap.svg) · [network(SC 캄뷔르)](viz/포르투나시타르드_SC캄뷔르_210812_SC 캄뷔르_network.svg) · [shotmap(SC 캄뷔르)](viz/포르투나시타르드_SC캄뷔르_210812_SC 캄뷔르_shotmap.svg) · [heatmap(포르투나 시타르드)](viz/포르투나시타르드_SC캄뷔르_210812_포르투나 시타르드_heatmap.svg) · [network(포르투나 시타르드)](viz/포르투나시타르드_SC캄뷔르_210812_포르투나 시타르드_network.svg) · [shotmap(포르투나 시타르드)](viz/포르투나시타르드_SC캄뷔르_210812_포르투나 시타르드_shotmap.svg)
+- **포르투나시타르드_sc헤렌베인_210920**: [heatmap(sc 헤렌베인)](viz/포르투나시타르드_sc헤렌베인_210920_sc 헤렌베인_heatmap.svg) · [network(sc 헤렌베인)](viz/포르투나시타르드_sc헤렌베인_210920_sc 헤렌베인_network.svg) · [shotmap(sc 헤렌베인)](viz/포르투나시타르드_sc헤렌베인_210920_sc 헤렌베인_shotmap.svg) · [heatmap(포르투나 시타르드)](viz/포르투나시타르드_sc헤렌베인_210920_포르투나 시타르드_heatmap.svg) · [network(포르투나 시타르드)](viz/포르투나시타르드_sc헤렌베인_210920_포르투나 시타르드_network.svg) · [shotmap(포르투나 시타르드)](viz/포르투나시타르드_sc헤렌베인_210920_포르투나 시타르드_shotmap.svg)
 - **포르투나시타르드_아약스_210847**: [heatmap(아약스)](viz/포르투나시타르드_아약스_210847_아약스_heatmap.svg) · [network(아약스)](viz/포르투나시타르드_아약스_210847_아약스_network.svg) · [shotmap(아약스)](viz/포르투나시타르드_아약스_210847_아약스_shotmap.svg) · [heatmap(포르투나 시타르드)](viz/포르투나시타르드_아약스_210847_포르투나 시타르드_heatmap.svg) · [network(포르투나 시타르드)](viz/포르투나시타르드_아약스_210847_포르투나 시타르드_network.svg) · [shotmap(포르투나 시타르드)](viz/포르투나시타르드_아약스_210847_포르투나 시타르드_shotmap.svg)
 - **포르투나시타르드_엑셀시오르로테르담_210884**: [heatmap(엑셀시오르 로테르담)](viz/포르투나시타르드_엑셀시오르로테르담_210884_엑셀시오르 로테르담_heatmap.svg) · [network(엑셀시오르 로테르담)](viz/포르투나시타르드_엑셀시오르로테르담_210884_엑셀시오르 로테르담_network.svg) · [shotmap(엑셀시오르 로테르담)](viz/포르투나시타르드_엑셀시오르로테르담_210884_엑셀시오르 로테르담_shotmap.svg) · [heatmap(포르투나 시타르드)](viz/포르투나시타르드_엑셀시오르로테르담_210884_포르투나 시타르드_heatmap.svg) · [network(포르투나 시타르드)](viz/포르투나시타르드_엑셀시오르로테르담_210884_포르투나 시타르드_network.svg) · [shotmap(포르투나 시타르드)](viz/포르투나시타르드_엑셀시오르로테르담_210884_포르투나 시타르드_shotmap.svg)
 - **포르투나시타르드_텔스타르_210899**: [heatmap(텔스타르)](viz/포르투나시타르드_텔스타르_210899_텔스타르_heatmap.svg) · [network(텔스타르)](viz/포르투나시타르드_텔스타르_210899_텔스타르_network.svg) · [shotmap(텔스타르)](viz/포르투나시타르드_텔스타르_210899_텔스타르_shotmap.svg) · [heatmap(포르투나 시타르드)](viz/포르투나시타르드_텔스타르_210899_포르투나 시타르드_heatmap.svg) · [network(포르투나 시타르드)](viz/포르투나시타르드_텔스타르_210899_포르투나 시타르드_network.svg) · [shotmap(포르투나 시타르드)](viz/포르투나시타르드_텔스타르_210899_포르투나 시타르드_shotmap.svg)
@@ -25376,6 +25622,7 @@
 - **풀럼_맨체스터유나이티드_312223**: [heatmap(맨체스터 유나이티드)](viz/풀럼_맨체스터유나이티드_312223_맨체스터 유나이티드_heatmap.svg) · [network(맨체스터 유나이티드)](viz/풀럼_맨체스터유나이티드_312223_맨체스터 유나이티드_network.svg) · [shotmap(맨체스터 유나이티드)](viz/풀럼_맨체스터유나이티드_312223_맨체스터 유나이티드_shotmap.svg) · [heatmap(풀럼)](viz/풀럼_맨체스터유나이티드_312223_풀럼_heatmap.svg) · [network(풀럼)](viz/풀럼_맨체스터유나이티드_312223_풀럼_network.svg) · [shotmap(풀럼)](viz/풀럼_맨체스터유나이티드_312223_풀럼_shotmap.svg)
 - **풀럼_본머스_160022**: [heatmap(본머스)](viz/풀럼_본머스_160022_본머스_heatmap.svg) · [network(본머스)](viz/풀럼_본머스_160022_본머스_network.svg) · [shotmap(본머스)](viz/풀럼_본머스_160022_본머스_shotmap.svg) · [heatmap(풀럼)](viz/풀럼_본머스_160022_풀럼_heatmap.svg) · [network(풀럼)](viz/풀럼_본머스_160022_풀럼_network.svg) · [shotmap(풀럼)](viz/풀럼_본머스_160022_풀럼_shotmap.svg)
 - **풀럼_본머스_160355**: [heatmap(본머스)](viz/풀럼_본머스_160355_본머스_heatmap.svg) · [network(본머스)](viz/풀럼_본머스_160355_본머스_network.svg) · [shotmap(본머스)](viz/풀럼_본머스_160355_본머스_shotmap.svg) · [heatmap(풀럼)](viz/풀럼_본머스_160355_풀럼_heatmap.svg) · [network(풀럼)](viz/풀럼_본머스_160355_풀럼_network.svg) · [shotmap(풀럼)](viz/풀럼_본머스_160355_풀럼_shotmap.svg)
+- **풀럼_본머스_209649**: [heatmap(본머스)](viz/풀럼_본머스_209649_본머스_heatmap.svg) · [network(본머스)](viz/풀럼_본머스_209649_본머스_network.svg) · [shotmap(본머스)](viz/풀럼_본머스_209649_본머스_shotmap.svg) · [heatmap(풀럼)](viz/풀럼_본머스_209649_풀럼_heatmap.svg) · [network(풀럼)](viz/풀럼_본머스_209649_풀럼_network.svg) · [shotmap(풀럼)](viz/풀럼_본머스_209649_풀럼_shotmap.svg)
 - **풀럼_본머스_306835**: [heatmap(본머스)](viz/풀럼_본머스_306835_본머스_heatmap.svg) · [network(본머스)](viz/풀럼_본머스_306835_본머스_network.svg) · [shotmap(본머스)](viz/풀럼_본머스_306835_본머스_shotmap.svg) · [heatmap(풀럼)](viz/풀럼_본머스_306835_풀럼_heatmap.svg) · [network(풀럼)](viz/풀럼_본머스_306835_풀럼_network.svg) · [shotmap(풀럼)](viz/풀럼_본머스_306835_풀럼_shotmap.svg)
 - **풀럼_본머스_312354**: [heatmap(본머스)](viz/풀럼_본머스_312354_본머스_heatmap.svg) · [network(본머스)](viz/풀럼_본머스_312354_본머스_network.svg) · [shotmap(본머스)](viz/풀럼_본머스_312354_본머스_shotmap.svg) · [heatmap(풀럼)](viz/풀럼_본머스_312354_풀럼_heatmap.svg) · [network(풀럼)](viz/풀럼_본머스_312354_풀럼_network.svg) · [shotmap(풀럼)](viz/풀럼_본머스_312354_풀럼_shotmap.svg)
 - **풀럼_본머스_357**: [heatmap(본머스)](viz/풀럼_본머스_357_본머스_heatmap.svg) · [network(본머스)](viz/풀럼_본머스_357_본머스_network.svg) · [shotmap(본머스)](viz/풀럼_본머스_357_본머스_shotmap.svg) · [heatmap(풀럼)](viz/풀럼_본머스_357_풀럼_heatmap.svg) · [network(풀럼)](viz/풀럼_본머스_357_풀럼_network.svg) · [shotmap(풀럼)](viz/풀럼_본머스_357_풀럼_shotmap.svg)
@@ -25435,6 +25682,7 @@
 - **프레드릭스타_비킹_206944**: [heatmap(비킹)](viz/프레드릭스타_비킹_206944_비킹_heatmap.svg) · [network(비킹)](viz/프레드릭스타_비킹_206944_비킹_network.svg) · [shotmap(비킹)](viz/프레드릭스타_비킹_206944_비킹_shotmap.svg) · [heatmap(프레드릭스타)](viz/프레드릭스타_비킹_206944_프레드릭스타_heatmap.svg) · [network(프레드릭스타)](viz/프레드릭스타_비킹_206944_프레드릭스타_network.svg) · [shotmap(프레드릭스타)](viz/프레드릭스타_비킹_206944_프레드릭스타_shotmap.svg)
 - **프레드릭스타_사르프스보르그08_207069**: [heatmap(사르프스보르그 08)](viz/프레드릭스타_사르프스보르그08_207069_사르프스보르그 08_heatmap.svg) · [network(사르프스보르그 08)](viz/프레드릭스타_사르프스보르그08_207069_사르프스보르그 08_network.svg) · [shotmap(사르프스보르그 08)](viz/프레드릭스타_사르프스보르그08_207069_사르프스보르그 08_shotmap.svg) · [heatmap(프레드릭스타)](viz/프레드릭스타_사르프스보르그08_207069_프레드릭스타_heatmap.svg) · [network(프레드릭스타)](viz/프레드릭스타_사르프스보르그08_207069_프레드릭스타_network.svg) · [shotmap(프레드릭스타)](viz/프레드릭스타_사르프스보르그08_207069_프레드릭스타_shotmap.svg)
 - **프레드릭스타_산네피오르_207030**: [heatmap(산네피오르)](viz/프레드릭스타_산네피오르_207030_산네피오르_heatmap.svg) · [network(산네피오르)](viz/프레드릭스타_산네피오르_207030_산네피오르_network.svg) · [shotmap(산네피오르)](viz/프레드릭스타_산네피오르_207030_산네피오르_shotmap.svg) · [heatmap(프레드릭스타)](viz/프레드릭스타_산네피오르_207030_프레드릭스타_heatmap.svg) · [network(프레드릭스타)](viz/프레드릭스타_산네피오르_207030_프레드릭스타_network.svg) · [shotmap(프레드릭스타)](viz/프레드릭스타_산네피오르_207030_프레드릭스타_shotmap.svg)
+- **프레드릭스타_올레순_207125**: [heatmap(올레순)](viz/프레드릭스타_올레순_207125_올레순_heatmap.svg) · [network(올레순)](viz/프레드릭스타_올레순_207125_올레순_network.svg) · [shotmap(올레순)](viz/프레드릭스타_올레순_207125_올레순_shotmap.svg) · [heatmap(프레드릭스타)](viz/프레드릭스타_올레순_207125_프레드릭스타_heatmap.svg) · [network(프레드릭스타)](viz/프레드릭스타_올레순_207125_프레드릭스타_network.svg) · [shotmap(프레드릭스타)](viz/프레드릭스타_올레순_207125_프레드릭스타_shotmap.svg)
 - **프레드릭스타_크리스티안순_207046**: [heatmap(크리스티안순)](viz/프레드릭스타_크리스티안순_207046_크리스티안순_heatmap.svg) · [network(크리스티안순)](viz/프레드릭스타_크리스티안순_207046_크리스티안순_network.svg) · [shotmap(크리스티안순)](viz/프레드릭스타_크리스티안순_207046_크리스티안순_shotmap.svg) · [heatmap(프레드릭스타)](viz/프레드릭스타_크리스티안순_207046_프레드릭스타_heatmap.svg) · [network(프레드릭스타)](viz/프레드릭스타_크리스티안순_207046_프레드릭스타_network.svg) · [shotmap(프레드릭스타)](viz/프레드릭스타_크리스티안순_207046_프레드릭스타_shotmap.svg)
 - **프레드릭스타_트롬쇠_207086**: [heatmap(트롬쇠)](viz/프레드릭스타_트롬쇠_207086_트롬쇠_heatmap.svg) · [network(트롬쇠)](viz/프레드릭스타_트롬쇠_207086_트롬쇠_network.svg) · [shotmap(트롬쇠)](viz/프레드릭스타_트롬쇠_207086_트롬쇠_shotmap.svg) · [heatmap(프레드릭스타)](viz/프레드릭스타_트롬쇠_207086_프레드릭스타_heatmap.svg) · [network(프레드릭스타)](viz/프레드릭스타_트롬쇠_207086_프레드릭스타_network.svg) · [shotmap(프레드릭스타)](viz/프레드릭스타_트롬쇠_207086_프레드릭스타_shotmap.svg)
 - **프레드릭스타_함캄_206972**: [heatmap(프레드릭스타)](viz/프레드릭스타_함캄_206972_프레드릭스타_heatmap.svg) · [network(프레드릭스타)](viz/프레드릭스타_함캄_206972_프레드릭스타_network.svg) · [shotmap(프레드릭스타)](viz/프레드릭스타_함캄_206972_프레드릭스타_shotmap.svg) · [heatmap(함캄)](viz/프레드릭스타_함캄_206972_함캄_heatmap.svg) · [network(함캄)](viz/프레드릭스타_함캄_206972_함캄_network.svg) · [shotmap(함캄)](viz/프레드릭스타_함캄_206972_함캄_shotmap.svg)
