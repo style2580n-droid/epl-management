@@ -293079,7 +293079,7 @@
         "match": {
             "id": 1404126105,
             "round": "Semi-finals",
-            "date": "2026-11-19T21:00:00.000Z",
+            "date": "2026-11-30T23:30:00.000Z",
             "country": {
                 "code": "UY",
                 "name": "Uruguay",
@@ -293091,7 +293091,7 @@
                     "current": null,
                     "penalties": null
                 },
-                "description": "Postponed"
+                "description": "Not started"
             },
             "awayTeam": {
                 "id": 2003187,
@@ -293128,7 +293128,7 @@
                 }
             }
         ],
-        "collected_at": "2026-11-19T22:36:22.784698+00:00"
+        "collected_at": "2026-11-30T13:04:37.445673+00:00"
     },
     "1395984588": {
         "match": {
@@ -322577,5 +322577,1050 @@
             }
         ],
         "collected_at": "2026-11-29T22:04:07.648396+00:00"
+    },
+    "1406645916": {
+        "match": {
+            "id": 1406645916,
+            "round": "Final",
+            "date": "2026-11-30T23:30:00.000Z",
+            "country": {
+                "code": "VE",
+                "name": "Venezuela",
+                "logo": "https://highlightly.net/soccer/images/countries/VE.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 2389541,
+                "logo": "https://highlightly.net/soccer/images/teams/2389541.png",
+                "name": "Deportivo Táchira"
+            },
+            "homeTeam": {
+                "id": 16004690,
+                "logo": null,
+                "name": "Academia Anzoátegui"
+            },
+            "league": {
+                "id": 947947,
+                "logo": null,
+                "name": "Copa Venezuela",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 16004690,
+                    "logo": null,
+                    "name": "Academia Anzoátegui"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2389541,
+                    "logo": "https://highlightly.net/soccer/images/teams/2389541.png",
+                    "name": "Deportivo Táchira"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:37.242174+00:00"
+    },
+    "1406701231": {
+        "match": {
+            "id": 1406701231,
+            "round": "Friendly International Women",
+            "date": "2026-11-30T23:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 14420128,
+                "logo": "https://highlightly.net/soccer/images/teams/14420128.png",
+                "name": "Uruguay Women"
+            },
+            "homeTeam": {
+                "id": 14403108,
+                "logo": null,
+                "name": "Bolivia Women"
+            },
+            "league": {
+                "id": 567550,
+                "logo": "https://highlightly.net/soccer/images/leagues/567550.png",
+                "name": "Friendlies Women",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 14403108,
+                    "logo": null,
+                    "name": "Bolivia Women"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 14420128,
+                    "logo": "https://highlightly.net/soccer/images/teams/14420128.png",
+                    "name": "Uruguay Women"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:37.719870+00:00"
+    },
+    "1404338855": {
+        "match": {
+            "id": 1404338855,
+            "round": "Final",
+            "date": "2026-11-30T23:00:00.000Z",
+            "country": {
+                "code": "BR",
+                "name": "Brazil",
+                "logo": "https://highlightly.net/soccer/images/countries/BR.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 11062082,
+                "logo": null,
+                "name": "Corinthians U20"
+            },
+            "homeTeam": {
+                "id": 11036552,
+                "logo": null,
+                "name": "Palmeiras U20"
+            },
+            "league": {
+                "id": 924970,
+                "logo": null,
+                "name": "Paulista - U20",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 11036552,
+                    "logo": null,
+                    "name": "Palmeiras U20"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 11062082,
+                    "logo": null,
+                    "name": "Corinthians U20"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:38.012580+00:00"
+    },
+    "1406997379": {
+        "match": {
+            "id": 1406997379,
+            "round": "Regular Season - 12",
+            "date": "2026-11-30T22:05:00.000Z",
+            "country": {
+                "code": "JM",
+                "name": "Jamaica",
+                "logo": "https://highlightly.net/soccer/images/countries/JM.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 5453141,
+                "logo": "https://highlightly.net/soccer/images/teams/5453141.png",
+                "name": "Molynes United"
+            },
+            "homeTeam": {
+                "id": 2934181,
+                "logo": "https://highlightly.net/soccer/images/teams/2934181.png",
+                "name": "Waterhouse"
+            },
+            "league": {
+                "id": 274806,
+                "logo": "https://highlightly.net/soccer/images/leagues/274806.png",
+                "name": "Premier League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2934181,
+                    "logo": "https://highlightly.net/soccer/images/teams/2934181.png",
+                    "name": "Waterhouse"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 5453141,
+                    "logo": "https://highlightly.net/soccer/images/teams/5453141.png",
+                    "name": "Molynes United"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:38.269348+00:00"
+    },
+    "1406690168": {
+        "match": {
+            "id": 1406690168,
+            "round": "Semi-finals",
+            "date": "2026-11-30T22:00:00.000Z",
+            "country": {
+                "code": "BR",
+                "name": "Brazil",
+                "logo": "https://highlightly.net/soccer/images/countries/BR.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 15998733,
+                "logo": null,
+                "name": "Pague Menos"
+            },
+            "homeTeam": {
+                "id": 22247626,
+                "logo": null,
+                "name": "Vila Real"
+            },
+            "league": {
+                "id": 992199,
+                "logo": null,
+                "name": "Copa Fares Lopes",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 22247626,
+                    "logo": null,
+                    "name": "Vila Real"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 15998733,
+                    "logo": null,
+                    "name": "Pague Menos"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:38.536419+00:00"
+    },
+    "1405584719": {
+        "match": {
+            "id": 1405584719,
+            "round": "Semi-finals",
+            "date": "2026-11-30T22:00:00.000Z",
+            "country": {
+                "code": "BR",
+                "name": "Brazil",
+                "logo": "https://highlightly.net/soccer/images/countries/BR.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 22890131,
+                "logo": null,
+                "name": "Dendele"
+            },
+            "homeTeam": {
+                "id": 22895237,
+                "logo": null,
+                "name": "Loud"
+            },
+            "league": {
+                "id": 1026239,
+                "logo": null,
+                "name": "Kings Cup",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 22895237,
+                    "logo": null,
+                    "name": "Loud"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 22890131,
+                    "logo": null,
+                    "name": "Dendele"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:38.799111+00:00"
+    },
+    "1405583868": {
+        "match": {
+            "id": 1405583868,
+            "round": "Semi-finals",
+            "date": "2026-11-30T21:00:00.000Z",
+            "country": {
+                "code": "BR",
+                "name": "Brazil",
+                "logo": "https://highlightly.net/soccer/images/countries/BR.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 22893535,
+                "logo": null,
+                "name": "Furia"
+            },
+            "homeTeam": {
+                "id": 22892684,
+                "logo": null,
+                "name": "Funkbol"
+            },
+            "league": {
+                "id": 1026239,
+                "logo": null,
+                "name": "Kings Cup",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 22892684,
+                    "logo": null,
+                    "name": "Funkbol"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 22893535,
+                    "logo": null,
+                    "name": "Furia"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:39.047673+00:00"
+    },
+    "1395505475": {
+        "match": {
+            "id": 1395505475,
+            "round": "Relegation Group - 8",
+            "date": "2026-11-30T20:30:00.000Z",
+            "country": {
+                "code": "EC",
+                "name": "Ecuador",
+                "logo": "https://highlightly.net/soccer/images/countries/EC.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 980285,
+                "logo": "https://highlightly.net/soccer/images/teams/980285.png",
+                "name": "Tecnico Universitario"
+            },
+            "homeTeam": {
+                "id": 989646,
+                "logo": "https://highlightly.net/soccer/images/teams/989646.png",
+                "name": "Mushuc Runa"
+            },
+            "league": {
+                "id": 206726,
+                "logo": "https://highlightly.net/soccer/images/leagues/206726.png",
+                "name": "Liga Pro",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 989646,
+                    "logo": "https://highlightly.net/soccer/images/teams/989646.png",
+                    "name": "Mushuc Runa"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 980285,
+                    "logo": "https://highlightly.net/soccer/images/teams/980285.png",
+                    "name": "Tecnico Universitario"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:39.302524+00:00"
+    },
+    "1340792132": {
+        "match": {
+            "id": 1340792132,
+            "round": "Regular Season - 12",
+            "date": "2026-11-30T20:15:00.000Z",
+            "country": {
+                "code": "PT",
+                "name": "Portugal",
+                "logo": "https://highlightly.net/soccer/images/countries/PT.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 185451,
+                "logo": "https://highlightly.net/soccer/images/teams/185451.png",
+                "name": "SC Braga"
+            },
+            "homeTeam": {
+                "id": 4014100,
+                "logo": "https://highlightly.net/soccer/images/teams/4014100.png",
+                "name": "Casa Pia AC"
+            },
+            "league": {
+                "id": 80778,
+                "logo": "https://highlightly.net/soccer/images/leagues/80778.png",
+                "name": "Primeira Liga",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 4014100,
+                    "logo": "https://highlightly.net/soccer/images/teams/4014100.png",
+                    "name": "Casa Pia AC"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 185451,
+                    "logo": "https://highlightly.net/soccer/images/teams/185451.png",
+                    "name": "SC Braga"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:39.558200+00:00"
+    },
+    "1340791281": {
+        "match": {
+            "id": 1340791281,
+            "round": "Regular Season - 12",
+            "date": "2026-11-30T20:15:00.000Z",
+            "country": {
+                "code": "PT",
+                "name": "Portugal",
+                "logo": "https://highlightly.net/soccer/images/countries/PT.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 206726,
+                "logo": "https://highlightly.net/soccer/images/teams/206726.png",
+                "name": "Famalicao"
+            },
+            "homeTeam": {
+                "id": 180345,
+                "logo": "https://highlightly.net/soccer/images/teams/180345.png",
+                "name": "Benfica"
+            },
+            "league": {
+                "id": 80778,
+                "logo": "https://highlightly.net/soccer/images/leagues/80778.png",
+                "name": "Primeira Liga",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 180345,
+                    "logo": "https://highlightly.net/soccer/images/teams/180345.png",
+                    "name": "Benfica"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 206726,
+                    "logo": "https://highlightly.net/soccer/images/teams/206726.png",
+                    "name": "Famalicao"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:39.794404+00:00"
+    },
+    "1405638332": {
+        "match": {
+            "id": 1405638332,
+            "round": "Regular Season - 8",
+            "date": "2026-11-30T20:00:00.000Z",
+            "country": {
+                "code": "MA",
+                "name": "Morocco",
+                "logo": "https://highlightly.net/soccer/images/countries/MA.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 828807,
+                "logo": "https://highlightly.net/soccer/images/teams/828807.png",
+                "name": "Hassania Agadir"
+            },
+            "homeTeam": {
+                "id": 829658,
+                "logo": "https://highlightly.net/soccer/images/teams/829658.png",
+                "name": "Ittihad Tanger"
+            },
+            "league": {
+                "id": 170984,
+                "logo": "https://highlightly.net/soccer/images/leagues/170984.png",
+                "name": "Botola Pro",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 829658,
+                    "logo": "https://highlightly.net/soccer/images/teams/829658.png",
+                    "name": "Ittihad Tanger"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 828807,
+                    "logo": "https://highlightly.net/soccer/images/teams/828807.png",
+                    "name": "Hassania Agadir"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:40.064480+00:00"
+    },
+    "1336468201": {
+        "match": {
+            "id": 1336468201,
+            "round": "Regular Season - 14",
+            "date": "2026-11-30T20:00:00.000Z",
+            "country": {
+                "code": "ES",
+                "name": "Spain",
+                "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 465430,
+                "logo": "https://highlightly.net/soccer/images/teams/465430.png",
+                "name": "Getafe"
+            },
+            "homeTeam": {
+                "id": 460324,
+                "logo": "https://highlightly.net/soccer/images/teams/460324.png",
+                "name": "Espanyol"
+            },
+            "league": {
+                "id": 119924,
+                "logo": "https://highlightly.net/soccer/images/leagues/119924.png",
+                "name": "La Liga",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 460324,
+                    "logo": "https://highlightly.net/soccer/images/teams/460324.png",
+                    "name": "Espanyol"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 465430,
+                    "logo": "https://highlightly.net/soccer/images/teams/465430.png",
+                    "name": "Getafe"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:40.325661+00:00"
+    },
+    "1319227792": {
+        "match": {
+            "id": 1319227792,
+            "round": "Regular Season - 13",
+            "date": "2026-11-30T19:45:00.000Z",
+            "country": {
+                "code": "IT",
+                "name": "Italy",
+                "logo": "https://highlightly.net/soccer/images/countries/IT.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 416923,
+                "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+                "name": "AC Milan"
+            },
+            "homeTeam": {
+                "id": 417774,
+                "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+                "name": "Cagliari"
+            },
+            "league": {
+                "id": 115669,
+                "logo": "https://highlightly.net/soccer/images/leagues/115669.png",
+                "name": "Serie A",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 417774,
+                    "logo": "https://highlightly.net/soccer/images/teams/417774.png",
+                    "name": "Cagliari"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 416923,
+                    "logo": "https://highlightly.net/soccer/images/teams/416923.png",
+                    "name": "AC Milan"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:40.563754+00:00"
+    },
+    "1362984510": {
+        "match": {
+            "id": 1362984510,
+            "round": "Regular Season - 14",
+            "date": "2026-11-30T19:30:00.000Z",
+            "country": {
+                "code": "IT",
+                "name": "Italy",
+                "logo": "https://highlightly.net/soccer/images/countries/IT.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 450112,
+                "logo": "https://highlightly.net/soccer/images/teams/450112.png",
+                "name": "Avellino"
+            },
+            "homeTeam": {
+                "id": 1436421,
+                "logo": "https://highlightly.net/soccer/images/teams/1436421.png",
+                "name": "Catanzaro"
+            },
+            "league": {
+                "id": 116520,
+                "logo": "https://highlightly.net/soccer/images/leagues/116520.png",
+                "name": "Serie B",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1436421,
+                    "logo": "https://highlightly.net/soccer/images/teams/1436421.png",
+                    "name": "Catanzaro"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 450112,
+                    "logo": "https://highlightly.net/soccer/images/teams/450112.png",
+                    "name": "Avellino"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:40.799435+00:00"
+    },
+    "1336109079": {
+        "match": {
+            "id": 1336109079,
+            "round": "Regular Season - 16",
+            "date": "2026-11-30T19:30:00.000Z",
+            "country": {
+                "code": "ES",
+                "name": "Spain",
+                "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 8145705,
+                "logo": "https://highlightly.net/soccer/images/teams/8145705.png",
+                "name": "Celta de Vigo II"
+            },
+            "homeTeam": {
+                "id": 611802,
+                "logo": "https://highlightly.net/soccer/images/teams/611802.png",
+                "name": "Oviedo"
+            },
+            "league": {
+                "id": 120775,
+                "logo": "https://highlightly.net/soccer/images/leagues/120775.png",
+                "name": "Segunda División",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 611802,
+                    "logo": "https://highlightly.net/soccer/images/teams/611802.png",
+                    "name": "Oviedo"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 8145705,
+                    "logo": "https://highlightly.net/soccer/images/teams/8145705.png",
+                    "name": "Celta de Vigo II"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:41.056633+00:00"
+    },
+    "1337692790": {
+        "match": {
+            "id": 1337692790,
+            "round": "Regular Season - 15",
+            "date": "2026-11-30T19:15:00.000Z",
+            "country": {
+                "code": "HU",
+                "name": "Hungary",
+                "logo": "https://highlightly.net/soccer/images/countries/HU.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 2046588,
+                "logo": "https://highlightly.net/soccer/images/teams/2046588.png",
+                "name": "Soroksar"
+            },
+            "homeTeam": {
+                "id": 4350245,
+                "logo": "https://highlightly.net/soccer/images/teams/4350245.png",
+                "name": "Kecskeméti TE"
+            },
+            "league": {
+                "id": 232256,
+                "logo": "https://highlightly.net/soccer/images/leagues/232256.png",
+                "name": "NB II",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 4350245,
+                    "logo": "https://highlightly.net/soccer/images/teams/4350245.png",
+                    "name": "Kecskeméti TE"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2046588,
+                    "logo": "https://highlightly.net/soccer/images/teams/2046588.png",
+                    "name": "Soroksar"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:41.270403+00:00"
+    },
+    "1407095244": {
+        "match": {
+            "id": 1407095244,
+            "round": "Group Stage",
+            "date": "2026-11-30T19:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 23107136,
+                "logo": null,
+                "name": "Morocco U23 Women"
+            },
+            "homeTeam": {
+                "id": 16248076,
+                "logo": null,
+                "name": "Burkina Faso Women"
+            },
+            "league": {
+                "id": 567550,
+                "logo": "https://highlightly.net/soccer/images/leagues/567550.png",
+                "name": "Friendlies Women",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 16248076,
+                    "logo": null,
+                    "name": "Burkina Faso Women"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 23107136,
+                    "logo": null,
+                    "name": "Morocco U23 Women"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:41.499205+00:00"
+    },
+    "1405341333": {
+        "match": {
+            "id": 1405341333,
+            "round": "Friendly International Women",
+            "date": "2026-11-30T19:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 23071394,
+                "logo": null,
+                "name": "France U23 Women"
+            },
+            "homeTeam": {
+                "id": 23130113,
+                "logo": null,
+                "name": "Scotland U23 Women"
+            },
+            "league": {
+                "id": 567550,
+                "logo": "https://highlightly.net/soccer/images/leagues/567550.png",
+                "name": "Friendlies Women",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 23130113,
+                    "logo": null,
+                    "name": "Scotland U23 Women"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 23071394,
+                    "logo": null,
+                    "name": "France U23 Women"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:41.758432+00:00"
+    },
+    "1396568374": {
+        "match": {
+            "id": 1396568374,
+            "round": "Friendly International Women",
+            "date": "2026-11-30T19:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 23047566,
+                "logo": null,
+                "name": "Belgium U23 Women"
+            },
+            "homeTeam": {
+                "id": 23062884,
+                "logo": null,
+                "name": "England U23 Women"
+            },
+            "league": {
+                "id": 567550,
+                "logo": "https://highlightly.net/soccer/images/leagues/567550.png",
+                "name": "Friendlies Women",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 23062884,
+                    "logo": null,
+                    "name": "England U23 Women"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 23047566,
+                    "logo": null,
+                    "name": "Belgium U23 Women"
+                }
+            }
+        ],
+        "collected_at": "2026-11-30T13:04:41.991695+00:00"
     }
 }
