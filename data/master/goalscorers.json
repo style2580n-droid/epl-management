@@ -41097,6 +41097,58 @@
  ],
  "seriea": [
   {
+   "home": "칼리아리",
+   "away": "AC밀란",
+   "date": "2026-12-01",
+   "eid": 210178,
+   "goals": [
+    {
+     "scorer": "A. Rabiot",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 8,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "레체",
+   "away": "아탈란타",
+   "date": "2026-12-01",
+   "eid": 210182,
+   "goals": [
+    {
+     "scorer": "M. Berisha",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 8,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "N. Krstović",
+     "assist": "N. Zalewski",
+     "team": null,
+     "is_home": false,
+     "minute": 6,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "E. Elmas",
+     "assist": "N. Zalewski",
+     "team": null,
+     "is_home": false,
+     "minute": 5,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
    "home": "코모",
    "away": "유벤투스",
    "date": "2026-11-30",
@@ -51044,6 +51096,32 @@
  ],
  "eliteserien": [
   {
+   "home": "릴레스트룀",
+   "away": "함캄",
+   "date": "2026-12-01",
+   "eid": 207127,
+   "goals": [
+    {
+     "scorer": "S. Kristiansen",
+     "assist": "F. Ottosson",
+     "team": null,
+     "is_home": true,
+     "minute": 63,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "T. L. Olsen",
+     "assist": "G. Nordh",
+     "team": null,
+     "is_home": true,
+     "minute": 18,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
    "home": "비킹",
    "away": "발레렝가",
    "date": "2026-11-30",
@@ -59606,6 +59684,14 @@
   }
  ],
  "laliga": [
+  {
+   "home": "에스파뇰",
+   "away": "헤타페",
+   "date": "2026-12-01",
+   "eid": 213653,
+   "goals": [],
+   "nil": true
+  },
   {
    "home": "레알 소시에다드",
    "away": "세비야",
