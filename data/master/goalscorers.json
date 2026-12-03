@@ -1,6 +1,232 @@
 {
  "epl": [
   {
+   "home": "뉴캐슬",
+   "away": "맨체스터 유나이티드",
+   "date": "2026-12-03",
+   "eid": 209663,
+   "goals": [
+    {
+     "scorer": "L. Shaw",
+     "assist": "B. Mbeumo",
+     "team": null,
+     "is_home": false,
+     "minute": 88,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "H. Barnes",
+     "assist": "A. Elanga",
+     "team": null,
+     "is_home": true,
+     "minute": 85,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "H. Barnes",
+     "assist": "M. Thiaw",
+     "team": null,
+     "is_home": true,
+     "minute": 30,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "브렌트포드",
+   "away": "아스날",
+   "date": "2026-12-03",
+   "eid": 209657,
+   "goals": [
+    {
+     "scorer": "D. Ouattara",
+     "assist": "F. Carvalho",
+     "team": null,
+     "is_home": true,
+     "minute": 88,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "E. Eze",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 29,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "본머스",
+   "away": "브라이튼",
+   "date": "2026-12-03",
+   "eid": 209656,
+   "goals": [],
+   "nil": true
+  },
+  {
+   "home": "아스톤 빌라",
+   "away": "에버튼",
+   "date": "2026-12-03",
+   "eid": 209655,
+   "goals": [
+    {
+     "scorer": "B. Madjo",
+     "assist": "E. Buendía",
+     "team": null,
+     "is_home": true,
+     "minute": 75,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "J. Gomes",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 60,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "J. O'Brien",
+     "assist": "T. Barry",
+     "team": null,
+     "is_home": false,
+     "minute": 7,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
+  {
+   "home": "맨체스터 시티",
+   "away": "리즈 유나이티드",
+   "date": "2026-12-03",
+   "eid": 209662,
+   "goals": [
+    {
+     "scorer": "E. Haaland",
+     "assist": "I. Ndiaye",
+     "team": null,
+     "is_home": true,
+     "minute": 40,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "E. Fernández",
+     "assist": "J. Doku",
+     "team": null,
+     "is_home": true,
+     "minute": 28,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "리버풀",
+   "away": "선덜랜드",
+   "date": "2026-12-03",
+   "eid": 209661,
+   "goals": [
+    {
+     "scorer": "B. Barcola",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "W. Isidor",
+     "assist": "T. Hume",
+     "team": null,
+     "is_home": false,
+     "minute": 33,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "F. Wirtz",
+     "assist": "V. Muñoz",
+     "team": null,
+     "is_home": true,
+     "minute": 9,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "헐 시티",
+   "away": "노팅엄 포레스트",
+   "date": "2026-12-03",
+   "eid": 209660,
+   "goals": [
+    {
+     "scorer": "O. McBurnie",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 45,
+     "goal_type": "penalty",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Yates",
+     "assist": "M. Gibbs-White",
+     "team": null,
+     "is_home": false,
+     "minute": 43,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "첼시",
+   "away": "크리스탈 팰리스",
+   "date": "2026-12-03",
+   "eid": 209658,
+   "goals": [
+    {
+     "scorer": "Estêvão",
+     "assist": "V. Barco",
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "L. Colwill",
+     "assist": "J. Acheampong",
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "J. Mateta",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 49,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
    "home": "코번트리 시티",
    "away": "입스위치 타운",
    "date": "2026-12-02",
@@ -25942,236 +26168,6 @@
      "is_home": false,
      "minute": 27,
      "goal_type": "penalty",
-     "body": null
-    }
-   ]
-  },
-  {
-   "home": "맨체스터 시티",
-   "away": "토트넘",
-   "date": "2023-12-04",
-   "eid": 312262,
-   "goals": [
-    {
-     "scorer": "D. Kulusevski",
-     "assist": "B. Johnson",
-     "team": null,
-     "is_home": false,
-     "minute": 90,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "J. Grealish",
-     "assist": "E. Haaland",
-     "team": null,
-     "is_home": true,
-     "minute": 81,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "G. Lo Celso",
-     "assist": "S. Heung-min",
-     "team": null,
-     "is_home": false,
-     "minute": 69,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "P. Foden",
-     "assist": "J. Álvarez",
-     "team": null,
-     "is_home": true,
-     "minute": 31,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "S. Heung-min",
-     "assist": null,
-     "team": null,
-     "is_home": true,
-     "minute": 9,
-     "goal_type": "ownGoal",
-     "body": null
-    },
-    {
-     "scorer": "S. Heung-min",
-     "assist": "D. Kulusevski",
-     "team": null,
-     "is_home": false,
-     "minute": 6,
-     "goal_type": "regular",
-     "body": null
-    }
-   ]
-  },
-  {
-   "home": "리버풀",
-   "away": "풀럼",
-   "date": "2023-12-03",
-   "eid": 312260,
-   "goals": [
-    {
-     "scorer": "T. Alexander-Arnold",
-     "assist": "K. Tsimikas",
-     "team": null,
-     "is_home": true,
-     "minute": 88,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "W. Endo",
-     "assist": "M. Salah",
-     "team": null,
-     "is_home": true,
-     "minute": 87,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "B. De cordova-Reid",
-     "assist": "T. Cairney",
-     "team": null,
-     "is_home": false,
-     "minute": 80,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "K. Tete",
-     "assist": null,
-     "team": null,
-     "is_home": false,
-     "minute": 45,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "A. Mac Allister",
-     "assist": null,
-     "team": null,
-     "is_home": true,
-     "minute": 38,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "H. Wilson",
-     "assist": "A. Robinson",
-     "team": null,
-     "is_home": false,
-     "minute": 24,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "B. Leno",
-     "assist": null,
-     "team": null,
-     "is_home": true,
-     "minute": 20,
-     "goal_type": "ownGoal",
-     "body": null
-    }
-   ]
-  },
-  {
-   "home": "첼시",
-   "away": "브라이튼",
-   "date": "2023-12-03",
-   "eid": 312259,
-   "goals": [
-    {
-     "scorer": "J. Pedro",
-     "assist": "J. Milner",
-     "team": null,
-     "is_home": false,
-     "minute": 90,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "E. Fernández",
-     "assist": null,
-     "team": null,
-     "is_home": true,
-     "minute": 65,
-     "goal_type": "penalty",
-     "body": null
-    },
-    {
-     "scorer": "F. Buonanotte",
-     "assist": "A. Lallana",
-     "team": null,
-     "is_home": false,
-     "minute": 43,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "L. Colwill",
-     "assist": "N. Jackson",
-     "team": null,
-     "is_home": true,
-     "minute": 21,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "E. Fernández",
-     "assist": "B. Badiashile",
-     "team": null,
-     "is_home": true,
-     "minute": 17,
-     "goal_type": "regular",
-     "body": null
-    }
-   ]
-  },
-  {
-   "home": "본머스",
-   "away": "아스톤 빌라",
-   "date": "2023-12-03",
-   "eid": 312258,
-   "goals": [
-    {
-     "scorer": "O. Watkins",
-     "assist": "M. Diaby",
-     "team": null,
-     "is_home": false,
-     "minute": 90,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "D. Solanke",
-     "assist": "M. Kerkez",
-     "team": null,
-     "is_home": true,
-     "minute": 52,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "L. Bailey",
-     "assist": "O. Watkins",
-     "team": null,
-     "is_home": false,
-     "minute": 20,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "A. Semenyo",
-     "assist": "R. Christie",
-     "team": null,
-     "is_home": true,
-     "minute": 10,
-     "goal_type": "regular",
      "body": null
     }
    ]
@@ -59677,6 +59673,85 @@
  ],
  "laliga": [
   {
+   "home": "바르셀로나",
+   "away": "아틀레티코 마드리드",
+   "date": "2026-12-03",
+   "eid": 215745,
+   "goals": [
+    {
+     "scorer": "J. David",
+     "assist": "J. Álvarez",
+     "team": null,
+     "is_home": false,
+     "minute": 88,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "L. Yamal",
+     "assist": "D. Olmo",
+     "team": null,
+     "is_home": true,
+     "minute": 50,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "Raphinha",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 27,
+     "goal_type": "penalty",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "레알 소시에다드",
+   "away": "레알 마드리드",
+   "date": "2026-12-03",
+   "eid": 215748,
+   "goals": [
+    {
+     "scorer": "Vinícius Jr.",
+     "assist": "A. Güler",
+     "team": null,
+     "is_home": false,
+     "minute": 76,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "A. Güler",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 71,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "A. Rüdiger",
+     "assist": "A. Güler",
+     "team": null,
+     "is_home": false,
+     "minute": 65,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "E. Camavinga",
+     "assist": "Y. Diomande",
+     "team": null,
+     "is_home": false,
+     "minute": 51,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
    "home": "에스파뇰",
    "away": "헤타페",
    "date": "2026-12-01",
@@ -64471,6 +64546,102 @@
   }
  ],
  "mls": [
+  {
+   "home": "산호세 어스퀘이크스",
+   "away": "휴스턴 다이나모",
+   "date": "2026-12-03",
+   "eid": 656545,
+   "goals": [
+    {
+     "scorer": "P. Judd",
+     "assist": "E. Löwen",
+     "team": null,
+     "is_home": true,
+     "minute": 82,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "O. Bouda",
+     "assist": "R. Vieira",
+     "team": null,
+     "is_home": true,
+     "minute": 51,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "L. Halter",
+     "assist": "Guilherme",
+     "team": null,
+     "is_home": false,
+     "minute": 25,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "P. Judd",
+     "assist": "O. Bouda",
+     "team": null,
+     "is_home": true,
+     "minute": 3,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "세인트루이스 시티",
+   "away": "로스앤젤레스 FC",
+   "date": "2026-12-03",
+   "eid": 656548,
+   "goals": [
+    {
+     "scorer": "A. Mățan",
+     "assist": "C. Durkin",
+     "team": null,
+     "is_home": true,
+     "minute": 57,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
+  {
+   "home": "뉴잉글랜드 레볼루션",
+   "away": "필라델피아 유니온",
+   "date": "2026-12-03",
+   "eid": 656547,
+   "goals": [
+    {
+     "scorer": "C. Gil",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 89,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "D. Jean Jacques",
+     "assist": "C. Sullivan",
+     "team": null,
+     "is_home": false,
+     "minute": 33,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "J. Harrison",
+     "assist": "C. Gil",
+     "team": null,
+     "is_home": true,
+     "minute": 22,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
   {
    "home": "포틀랜드 팀버스",
    "away": "FC 댈러스",
