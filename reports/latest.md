@@ -1,6 +1,6 @@
-# ⚽ 유럽 축구 데이터 센터 — 데일리 리포트 2026-12-03
+# ⚽ 유럽 축구 데이터 센터 — 데일리 리포트 2026-12-04
 
-생성(UTC): 2026-12-03 11:17
+생성(UTC): 2026-12-04 08:55
 
 ## 🏆 리그 순위 (상위 4팀)
 
@@ -20780,6 +20780,13 @@
 | 토트넘 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | - |
 | 풀럼 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | - |
 
+### 토트넘_풀럼_209664
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 토트넘 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+| 풀럼 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+
 ### 토트넘_풀럼_306779
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -25654,6 +25661,7 @@
 - **토트넘_풀럼_125**: [heatmap(토트넘)](viz/토트넘_풀럼_125_토트넘_heatmap.svg) · [network(토트넘)](viz/토트넘_풀럼_125_토트넘_network.svg) · [shotmap(토트넘)](viz/토트넘_풀럼_125_토트넘_shotmap.svg) · [heatmap(풀럼)](viz/토트넘_풀럼_125_풀럼_heatmap.svg) · [network(풀럼)](viz/토트넘_풀럼_125_풀럼_network.svg) · [shotmap(풀럼)](viz/토트넘_풀럼_125_풀럼_shotmap.svg)
 - **토트넘_풀럼_159882**: [heatmap(토트넘)](viz/토트넘_풀럼_159882_토트넘_heatmap.svg) · [network(토트넘)](viz/토트넘_풀럼_159882_토트넘_network.svg) · [shotmap(토트넘)](viz/토트넘_풀럼_159882_토트넘_shotmap.svg) · [heatmap(풀럼)](viz/토트넘_풀럼_159882_풀럼_heatmap.svg) · [network(풀럼)](viz/토트넘_풀럼_159882_풀럼_network.svg) · [shotmap(풀럼)](viz/토트넘_풀럼_159882_풀럼_shotmap.svg)
 - **토트넘_풀럼_160301**: [heatmap(토트넘)](viz/토트넘_풀럼_160301_토트넘_heatmap.svg) · [network(토트넘)](viz/토트넘_풀럼_160301_토트넘_network.svg) · [shotmap(토트넘)](viz/토트넘_풀럼_160301_토트넘_shotmap.svg) · [heatmap(풀럼)](viz/토트넘_풀럼_160301_풀럼_heatmap.svg) · [network(풀럼)](viz/토트넘_풀럼_160301_풀럼_network.svg) · [shotmap(풀럼)](viz/토트넘_풀럼_160301_풀럼_shotmap.svg)
+- **토트넘_풀럼_209664**: [heatmap(토트넘)](viz/토트넘_풀럼_209664_토트넘_heatmap.svg) · [network(토트넘)](viz/토트넘_풀럼_209664_토트넘_network.svg) · [shotmap(토트넘)](viz/토트넘_풀럼_209664_토트넘_shotmap.svg) · [heatmap(풀럼)](viz/토트넘_풀럼_209664_풀럼_heatmap.svg) · [network(풀럼)](viz/토트넘_풀럼_209664_풀럼_network.svg) · [shotmap(풀럼)](viz/토트넘_풀럼_209664_풀럼_shotmap.svg)
 - **토트넘_풀럼_306779**: [heatmap(토트넘)](viz/토트넘_풀럼_306779_토트넘_heatmap.svg) · [network(토트넘)](viz/토트넘_풀럼_306779_토트넘_network.svg) · [shotmap(토트넘)](viz/토트넘_풀럼_306779_토트넘_shotmap.svg) · [heatmap(풀럼)](viz/토트넘_풀럼_306779_풀럼_heatmap.svg) · [network(풀럼)](viz/토트넘_풀럼_306779_풀럼_network.svg) · [shotmap(풀럼)](viz/토트넘_풀럼_306779_풀럼_shotmap.svg)
 - **토트넘_풀럼_312212**: [heatmap(토트넘)](viz/토트넘_풀럼_312212_토트넘_heatmap.svg) · [network(토트넘)](viz/토트넘_풀럼_312212_토트넘_network.svg) · [shotmap(토트넘)](viz/토트넘_풀럼_312212_토트넘_shotmap.svg) · [heatmap(풀럼)](viz/토트넘_풀럼_312212_풀럼_heatmap.svg) · [network(풀럼)](viz/토트넘_풀럼_312212_풀럼_network.svg) · [shotmap(풀럼)](viz/토트넘_풀럼_312212_풀럼_shotmap.svg)
 - **툴루즈_ESTAC트루아_210508**: [heatmap(ESTAC 트루아)](viz/툴루즈_ESTAC트루아_210508_ESTAC 트루아_heatmap.svg) · [network(ESTAC 트루아)](viz/툴루즈_ESTAC트루아_210508_ESTAC 트루아_network.svg) · [shotmap(ESTAC 트루아)](viz/툴루즈_ESTAC트루아_210508_ESTAC 트루아_shotmap.svg) · [heatmap(툴루즈)](viz/툴루즈_ESTAC트루아_210508_툴루즈_heatmap.svg) · [network(툴루즈)](viz/툴루즈_ESTAC트루아_210508_툴루즈_network.svg) · [shotmap(툴루즈)](viz/툴루즈_ESTAC트루아_210508_툴루즈_shotmap.svg)
