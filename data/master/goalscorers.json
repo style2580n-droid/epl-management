@@ -26267,172 +26267,6 @@
      "body": null
     }
    ]
-  },
-  {
-   "home": "맨체스터 유나이티드",
-   "away": "첼시",
-   "date": "2023-12-07",
-   "eid": 312270,
-   "goals": [
-    {
-     "scorer": "S. McTominay",
-     "assist": "A. Garnacho",
-     "team": null,
-     "is_home": true,
-     "minute": 69,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "C. Palmer",
-     "assist": "M. Mudryk",
-     "team": null,
-     "is_home": false,
-     "minute": 45,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "S. McTominay",
-     "assist": null,
-     "team": null,
-     "is_home": true,
-     "minute": 19,
-     "goal_type": "regular",
-     "body": null
-    }
-   ]
-  },
-  {
-   "home": "아스톤 빌라",
-   "away": "맨체스터 시티",
-   "date": "2023-12-07",
-   "eid": 312269,
-   "goals": [
-    {
-     "scorer": "L. Bailey",
-     "assist": "Y. Tielemans",
-     "team": null,
-     "is_home": true,
-     "minute": 74,
-     "goal_type": "regular",
-     "body": null
-    }
-   ]
-  },
-  {
-   "home": "풀럼",
-   "away": "노팅엄 포레스트",
-   "date": "2023-12-07",
-   "eid": 312267,
-   "goals": [
-    {
-     "scorer": "T. Cairney",
-     "assist": "A. Pereira",
-     "team": null,
-     "is_home": true,
-     "minute": 86,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "A. Iwobi",
-     "assist": "H. Wilson",
-     "team": null,
-     "is_home": true,
-     "minute": 74,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "R. Jiménez",
-     "assist": null,
-     "team": null,
-     "is_home": true,
-     "minute": 54,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "R. Jiménez",
-     "assist": "A. Pereira",
-     "team": null,
-     "is_home": true,
-     "minute": 34,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "A. Iwobi",
-     "assist": "Willian",
-     "team": null,
-     "is_home": true,
-     "minute": 30,
-     "goal_type": "regular",
-     "body": null
-    }
-   ]
-  },
-  {
-   "home": "크리스탈 팰리스",
-   "away": "본머스",
-   "date": "2023-12-07",
-   "eid": 312266,
-   "goals": [
-    {
-     "scorer": "K. Moore",
-     "assist": "P. Billing",
-     "team": null,
-     "is_home": false,
-     "minute": 90,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "M. Senesi",
-     "assist": "L. Sinisterra",
-     "team": null,
-     "is_home": false,
-     "minute": 25,
-     "goal_type": "regular",
-     "body": null
-    }
-   ]
-  },
-  {
-   "home": "브라이튼",
-   "away": "브렌트포드",
-   "date": "2023-12-07",
-   "eid": 312265,
-   "goals": [
-    {
-     "scorer": "J. Hinshelwood",
-     "assist": "P. Groß",
-     "team": null,
-     "is_home": true,
-     "minute": 52,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "P. Groß",
-     "assist": "K. Mitoma",
-     "team": null,
-     "is_home": true,
-     "minute": 31,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "B. Mbeumo",
-     "assist": null,
-     "team": null,
-     "is_home": false,
-     "minute": 27,
-     "goal_type": "penalty",
-     "body": null
-    }
-   ]
   }
  ],
  "championship": [
@@ -66243,6 +66077,41 @@
   }
  ],
  "mls": [
+  {
+   "home": "뉴잉글랜드 레볼루션",
+   "away": "콜럼버스 크루",
+   "date": "2026-12-06",
+   "eid": 656634,
+   "goals": [
+    {
+     "scorer": "C. Gil",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 89,
+     "goal_type": "penalty",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "G. Tapia",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 40,
+     "goal_type": "penalty",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "J. Harrison",
+     "assist": "D. Turgeman",
+     "team": null,
+     "is_home": true,
+     "minute": 8,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
   {
    "home": "산호세 어스퀘이크스",
    "away": "휴스턴 다이나모",
