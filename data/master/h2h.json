@@ -1,4 +1,130 @@
 {
+ "아스날|||토트넘": [
+  {
+   "date": "2026-12-07",
+   "home": "토트넘",
+   "away": "아스날",
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "id": 209674
+  },
+  {
+   "date": "2026-02-23",
+   "home": "토트넘",
+   "away": "아스날",
+   "homeGoals": 1,
+   "awayGoals": 4,
+   "id": 272
+  },
+  {
+   "date": "2025-11-24",
+   "home": "아스날",
+   "away": "토트넘",
+   "homeGoals": 4,
+   "awayGoals": 1,
+   "id": 119
+  },
+  {
+   "date": "2025-01-16",
+   "home": "아스날",
+   "away": "토트넘",
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "id": 306859
+  },
+  {
+   "date": "2024-09-15",
+   "home": "토트넘",
+   "away": "아스날",
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "id": 306689
+  },
+  {
+   "date": "2024-04-28",
+   "home": "토트넘",
+   "away": "아스날",
+   "homeGoals": 2,
+   "awayGoals": 3,
+   "id": 312471
+  }
+ ],
+ "뉴캐슬|||선덜랜드": [
+  {
+   "date": "2026-12-06",
+   "home": "뉴캐슬",
+   "away": "선덜랜드",
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "id": 209672
+  },
+  {
+   "date": "2026-03-22",
+   "home": "뉴캐슬",
+   "away": "선덜랜드",
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "id": 311
+  },
+  {
+   "date": "2025-12-14",
+   "home": "선덜랜드",
+   "away": "뉴캐슬",
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "id": 157
+  }
+ ],
+ "에버튼|||풀럼": [
+  {
+   "date": "2026-12-06",
+   "home": "에버튼",
+   "away": "풀럼",
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "id": 209669
+  },
+  {
+   "date": "2026-02-08",
+   "home": "풀럼",
+   "away": "에버튼",
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "id": 248
+  },
+  {
+   "date": "2025-11-09",
+   "home": "에버튼",
+   "away": "풀럼",
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "id": 102
+  },
+  {
+   "date": "2025-05-10",
+   "home": "풀럼",
+   "away": "에버튼",
+   "homeGoals": 1,
+   "awayGoals": 3,
+   "id": 307002
+  },
+  {
+   "date": "2024-10-27",
+   "home": "에버튼",
+   "away": "풀럼",
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "id": 306736
+  },
+  {
+   "date": "2024-01-31",
+   "home": "풀럼",
+   "away": "에버튼",
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "id": 312334
+  }
+ ],
  "맨체스터 시티|||브렌트포드": [
   {
    "date": "2026-12-06",
@@ -6377,24 +6503,6 @@
    "id": 312406
   }
  ],
- "뉴캐슬|||선덜랜드": [
-  {
-   "date": "2026-03-22",
-   "home": "뉴캐슬",
-   "away": "선덜랜드",
-   "homeGoals": 1,
-   "awayGoals": 2,
-   "id": 311
-  },
-  {
-   "date": "2025-12-14",
-   "home": "선덜랜드",
-   "away": "뉴캐슬",
-   "homeGoals": 1,
-   "awayGoals": 0,
-   "id": 157
-  }
- ],
  "번리|||풀럼": [
   {
    "date": "2026-03-22",
@@ -6993,48 +7101,6 @@
    "id": 312419
   }
  ],
- "아스날|||토트넘": [
-  {
-   "date": "2026-02-23",
-   "home": "토트넘",
-   "away": "아스날",
-   "homeGoals": 1,
-   "awayGoals": 4,
-   "id": 272
-  },
-  {
-   "date": "2025-11-24",
-   "home": "아스날",
-   "away": "토트넘",
-   "homeGoals": 4,
-   "awayGoals": 1,
-   "id": 119
-  },
-  {
-   "date": "2025-01-16",
-   "home": "아스날",
-   "away": "토트넘",
-   "homeGoals": 2,
-   "awayGoals": 1,
-   "id": 306859
-  },
-  {
-   "date": "2024-09-15",
-   "home": "토트넘",
-   "away": "아스날",
-   "homeGoals": 0,
-   "awayGoals": 1,
-   "id": 306689
-  },
-  {
-   "date": "2024-04-28",
-   "home": "토트넘",
-   "away": "아스날",
-   "homeGoals": 2,
-   "awayGoals": 3,
-   "id": 312471
-  }
- ],
  "울버햄튼 원더러스|||크리스탈 팰리스": [
   {
    "date": "2026-02-22",
@@ -7463,48 +7529,6 @@
    "homeGoals": 2,
    "awayGoals": 1,
    "id": 312301
-  }
- ],
- "에버튼|||풀럼": [
-  {
-   "date": "2026-02-08",
-   "home": "풀럼",
-   "away": "에버튼",
-   "homeGoals": 1,
-   "awayGoals": 2,
-   "id": 248
-  },
-  {
-   "date": "2025-11-09",
-   "home": "에버튼",
-   "away": "풀럼",
-   "homeGoals": 2,
-   "awayGoals": 0,
-   "id": 102
-  },
-  {
-   "date": "2025-05-10",
-   "home": "풀럼",
-   "away": "에버튼",
-   "homeGoals": 1,
-   "awayGoals": 3,
-   "id": 307002
-  },
-  {
-   "date": "2024-10-27",
-   "home": "에버튼",
-   "away": "풀럼",
-   "homeGoals": 1,
-   "awayGoals": 1,
-   "id": 306736
-  },
-  {
-   "date": "2024-01-31",
-   "home": "풀럼",
-   "away": "에버튼",
-   "homeGoals": 0,
-   "awayGoals": 0,
-   "id": 312334
   }
  ],
  "번리|||웨스트햄 유나이티드": [
