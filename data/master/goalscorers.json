@@ -26319,41 +26319,6 @@
      "body": null
     }
    ]
-  },
-  {
-   "home": "에버튼",
-   "away": "뉴캐슬",
-   "date": "2023-12-08",
-   "eid": 312271,
-   "goals": [
-    {
-     "scorer": "Beto",
-     "assist": "N. Patterson",
-     "team": null,
-     "is_home": true,
-     "minute": 90,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "A. Doucouré",
-     "assist": "D. McNeil",
-     "team": null,
-     "is_home": true,
-     "minute": 86,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "D. McNeil",
-     "assist": null,
-     "team": null,
-     "is_home": true,
-     "minute": 79,
-     "goal_type": "regular",
-     "body": null
-    }
-   ]
   }
  ],
  "championship": [
@@ -67123,6 +67088,94 @@
   }
  ],
  "mls": [
+  {
+   "home": "밴쿠버 화이트캡스",
+   "away": "산호세 어스퀘이크스",
+   "date": "2026-12-07",
+   "eid": 656636,
+   "goals": [
+    {
+     "scorer": "B. White",
+     "assist": "R. Gauld",
+     "team": null,
+     "is_home": true,
+     "minute": 79,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "R. Gauld",
+     "assist": "E. Sabbi",
+     "team": null,
+     "is_home": true,
+     "minute": 51,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "T. Müller",
+     "assist": "R. Gauld",
+     "team": null,
+     "is_home": true,
+     "minute": 50,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "B. Leroux",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 39,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "P. Judd",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 18,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "T. Müller",
+     "assist": "R. Gauld",
+     "team": null,
+     "is_home": true,
+     "minute": 12,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "FC 댈러스",
+   "away": "세인트루이스 시티",
+   "date": "2026-12-07",
+   "eid": 656635,
+   "goals": [
+    {
+     "scorer": "S. Becher",
+     "assist": "L. MacNaughton",
+     "team": null,
+     "is_home": false,
+     "minute": 77,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "D. Polvara",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 68,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
   {
    "home": "샬럿 FC",
    "away": "FC 신시내티",
