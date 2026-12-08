@@ -42238,6 +42238,85 @@
  ],
  "seriea": [
   {
+   "home": "피오렌티나",
+   "away": "칼리아리",
+   "date": "2026-12-08",
+   "eid": 210189,
+   "goals": [
+    {
+     "scorer": "C. Oulaï",
+     "assist": "Beto",
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "M. Pellegrino",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 44,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "M. Pellegrino",
+     "assist": "À. Jiménez",
+     "team": null,
+     "is_home": true,
+     "minute": 39,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "M. Adopo",
+     "assist": "D. Maldini",
+     "team": null,
+     "is_home": false,
+     "minute": 14,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "베네치아",
+   "away": "사수올로",
+   "date": "2026-12-08",
+   "eid": 210196,
+   "goals": [
+    {
+     "scorer": "A. Adorante",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 73,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "A. Adorante",
+     "assist": "A. Hainaut",
+     "team": null,
+     "is_home": true,
+     "minute": 48,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "K. Bowie",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 11,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
    "home": "AC밀란",
    "away": "파르마",
    "date": "2026-12-07",
@@ -61809,6 +61888,77 @@
   }
  ],
  "laliga": [
+  {
+   "home": "세비야",
+   "away": "말라가",
+   "date": "2026-12-08",
+   "eid": 215668,
+   "goals": [
+    {
+     "scorer": "I. Romero",
+     "assist": "K. Salas",
+     "team": null,
+     "is_home": true,
+     "minute": 85,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "P. Fernández",
+     "assist": "C. Ejuke",
+     "team": null,
+     "is_home": true,
+     "minute": 81,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "R. Vargas",
+     "assist": "C. Ejuke",
+     "team": null,
+     "is_home": true,
+     "minute": 68,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "Y. Fofana",
+     "assist": "F. Correia",
+     "team": null,
+     "is_home": true,
+     "minute": 50,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "G. Suazo",
+     "assist": "J. Iglesias",
+     "team": null,
+     "is_home": true,
+     "minute": 30,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "K. Salas",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 13,
+     "goal_type": "ownGoal",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "R. Vargas",
+     "assist": "L. Stassin",
+     "team": null,
+     "is_home": true,
+     "minute": 8,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
   {
    "home": "아틀레티코 마드리드",
    "away": "레알 베티스",

@@ -11626,7 +11626,9 @@
    "date": "2026-12-08",
    "time": "02:30",
    "id": 210196,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 2,
+   "awayGoals": 1
   },
   {
    "home": "피오렌티나",
@@ -11634,7 +11636,9 @@
    "date": "2026-12-08",
    "time": "04:45",
    "id": 210189,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 3,
+   "awayGoals": 1
   },
   {
    "home": "우디네세",
@@ -20328,7 +20332,9 @@
    "date": "2026-12-08",
    "time": "05:00",
    "id": 215668,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 6,
+   "awayGoals": 1
   },
   {
    "home": "라요 바예카노",
@@ -20523,6 +20529,14 @@
    "friendly": false
   },
   {
+   "home": "에스파뇰",
+   "away": "바르셀로나",
+   "date": "2027-01-03",
+   "time": "05:00",
+   "id": 215691,
+   "friendly": false
+  },
+  {
    "home": "비야레알",
    "away": "세비야",
    "date": "2027-01-03",
@@ -20552,14 +20566,6 @@
    "date": "2027-01-04",
    "time": "02:30",
    "id": 215693,
-   "friendly": false
-  },
-  {
-   "home": "에스파뇰",
-   "away": "바르셀로나",
-   "date": "2027-01-04",
-   "time": "04:00",
-   "id": 215691,
    "friendly": false
   },
   {
@@ -27571,19 +27577,19 @@
    "awayGoals": 2
   },
   {
-   "home": "밴쿠버 화이트캡스",
-   "away": "세인트루이스 시티",
-   "date": "2026-12-12",
-   "time": "07:00",
-   "id": 656671,
-   "friendly": false
-  },
-  {
    "home": "뉴잉글랜드 레볼루션",
    "away": "샬럿 FC",
    "date": "2026-12-13",
    "time": "08:30",
    "id": 656668,
+   "friendly": false
+  },
+  {
+   "home": "밴쿠버 화이트캡스",
+   "away": "세인트루이스 시티",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "id": 656671,
    "friendly": false
   }
  ]

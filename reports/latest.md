@@ -1,6 +1,6 @@
-# ⚽ 유럽 축구 데이터 센터 — 데일리 리포트 2026-12-07
+# ⚽ 유럽 축구 데이터 센터 — 데일리 리포트 2026-12-08
 
-생성(UTC): 2026-12-07 13:01
+생성(UTC): 2026-12-08 04:14
 
 ## 🏆 리그 순위 (상위 4팀)
 
@@ -10658,6 +10658,13 @@
 | 베네치아 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 52.9% |
 | 볼로냐 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 47.1% |
 
+### 베네치아_사수올로_210196
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 베네치아 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 54.5% |
+| 사수올로 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 45.5% |
+
 ### 베네치아_우디네세_210166
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -14059,6 +14066,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 세비야 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 55.0% |
 | 레알 베티스 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 45.0% |
+
+### 세비야_말라가_215668
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 세비야 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 59.1% |
+| 말라가 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 40.9% |
 
 ### 세비야_바르셀로나_213587
 
@@ -22663,6 +22677,13 @@
 | 피오렌티나 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 41.2% |
 | 유벤투스 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 58.8% |
 
+### 피오렌티나_칼리아리_210189
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 피오렌티나 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 44.4% |
+| 칼리아리 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 55.6% |
+
 ### 피오렌티나_코모_210120
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -24754,6 +24775,7 @@
 - **베네치아_라치오_210106**: [heatmap(라치오)](viz/베네치아_라치오_210106_라치오_heatmap.svg) · [network(라치오)](viz/베네치아_라치오_210106_라치오_network.svg) · [shotmap(라치오)](viz/베네치아_라치오_210106_라치오_shotmap.svg) · [heatmap(베네치아)](viz/베네치아_라치오_210106_베네치아_heatmap.svg) · [network(베네치아)](viz/베네치아_라치오_210106_베네치아_network.svg) · [shotmap(베네치아)](viz/베네치아_라치오_210106_베네치아_shotmap.svg)
 - **베네치아_레체_210066**: [heatmap(레체)](viz/베네치아_레체_210066_레체_heatmap.svg) · [network(레체)](viz/베네치아_레체_210066_레체_network.svg) · [shotmap(레체)](viz/베네치아_레체_210066_레체_shotmap.svg) · [heatmap(베네치아)](viz/베네치아_레체_210066_베네치아_heatmap.svg) · [network(베네치아)](viz/베네치아_레체_210066_베네치아_network.svg) · [shotmap(베네치아)](viz/베네치아_레체_210066_베네치아_shotmap.svg)
 - **베네치아_볼로냐_210186**: [heatmap(베네치아)](viz/베네치아_볼로냐_210186_베네치아_heatmap.svg) · [network(베네치아)](viz/베네치아_볼로냐_210186_베네치아_network.svg) · [shotmap(베네치아)](viz/베네치아_볼로냐_210186_베네치아_shotmap.svg) · [heatmap(볼로냐)](viz/베네치아_볼로냐_210186_볼로냐_heatmap.svg) · [network(볼로냐)](viz/베네치아_볼로냐_210186_볼로냐_network.svg) · [shotmap(볼로냐)](viz/베네치아_볼로냐_210186_볼로냐_shotmap.svg)
+- **베네치아_사수올로_210196**: [heatmap(베네치아)](viz/베네치아_사수올로_210196_베네치아_heatmap.svg) · [network(베네치아)](viz/베네치아_사수올로_210196_베네치아_network.svg) · [shotmap(베네치아)](viz/베네치아_사수올로_210196_베네치아_shotmap.svg) · [heatmap(사수올로)](viz/베네치아_사수올로_210196_사수올로_heatmap.svg) · [network(사수올로)](viz/베네치아_사수올로_210196_사수올로_network.svg) · [shotmap(사수올로)](viz/베네치아_사수올로_210196_사수올로_shotmap.svg)
 - **베네치아_우디네세_210166**: [heatmap(베네치아)](viz/베네치아_우디네세_210166_베네치아_heatmap.svg) · [network(베네치아)](viz/베네치아_우디네세_210166_베네치아_network.svg) · [shotmap(베네치아)](viz/베네치아_우디네세_210166_베네치아_shotmap.svg) · [heatmap(우디네세)](viz/베네치아_우디네세_210166_우디네세_heatmap.svg) · [network(우디네세)](viz/베네치아_우디네세_210166_우디네세_network.svg) · [shotmap(우디네세)](viz/베네치아_우디네세_210166_우디네세_shotmap.svg)
 - **베네치아_인테르_210146**: [heatmap(베네치아)](viz/베네치아_인테르_210146_베네치아_heatmap.svg) · [network(베네치아)](viz/베네치아_인테르_210146_베네치아_network.svg) · [shotmap(베네치아)](viz/베네치아_인테르_210146_베네치아_shotmap.svg) · [heatmap(인테르)](viz/베네치아_인테르_210146_인테르_heatmap.svg) · [network(인테르)](viz/베네치아_인테르_210146_인테르_network.svg) · [shotmap(인테르)](viz/베네치아_인테르_210146_인테르_shotmap.svg)
 - **베네치아_피오렌티나_210096**: [heatmap(베네치아)](viz/베네치아_피오렌티나_210096_베네치아_heatmap.svg) · [network(베네치아)](viz/베네치아_피오렌티나_210096_베네치아_network.svg) · [shotmap(베네치아)](viz/베네치아_피오렌티나_210096_베네치아_shotmap.svg) · [heatmap(피오렌티나)](viz/베네치아_피오렌티나_210096_피오렌티나_heatmap.svg) · [network(피오렌티나)](viz/베네치아_피오렌티나_210096_피오렌티나_network.svg) · [shotmap(피오렌티나)](viz/베네치아_피오렌티나_210096_피오렌티나_shotmap.svg)
@@ -25240,6 +25262,7 @@
 - **선덜랜드_풀럼_271**: [heatmap(선덜랜드)](viz/선덜랜드_풀럼_271_선덜랜드_heatmap.svg) · [network(선덜랜드)](viz/선덜랜드_풀럼_271_선덜랜드_network.svg) · [shotmap(선덜랜드)](viz/선덜랜드_풀럼_271_선덜랜드_shotmap.svg) · [heatmap(풀럼)](viz/선덜랜드_풀럼_271_풀럼_heatmap.svg) · [network(풀럼)](viz/선덜랜드_풀럼_271_풀럼_network.svg) · [shotmap(풀럼)](viz/선덜랜드_풀럼_271_풀럼_shotmap.svg)
 - **세비야_라요바예카노_213528**: [heatmap(라요 바예카노)](viz/세비야_라요바예카노_213528_라요 바예카노_heatmap.svg) · [network(라요 바예카노)](viz/세비야_라요바예카노_213528_라요 바예카노_network.svg) · [shotmap(라요 바예카노)](viz/세비야_라요바예카노_213528_라요 바예카노_shotmap.svg) · [heatmap(세비야)](viz/세비야_라요바예카노_213528_세비야_heatmap.svg) · [network(세비야)](viz/세비야_라요바예카노_213528_세비야_network.svg) · [shotmap(세비야)](viz/세비야_라요바예카노_213528_세비야_shotmap.svg)
 - **세비야_레알베티스_213649**: [heatmap(레알 베티스)](viz/세비야_레알베티스_213649_레알 베티스_heatmap.svg) · [network(레알 베티스)](viz/세비야_레알베티스_213649_레알 베티스_network.svg) · [shotmap(레알 베티스)](viz/세비야_레알베티스_213649_레알 베티스_shotmap.svg) · [heatmap(세비야)](viz/세비야_레알베티스_213649_세비야_heatmap.svg) · [network(세비야)](viz/세비야_레알베티스_213649_세비야_network.svg) · [shotmap(세비야)](viz/세비야_레알베티스_213649_세비야_shotmap.svg)
+- **세비야_말라가_215668**: [heatmap(말라가)](viz/세비야_말라가_215668_말라가_heatmap.svg) · [network(말라가)](viz/세비야_말라가_215668_말라가_network.svg) · [shotmap(말라가)](viz/세비야_말라가_215668_말라가_shotmap.svg) · [heatmap(세비야)](viz/세비야_말라가_215668_세비야_heatmap.svg) · [network(세비야)](viz/세비야_말라가_215668_세비야_network.svg) · [shotmap(세비야)](viz/세비야_말라가_215668_세비야_shotmap.svg)
 - **세비야_바르셀로나_213587**: [heatmap(바르셀로나)](viz/세비야_바르셀로나_213587_바르셀로나_heatmap.svg) · [network(바르셀로나)](viz/세비야_바르셀로나_213587_바르셀로나_network.svg) · [shotmap(바르셀로나)](viz/세비야_바르셀로나_213587_바르셀로나_shotmap.svg) · [heatmap(세비야)](viz/세비야_바르셀로나_213587_세비야_heatmap.svg) · [network(세비야)](viz/세비야_바르셀로나_213587_세비야_network.svg) · [shotmap(세비야)](viz/세비야_바르셀로나_213587_세비야_shotmap.svg)
 - **세비야_발렌시아_213568**: [heatmap(발렌시아)](viz/세비야_발렌시아_213568_발렌시아_heatmap.svg) · [network(발렌시아)](viz/세비야_발렌시아_213568_발렌시아_network.svg) · [shotmap(발렌시아)](viz/세비야_발렌시아_213568_발렌시아_shotmap.svg) · [heatmap(세비야)](viz/세비야_발렌시아_213568_세비야_heatmap.svg) · [network(세비야)](viz/세비야_발렌시아_213568_세비야_network.svg) · [shotmap(세비야)](viz/세비야_발렌시아_213568_세비야_shotmap.svg)
 - **세비야_아틀레티코마드리드_213549**: [heatmap(세비야)](viz/세비야_아틀레티코마드리드_213549_세비야_heatmap.svg) · [network(세비야)](viz/세비야_아틀레티코마드리드_213549_세비야_network.svg) · [shotmap(세비야)](viz/세비야_아틀레티코마드리드_213549_세비야_shotmap.svg) · [heatmap(아틀레티코 마드리드)](viz/세비야_아틀레티코마드리드_213549_아틀레티코 마드리드_heatmap.svg) · [network(아틀레티코 마드리드)](viz/세비야_아틀레티코마드리드_213549_아틀레티코 마드리드_network.svg) · [shotmap(아틀레티코 마드리드)](viz/세비야_아틀레티코마드리드_213549_아틀레티코 마드리드_shotmap.svg)
@@ -26469,6 +26492,7 @@
 - **피오렌티나_나폴리_210100**: [heatmap(나폴리)](viz/피오렌티나_나폴리_210100_나폴리_heatmap.svg) · [network(나폴리)](viz/피오렌티나_나폴리_210100_나폴리_network.svg) · [shotmap(나폴리)](viz/피오렌티나_나폴리_210100_나폴리_shotmap.svg) · [heatmap(피오렌티나)](viz/피오렌티나_나폴리_210100_피오렌티나_heatmap.svg) · [network(피오렌티나)](viz/피오렌티나_나폴리_210100_피오렌티나_network.svg) · [shotmap(피오렌티나)](viz/피오렌티나_나폴리_210100_피오렌티나_shotmap.svg)
 - **피오렌티나_아탈란타_210139**: [heatmap(아탈란타)](viz/피오렌티나_아탈란타_210139_아탈란타_heatmap.svg) · [network(아탈란타)](viz/피오렌티나_아탈란타_210139_아탈란타_network.svg) · [shotmap(아탈란타)](viz/피오렌티나_아탈란타_210139_아탈란타_shotmap.svg) · [heatmap(피오렌티나)](viz/피오렌티나_아탈란타_210139_피오렌티나_heatmap.svg) · [network(피오렌티나)](viz/피오렌티나_아탈란타_210139_피오렌티나_network.svg) · [shotmap(피오렌티나)](viz/피오렌티나_아탈란타_210139_피오렌티나_shotmap.svg)
 - **피오렌티나_유벤투스_210159**: [heatmap(유벤투스)](viz/피오렌티나_유벤투스_210159_유벤투스_heatmap.svg) · [network(유벤투스)](viz/피오렌티나_유벤투스_210159_유벤투스_network.svg) · [shotmap(유벤투스)](viz/피오렌티나_유벤투스_210159_유벤투스_shotmap.svg) · [heatmap(피오렌티나)](viz/피오렌티나_유벤투스_210159_피오렌티나_heatmap.svg) · [network(피오렌티나)](viz/피오렌티나_유벤투스_210159_피오렌티나_network.svg) · [shotmap(피오렌티나)](viz/피오렌티나_유벤투스_210159_피오렌티나_shotmap.svg)
+- **피오렌티나_칼리아리_210189**: [heatmap(칼리아리)](viz/피오렌티나_칼리아리_210189_칼리아리_heatmap.svg) · [network(칼리아리)](viz/피오렌티나_칼리아리_210189_칼리아리_network.svg) · [shotmap(칼리아리)](viz/피오렌티나_칼리아리_210189_칼리아리_shotmap.svg) · [heatmap(피오렌티나)](viz/피오렌티나_칼리아리_210189_피오렌티나_heatmap.svg) · [network(피오렌티나)](viz/피오렌티나_칼리아리_210189_피오렌티나_network.svg) · [shotmap(피오렌티나)](viz/피오렌티나_칼리아리_210189_피오렌티나_shotmap.svg)
 - **피오렌티나_코모_210120**: [heatmap(코모)](viz/피오렌티나_코모_210120_코모_heatmap.svg) · [network(코모)](viz/피오렌티나_코모_210120_코모_network.svg) · [shotmap(코모)](viz/피오렌티나_코모_210120_코모_shotmap.svg) · [heatmap(피오렌티나)](viz/피오렌티나_코모_210120_피오렌티나_heatmap.svg) · [network(피오렌티나)](viz/피오렌티나_코모_210120_피오렌티나_network.svg) · [shotmap(피오렌티나)](viz/피오렌티나_코모_210120_피오렌티나_shotmap.svg)
 - **피오렌티나_토리노_210080**: [heatmap(토리노)](viz/피오렌티나_토리노_210080_토리노_heatmap.svg) · [network(토리노)](viz/피오렌티나_토리노_210080_토리노_network.svg) · [shotmap(토리노)](viz/피오렌티나_토리노_210080_토리노_shotmap.svg) · [heatmap(피오렌티나)](viz/피오렌티나_토리노_210080_피오렌티나_heatmap.svg) · [network(피오렌티나)](viz/피오렌티나_토리노_210080_피오렌티나_network.svg) · [shotmap(피오렌티나)](viz/피오렌티나_토리노_210080_피오렌티나_shotmap.svg)
 - **피오렌티나_프로시노네_210070**: [heatmap(프로시노네)](viz/피오렌티나_프로시노네_210070_프로시노네_heatmap.svg) · [network(프로시노네)](viz/피오렌티나_프로시노네_210070_프로시노네_network.svg) · [shotmap(프로시노네)](viz/피오렌티나_프로시노네_210070_프로시노네_shotmap.svg) · [heatmap(피오렌티나)](viz/피오렌티나_프로시노네_210070_피오렌티나_heatmap.svg) · [network(피오렌티나)](viz/피오렌티나_프로시노네_210070_피오렌티나_network.svg) · [shotmap(피오렌티나)](viz/피오렌티나_프로시노네_210070_피오렌티나_shotmap.svg)
