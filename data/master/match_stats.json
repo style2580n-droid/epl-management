@@ -275128,7 +275128,7 @@
         "match": {
             "id": 1402859817,
             "round": "Regular Season - 6",
-            "date": "2026-11-12T20:00:00.000Z",
+            "date": "2026-12-09T20:00:00.000Z",
             "country": {
                 "code": "JM",
                 "name": "Jamaica",
@@ -275177,7 +275177,7 @@
                 }
             }
         ],
-        "collected_at": "2026-11-12T21:46:39.195866+00:00"
+        "collected_at": "2026-12-09T16:04:09.345413+00:00"
     },
     "1395646741": {
         "match": {
@@ -341867,5 +341867,1050 @@
             }
         ],
         "collected_at": "2026-12-08T21:12:40.567545+00:00"
+    },
+    "1408050917": {
+        "match": {
+            "id": 1408050917,
+            "round": "Final",
+            "date": "2026-12-09T23:00:00.000Z",
+            "country": {
+                "code": "CL",
+                "name": "Chile",
+                "logo": "https://highlightly.net/soccer/images/countries/CL.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1976806,
+                "logo": "https://highlightly.net/soccer/images/teams/1976806.png",
+                "name": "San Luis FC"
+            },
+            "homeTeam": {
+                "id": 1981061,
+                "logo": "https://highlightly.net/soccer/images/teams/1981061.png",
+                "name": "Antofagasta"
+            },
+            "league": {
+                "id": 227150,
+                "logo": "https://highlightly.net/soccer/images/leagues/227150.png",
+                "name": "Primera B",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1981061,
+                    "logo": "https://highlightly.net/soccer/images/teams/1981061.png",
+                    "name": "Antofagasta"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1976806,
+                    "logo": "https://highlightly.net/soccer/images/teams/1976806.png",
+                    "name": "San Luis FC"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:02.593218+00:00"
+    },
+    "1405532808": {
+        "match": {
+            "id": 1405532808,
+            "round": "Friendly International",
+            "date": "2026-12-09T23:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 10145,
+                "logo": "https://highlightly.net/soccer/images/teams/10145.png",
+                "name": "Panama"
+            },
+            "homeTeam": {
+                "id": 26314,
+                "logo": "https://highlightly.net/soccer/images/teams/26314.png",
+                "name": "Peru"
+            },
+            "league": {
+                "id": 9294,
+                "logo": "https://highlightly.net/soccer/images/leagues/9294.png",
+                "name": "Friendlies",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 26314,
+                    "logo": "https://highlightly.net/soccer/images/teams/26314.png",
+                    "name": "Peru"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 10145,
+                    "logo": "https://highlightly.net/soccer/images/teams/10145.png",
+                    "name": "Panama"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:03.092952+00:00"
+    },
+    "1404342259": {
+        "match": {
+            "id": 1404342259,
+            "round": "Semi-finals",
+            "date": "2026-12-09T21:00:00.000Z",
+            "country": {
+                "code": "MX",
+                "name": "Mexico",
+                "logo": "https://highlightly.net/soccer/images/countries/MX.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 12653452,
+                "logo": null,
+                "name": "América Women"
+            },
+            "homeTeam": {
+                "id": 12655154,
+                "logo": null,
+                "name": "Pumas UNAM Women"
+            },
+            "league": {
+                "id": 573507,
+                "logo": "https://highlightly.net/soccer/images/leagues/573507.png",
+                "name": "Liga MX Femenil",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 12655154,
+                    "logo": null,
+                    "name": "Pumas UNAM Women"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 12653452,
+                    "logo": null,
+                    "name": "América Women"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:06.418764+00:00"
+    },
+    "1405634928": {
+        "match": {
+            "id": 1405634928,
+            "round": "Regular Season - 2",
+            "date": "2026-12-09T20:00:00.000Z",
+            "country": {
+                "code": "MA",
+                "name": "Morocco",
+                "logo": "https://highlightly.net/soccer/images/countries/MA.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 825403,
+                "logo": "https://highlightly.net/soccer/images/teams/825403.png",
+                "name": "FAR Rabat"
+            },
+            "homeTeam": {
+                "id": 819446,
+                "logo": "https://highlightly.net/soccer/images/teams/819446.png",
+                "name": "Renaissance Berkane"
+            },
+            "league": {
+                "id": 170984,
+                "logo": "https://highlightly.net/soccer/images/leagues/170984.png",
+                "name": "Botola Pro",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 819446,
+                    "logo": "https://highlightly.net/soccer/images/teams/819446.png",
+                    "name": "Renaissance Berkane"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 825403,
+                    "logo": "https://highlightly.net/soccer/images/teams/825403.png",
+                    "name": "FAR Rabat"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:08.793513+00:00"
+    },
+    "1392015524": {
+        "match": {
+            "id": 1392015524,
+            "round": "League Stage - 6",
+            "date": "2026-12-09T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 68013,
+                "logo": "https://highlightly.net/soccer/images/teams/68013.png",
+                "name": "Lille"
+            },
+            "homeTeam": {
+                "id": 147156,
+                "logo": "https://highlightly.net/soccer/images/teams/147156.png",
+                "name": "VfB Stuttgart"
+            },
+            "league": {
+                "id": 2486,
+                "logo": "https://highlightly.net/soccer/images/leagues/2486.png",
+                "name": "UEFA Champions League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 147156,
+                    "logo": "https://highlightly.net/soccer/images/teams/147156.png",
+                    "name": "VfB Stuttgart"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 68013,
+                    "logo": "https://highlightly.net/soccer/images/teams/68013.png",
+                    "name": "Lille"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:09.961079+00:00"
+    },
+    "1391986590": {
+        "match": {
+            "id": 1391986590,
+            "round": "League Stage - 6",
+            "date": "2026-12-09T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 451814,
+                "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+                "name": "Atlético Madrid"
+            },
+            "homeTeam": {
+                "id": 168431,
+                "logo": "https://highlightly.net/soccer/images/teams/168431.png",
+                "name": "PSV Eindhoven"
+            },
+            "league": {
+                "id": 2486,
+                "logo": "https://highlightly.net/soccer/images/leagues/2486.png",
+                "name": "UEFA Champions League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 168431,
+                    "logo": "https://highlightly.net/soccer/images/teams/168431.png",
+                    "name": "PSV Eindhoven"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 451814,
+                    "logo": "https://highlightly.net/soccer/images/teams/451814.png",
+                    "name": "Atlético Madrid"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:10.587324+00:00"
+    },
+    "1391970421": {
+        "match": {
+            "id": 1391970421,
+            "round": "League Stage - 6",
+            "date": "2026-12-09T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 181196,
+                "logo": "https://highlightly.net/soccer/images/teams/181196.png",
+                "name": "FC Porto"
+            },
+            "homeTeam": {
+                "id": 34824,
+                "logo": "https://highlightly.net/soccer/images/teams/34824.png",
+                "name": "Liverpool"
+            },
+            "league": {
+                "id": 2486,
+                "logo": "https://highlightly.net/soccer/images/leagues/2486.png",
+                "name": "UEFA Champions League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 34824,
+                    "logo": "https://highlightly.net/soccer/images/teams/34824.png",
+                    "name": "Liverpool"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 181196,
+                    "logo": "https://highlightly.net/soccer/images/teams/181196.png",
+                    "name": "FC Porto"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:10.881955+00:00"
+    },
+    "1391964464": {
+        "match": {
+            "id": 1391964464,
+            "round": "League Stage - 6",
+            "date": "2026-12-09T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 279061,
+                "logo": "https://highlightly.net/soccer/images/teams/279061.png",
+                "name": "Bodø/Glimt"
+            },
+            "homeTeam": {
+                "id": 99500,
+                "logo": "https://highlightly.net/soccer/images/teams/99500.png",
+                "name": "Lens"
+            },
+            "league": {
+                "id": 2486,
+                "logo": "https://highlightly.net/soccer/images/leagues/2486.png",
+                "name": "UEFA Champions League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 99500,
+                    "logo": "https://highlightly.net/soccer/images/teams/99500.png",
+                    "name": "Lens"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 279061,
+                    "logo": "https://highlightly.net/soccer/images/teams/279061.png",
+                    "name": "Bodø/Glimt"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:11.150676+00:00"
+    },
+    "1391961060": {
+        "match": {
+            "id": 1391961060,
+            "round": "League Stage - 6",
+            "date": "2026-12-09T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 520745,
+                "logo": "https://highlightly.net/soccer/images/teams/520745.png",
+                "name": "Fenerbahce"
+            },
+            "homeTeam": {
+                "id": 873910,
+                "logo": "https://highlightly.net/soccer/images/teams/873910.png",
+                "name": "LASK Linz"
+            },
+            "league": {
+                "id": 2486,
+                "logo": "https://highlightly.net/soccer/images/leagues/2486.png",
+                "name": "UEFA Champions League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 873910,
+                    "logo": "https://highlightly.net/soccer/images/teams/873910.png",
+                    "name": "LASK Linz"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 520745,
+                    "logo": "https://highlightly.net/soccer/images/teams/520745.png",
+                    "name": "Fenerbahce"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:11.468958+00:00"
+    },
+    "1391938934": {
+        "match": {
+            "id": 1391938934,
+            "round": "League Stage - 6",
+            "date": "2026-12-09T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 430539,
+                "logo": "https://highlightly.net/soccer/images/teams/430539.png",
+                "name": "Inter"
+            },
+            "homeTeam": {
+                "id": 141199,
+                "logo": "https://highlightly.net/soccer/images/teams/141199.png",
+                "name": "Borussia Dortmund"
+            },
+            "league": {
+                "id": 2486,
+                "logo": "https://highlightly.net/soccer/images/leagues/2486.png",
+                "name": "UEFA Champions League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 141199,
+                    "logo": "https://highlightly.net/soccer/images/teams/141199.png",
+                    "name": "Borussia Dortmund"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 430539,
+                    "logo": "https://highlightly.net/soccer/images/teams/430539.png",
+                    "name": "Inter"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:13.219631+00:00"
+    },
+    "1391904894": {
+        "match": {
+            "id": 1391904894,
+            "round": "League Stage - 6",
+            "date": "2026-12-09T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 461175,
+                "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+                "name": "Real Madrid"
+            },
+            "homeTeam": {
+                "id": 36526,
+                "logo": "https://highlightly.net/soccer/images/teams/36526.png",
+                "name": "Arsenal"
+            },
+            "league": {
+                "id": 2486,
+                "logo": "https://highlightly.net/soccer/images/leagues/2486.png",
+                "name": "UEFA Champions League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 36526,
+                    "logo": "https://highlightly.net/soccer/images/teams/36526.png",
+                    "name": "Arsenal"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 461175,
+                    "logo": "https://highlightly.net/soccer/images/teams/461175.png",
+                    "name": "Real Madrid"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:13.882109+00:00"
+    },
+    "1336079294": {
+        "match": {
+            "id": 1336079294,
+            "round": "Regular Season - 13",
+            "date": "2026-12-09T20:00:00.000Z",
+            "country": {
+                "code": "ES",
+                "name": "Spain",
+                "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 612653,
+                "logo": "https://highlightly.net/soccer/images/teams/612653.png",
+                "name": "Tenerife"
+            },
+            "homeTeam": {
+                "id": 609249,
+                "logo": "https://highlightly.net/soccer/images/teams/609249.png",
+                "name": "Granada CF"
+            },
+            "league": {
+                "id": 120775,
+                "logo": "https://highlightly.net/soccer/images/leagues/120775.png",
+                "name": "Segunda División",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 609249,
+                    "logo": "https://highlightly.net/soccer/images/teams/609249.png",
+                    "name": "Granada CF"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 612653,
+                    "logo": "https://highlightly.net/soccer/images/teams/612653.png",
+                    "name": "Tenerife"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:14.499408+00:00"
+    },
+    "1336075890": {
+        "match": {
+            "id": 1336075890,
+            "round": "Regular Season - 13",
+            "date": "2026-12-09T20:00:00.000Z",
+            "country": {
+                "code": "ES",
+                "name": "Spain",
+                "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 464579,
+                "logo": "https://highlightly.net/soccer/images/teams/464579.png",
+                "name": "Eibar"
+            },
+            "homeTeam": {
+                "id": 4471938,
+                "logo": "https://highlightly.net/soccer/images/teams/4471938.png",
+                "name": "Castellón"
+            },
+            "league": {
+                "id": 120775,
+                "logo": "https://highlightly.net/soccer/images/leagues/120775.png",
+                "name": "Segunda División",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 4471938,
+                    "logo": "https://highlightly.net/soccer/images/teams/4471938.png",
+                    "name": "Castellón"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 464579,
+                    "logo": "https://highlightly.net/soccer/images/teams/464579.png",
+                    "name": "Eibar"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:15.061929+00:00"
+    },
+    "1336073337": {
+        "match": {
+            "id": 1336073337,
+            "round": "Regular Season - 13",
+            "date": "2026-12-09T20:00:00.000Z",
+            "country": {
+                "code": "ES",
+                "name": "Spain",
+                "logo": "https://highlightly.net/soccer/images/countries/ES.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 679882,
+                "logo": "https://highlightly.net/soccer/images/teams/679882.png",
+                "name": "Mallorca"
+            },
+            "homeTeam": {
+                "id": 6942391,
+                "logo": "https://highlightly.net/soccer/images/teams/6942391.png",
+                "name": "FC Andorra"
+            },
+            "league": {
+                "id": 120775,
+                "logo": "https://highlightly.net/soccer/images/leagues/120775.png",
+                "name": "Segunda División",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 6942391,
+                    "logo": "https://highlightly.net/soccer/images/teams/6942391.png",
+                    "name": "FC Andorra"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 679882,
+                    "logo": "https://highlightly.net/soccer/images/teams/679882.png",
+                    "name": "Mallorca"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:15.676775+00:00"
+    },
+    "1330387806": {
+        "match": {
+            "id": 1330387806,
+            "round": "Regular Season - 20",
+            "date": "2026-12-09T20:00:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 38228,
+                "logo": "https://highlightly.net/soccer/images/teams/38228.png",
+                "name": "Burnley"
+            },
+            "homeTeam": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/teams/35675.png",
+                "name": "Southampton"
+            },
+            "league": {
+                "id": 34824,
+                "logo": "https://highlightly.net/soccer/images/leagues/34824.png",
+                "name": "Championship",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 35675,
+                    "logo": "https://highlightly.net/soccer/images/teams/35675.png",
+                    "name": "Southampton"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 38228,
+                    "logo": "https://highlightly.net/soccer/images/teams/38228.png",
+                    "name": "Burnley"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:16.410138+00:00"
+    },
+    "1402539841": {
+        "match": {
+            "id": 1402539841,
+            "round": "Quarter-finals",
+            "date": "2026-12-09T19:45:00.000Z",
+            "country": {
+                "code": "SM",
+                "name": "San Marino",
+                "logo": "https://highlightly.net/soccer/images/countries/SM.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 572656,
+                "logo": "https://highlightly.net/soccer/images/teams/572656.png",
+                "name": "Folgore"
+            },
+            "homeTeam": {
+                "id": 4517892,
+                "logo": "https://highlightly.net/soccer/images/teams/4517892.png",
+                "name": "Virtus"
+            },
+            "league": {
+                "id": 621163,
+                "logo": "https://highlightly.net/soccer/images/leagues/621163.png",
+                "name": "Coppa Titano",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 4517892,
+                    "logo": "https://highlightly.net/soccer/images/teams/4517892.png",
+                    "name": "Virtus"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 572656,
+                    "logo": "https://highlightly.net/soccer/images/teams/572656.png",
+                    "name": "Folgore"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:16.779925+00:00"
+    },
+    "1402538139": {
+        "match": {
+            "id": 1402538139,
+            "round": "Quarter-finals",
+            "date": "2026-12-09T19:45:00.000Z",
+            "country": {
+                "code": "SM",
+                "name": "San Marino",
+                "logo": "https://highlightly.net/soccer/images/countries/SM.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 596484,
+                "logo": "https://highlightly.net/soccer/images/teams/596484.png",
+                "name": "Tre Penne"
+            },
+            "homeTeam": {
+                "id": 4516190,
+                "logo": "https://highlightly.net/soccer/images/teams/4516190.png",
+                "name": "Pennarossa"
+            },
+            "league": {
+                "id": 621163,
+                "logo": "https://highlightly.net/soccer/images/leagues/621163.png",
+                "name": "Coppa Titano",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 4516190,
+                    "logo": "https://highlightly.net/soccer/images/teams/4516190.png",
+                    "name": "Pennarossa"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 596484,
+                    "logo": "https://highlightly.net/soccer/images/teams/596484.png",
+                    "name": "Tre Penne"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:17.632738+00:00"
+    },
+    "1402537288": {
+        "match": {
+            "id": 1402537288,
+            "round": "Quarter-finals",
+            "date": "2026-12-09T19:45:00.000Z",
+            "country": {
+                "code": "SM",
+                "name": "San Marino",
+                "logo": "https://highlightly.net/soccer/images/countries/SM.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1914683,
+                "logo": "https://highlightly.net/soccer/images/teams/1914683.png",
+                "name": "La Fiorita 1967"
+            },
+            "homeTeam": {
+                "id": 4509382,
+                "logo": "https://highlightly.net/soccer/images/teams/4509382.png",
+                "name": "Cosmos"
+            },
+            "league": {
+                "id": 621163,
+                "logo": "https://highlightly.net/soccer/images/leagues/621163.png",
+                "name": "Coppa Titano",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 4509382,
+                    "logo": "https://highlightly.net/soccer/images/teams/4509382.png",
+                    "name": "Cosmos"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1914683,
+                    "logo": "https://highlightly.net/soccer/images/teams/1914683.png",
+                    "name": "La Fiorita 1967"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:18.406730+00:00"
+    },
+    "1402533884": {
+        "match": {
+            "id": 1402533884,
+            "round": "Quarter-finals",
+            "date": "2026-12-09T19:45:00.000Z",
+            "country": {
+                "code": "SM",
+                "name": "San Marino",
+                "logo": "https://highlightly.net/soccer/images/countries/SM.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": "1 - 0",
+                    "penalties": null
+                },
+                "description": "Suspended"
+            },
+            "awayTeam": {
+                "id": 1924044,
+                "logo": "https://highlightly.net/soccer/images/teams/1924044.png",
+                "name": "Tre Fiori"
+            },
+            "homeTeam": {
+                "id": 4510233,
+                "logo": "https://highlightly.net/soccer/images/teams/4510233.png",
+                "name": "Domagnano"
+            },
+            "league": {
+                "id": 621163,
+                "logo": "https://highlightly.net/soccer/images/leagues/621163.png",
+                "name": "Coppa Titano",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 4510233,
+                    "logo": "https://highlightly.net/soccer/images/teams/4510233.png",
+                    "name": "Domagnano"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1924044,
+                    "logo": "https://highlightly.net/soccer/images/teams/1924044.png",
+                    "name": "Tre Fiori"
+                }
+            }
+        ],
+        "collected_at": "2026-12-09T16:04:19.049730+00:00"
     }
 }

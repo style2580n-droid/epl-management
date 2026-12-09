@@ -24831,105 +24831,265 @@
     "Mykhailo Mudryk",
     "Armando Broja"
    ]
-  },
-  {
-   "home": "아스톤 빌라",
-   "away": "아스날",
-   "date": "2023-12-10",
-   "eid": 312278,
-   "home_starters": [
-    "Emiliano Martínez",
-    "Ezri Konsa",
-    "Diego Carlos",
-    "Pau Torres",
-    "Lucas Digne",
-    "Leon Bailey",
-    "Boubacar Kamara",
-    "Douglas Luiz",
-    "John McGinn",
-    "Youri Tielemans",
-    "Ollie Watkins"
-   ],
-   "away_starters": [
-    "David Raya",
-    "Ben White",
-    "William Saliba",
-    "Gabriel Magalhães",
-    "Oleksandr Zinchenko",
-    "Martin Ødegaard",
-    "Declan Rice",
-    "Kai Havertz",
-    "Bukayo Saka",
-    "Gabriel Jesus",
-    "Gabriel Martinelli"
-   ]
-  },
-  {
-   "home": "맨체스터 유나이티드",
-   "away": "본머스",
-   "date": "2023-12-10",
-   "eid": 312275,
-   "home_starters": [
-    "André Onana",
-    "Diogo Dalot",
-    "Harry Maguire",
-    "Luke Shaw",
-    "Sergio Reguilón",
-    "Scott McTominay",
-    "Sofyan Amrabat",
-    "Antony",
-    "Bruno Fernandes",
-    "Alejandro Garnacho",
-    "Anthony Martial"
-   ],
-   "away_starters": [
-    "Neto",
-    "Adam Smith",
-    "Ilya Zabarnyi",
-    "Marcos Senesi",
-    "Miloš Kerkez",
-    "Lewis Cook",
-    "Ryan Christie",
-    "Antoine Semenyo",
-    "Justin Kluivert",
-    "Marcus Tavernier",
-    "Dominic Solanke"
-   ]
-  },
-  {
-   "home": "크리스탈 팰리스",
-   "away": "리버풀",
-   "date": "2023-12-09",
-   "eid": 312273,
-   "home_starters": [
-    "Sam Johnstone",
-    "Joel Ward",
-    "Joachim Andersen",
-    "Marc Guéhi",
-    "Nathaniel Clyne",
-    "Will Hughes",
-    "Chris Richards",
-    "Jefferson Lerma",
-    "Jordan Ayew",
-    "Odsonne Édouard",
-    "Jeffrey Schlupp"
-   ],
-   "away_starters": [
-    "Alisson",
-    "Trent Alexander-Arnold",
-    "Jarell Quansah",
-    "Virgil van Dijk",
-    "Kostas Tsimikas",
-    "Dominik Szoboszlai",
-    "Wataru Endo",
-    "Ryan Gravenberch",
-    "Mohamed Salah",
-    "Darwin Núñez",
-    "Luis Díaz"
-   ]
   }
  ],
  "championship": [
+  {
+   "home": "웨스트햄 유나이티드",
+   "away": "미들즈브러",
+   "date": "2026-12-09",
+   "eid": 214208,
+   "home_starters": [
+    "Mads Hermansen",
+    "Arne Engels",
+    "Konstantinos Mavropanos",
+    "Morato",
+    "Oliver Scarles",
+    "Edson Álvarez",
+    "Mohamadou Kanté",
+    "Divine Mukasa",
+    "Tomáš Souček",
+    "Manor Solomon",
+    "Valentín Castellanos"
+   ],
+   "away_starters": [
+    "Radek Vitek",
+    "Callum Brittain",
+    "Adilson Malanda",
+    "Neto Borges",
+    "Max Arfsten",
+    "Sebastian Berhalter",
+    "Aidan Morris",
+    "Amario Cozier-Duberry",
+    "Leo Castledine",
+    "Tommy Conway",
+    "Will Lankshear"
+   ]
+  },
+  {
+   "home": "버밍엄 시티",
+   "away": "왓포드",
+   "date": "2026-12-09",
+   "eid": 214202,
+   "home_starters": [
+    "Ryan Allsop",
+    "Bright Osayi-Samuel",
+    "Phil Neumann",
+    "Christoph Klarer",
+    "Alex Cochrane",
+    "Tomoki Iwata",
+    "Max Bird",
+    "Patrick Roberts",
+    "Jay Stansfield",
+    "Liam Millar",
+    "August Priske"
+   ],
+   "away_starters": [
+    "Federico Ravaglia",
+    "Omar Haktab Traore",
+    "Matthew Pollock",
+    "Branimir Mlačić",
+    "Edo Kayembe",
+    "Edoardo Bove",
+    "Hector Kyprianou",
+    "Kwadwo Baah",
+    "Iker Bravo",
+    "Stephy Mavididi",
+    "Mamadou Doumbia"
+   ]
+  },
+  {
+   "home": "렉섬",
+   "away": "찰턴 애슬레틱",
+   "date": "2026-12-09",
+   "eid": 214209,
+   "home_starters": [
+    "Anthony Patterson",
+    "Max Cleworth",
+    "Joe Worrall",
+    "Callum Doyle",
+    "Daniel Imray",
+    "George Dobson",
+    "Matty James",
+    "Jacques Ekomié",
+    "Lewis O'Brien",
+    "George Thomason",
+    "Kieffer Moore"
+   ],
+   "away_starters": [
+    "Tiernan Brooks",
+    "Danny McNamara",
+    "Kayne Ramsay",
+    "Lloyd Jones",
+    "Amari'i Bell",
+    "Josh Edwards",
+    "Conor Coventry",
+    "Oliver Skipp",
+    "Alan Mwamba",
+    "Karlan Grant",
+    "Charlie Kelman"
+   ]
+  },
+  {
+   "home": "웨스트브롬위치 알비온",
+   "away": "카디프 시티",
+   "date": "2026-12-09",
+   "eid": 214207,
+   "home_starters": [
+    "Max O'Leary",
+    "George Campbell",
+    "Chris Mepham",
+    "Nathaniel Phillips",
+    "Callum Styles",
+    "Kareem Tunde",
+    "Rabby Nzingoula",
+    "Jayson Molumby",
+    "Jimmy-Jay Morgan",
+    "Aune Selland Heggebø",
+    "Felix Horn Myhre"
+   ],
+   "away_starters": [
+    "Nathan Trott",
+    "Joel Colwill",
+    "Krystian Bielik",
+    "Joel Bagan",
+    "Calum Scanlon",
+    "David Turnbull",
+    "Cian Ashford",
+    "Rubin Colwill",
+    "Jack Moylan",
+    "Chris Willock",
+    "Yousef Salech"
+   ]
+  },
+  {
+   "home": "스완지 시티",
+   "away": "볼턴 원더러스",
+   "date": "2026-12-09",
+   "eid": 214206,
+   "home_starters": [
+    "Lawrence Vigouroux",
+    "Filip Lissah",
+    "Ben Cabango",
+    "Stephen Welsh",
+    "Josh Tymon",
+    "Elijah Just",
+    "Jay Fulton",
+    "Melker Widell",
+    "Joseph Opoku",
+    "Žan Vipotnik",
+    "Ji-sung Eom"
+   ],
+   "away_starters": [
+    "Gavin Bazunu",
+    "Luca Stephenson",
+    "Chris Forino",
+    "Akin Famewo",
+    "Max Conway",
+    "Xavier Simons",
+    "Atsuki Ito",
+    "Gaizka Larrazabal",
+    "Rúben Rodrigues",
+    "Samuel Iling Junior",
+    "Theo Bair"
+   ]
+  },
+  {
+   "home": "QPR",
+   "away": "울버햄튼 원더러스",
+   "date": "2026-12-09",
+   "eid": 214205,
+   "home_starters": [
+    "Pierce Charles",
+    "Kealey Adamson",
+    "Liam Morrison",
+    "Ronnie Edwards",
+    "Boy Kemper",
+    "Jonathan Varane",
+    "Harvey Vale",
+    "Glen Kamara",
+    "Nicolas Madsen",
+    "Paul Smyth",
+    "Rumarn Burrell"
+   ],
+   "away_starters": [
+    "José Sá",
+    "Kieran Trippier",
+    "Nasser Djiga",
+    "Ladislav Krejčí",
+    "Hugo Bueno",
+    "André",
+    "Tommy Doyle",
+    "Mateus Mané",
+    "Fer López",
+    "Rafiki Saïd",
+    "Adam Armstrong"
+   ]
+  },
+  {
+   "home": "밀월",
+   "away": "셰필드 유나이티드",
+   "date": "2026-12-09",
+   "eid": 214204,
+   "home_starters": [
+    "Lukas Jensen",
+    "Mark Sykes",
+    "Caleb Taylor",
+    "Jake Cooper",
+    "Zak Sturge",
+    "Casper De Norre",
+    "Daniel Kelly",
+    "Romain Esse",
+    "Luke Cundle",
+    "Camiel Neghli",
+    "Josh Coburn"
+   ],
+   "away_starters": [
+    "Michael Cooper",
+    "Hamza Choudhury",
+    "Japhet Tanganga",
+    "Mark McGuinness",
+    "Liam Kitching",
+    "Jaïro Riedewald",
+    "Ben Brereton Díaz",
+    "Oliver Arblaster",
+    "Sydie Peck",
+    "Harrison Burrows",
+    "Jordan Ayew"
+   ]
+  },
+  {
+   "home": "블랙번 로버스",
+   "away": "노리치 시티",
+   "date": "2026-12-09",
+   "eid": 214203,
+   "home_starters": [
+    "Aynsley Pears",
+    "Gady Beyuku",
+    "Matthew Litherland",
+    "Sean McLoughlin",
+    "Harry Pickering",
+    "Moussa Baradji",
+    "Kristi Montgomery",
+    "Jayden Fevrier",
+    "Todd Cantwell",
+    "Augustus Kargbo",
+    "Andri Guðjohnsen"
+   ],
+   "away_starters": [
+    "Daniel Grimshaw",
+    "Jack Stacey",
+    "Harry Darling",
+    "José Córdoba",
+    "Ben Chrisene",
+    "Kenny McLean",
+    "Jacob Wright",
+    "Andre Brooks",
+    "Paris Maghoma",
+    "Anthony Musaba",
+    "Mathias Kvistgaarden"
+   ]
+  },
   {
    "home": "번리",
    "away": "프레스턴 노스엔드",

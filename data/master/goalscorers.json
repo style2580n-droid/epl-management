@@ -26232,96 +26232,289 @@
      "body": null
     }
    ]
-  },
+  }
+ ],
+ "championship": [
   {
-   "home": "아스톤 빌라",
-   "away": "아스날",
-   "date": "2023-12-10",
-   "eid": 312278,
+   "home": "웨스트햄 유나이티드",
+   "away": "미들즈브러",
+   "date": "2026-12-09",
+   "eid": 214208,
    "goals": [
     {
-     "scorer": "J. McGinn",
-     "assist": "L. Bailey",
+     "scorer": "K. Joseph",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 63,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "W. Lankshear",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 41,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "버밍엄 시티",
+   "away": "왓포드",
+   "date": "2026-12-09",
+   "eid": 214202,
+   "goals": [
+    {
+     "scorer": "L. Kjerrumgaard",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 79,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "L. Millar",
+     "assist": null,
      "team": null,
      "is_home": true,
-     "minute": 7,
+     "minute": 71,
      "goal_type": "regular",
-     "body": null
-    }
-   ]
-  },
-  {
-   "home": "맨체스터 유나이티드",
-   "away": "본머스",
-   "date": "2023-12-10",
-   "eid": 312275,
-   "goals": [
-    {
-     "scorer": "M. Senesi",
-     "assist": "M. Tavernier",
-     "team": null,
-     "is_home": false,
-     "minute": 73,
-     "goal_type": "regular",
-     "body": null
+     "body": "right-foot"
     },
     {
-     "scorer": "P. Billing",
-     "assist": "M. Tavernier",
+     "scorer": "E. Kayembe",
+     "assist": null,
      "team": null,
      "is_home": false,
-     "minute": 68,
+     "minute": 62,
      "goal_type": "regular",
-     "body": null
+     "body": "left-foot"
     },
     {
-     "scorer": "D. Solanke",
-     "assist": "L. Cook",
+     "scorer": "I. Bravo",
+     "assist": "K. Baah",
      "team": null,
      "is_home": false,
+     "minute": 53,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "M. Bird",
+     "assist": "P. Roberts",
+     "team": null,
+     "is_home": true,
+     "minute": 42,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "A. Priske",
+     "assist": "M. Bird",
+     "team": null,
+     "is_home": true,
      "minute": 5,
      "goal_type": "regular",
-     "body": null
+     "body": "right-foot"
     }
    ]
   },
   {
-   "home": "크리스탈 팰리스",
-   "away": "리버풀",
-   "date": "2023-12-09",
-   "eid": 312273,
+   "home": "렉섬",
+   "away": "찰턴 애슬레틱",
+   "date": "2026-12-09",
+   "eid": 214209,
    "goals": [
     {
-     "scorer": "H. Elliott",
-     "assist": "M. Salah",
+     "scorer": "J. Ekomie",
+     "assist": "B. Sheaf",
+     "team": null,
+     "is_home": true,
+     "minute": 89,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "G. Thomason",
+     "assist": "G. Dobson",
+     "team": null,
+     "is_home": true,
+     "minute": 61,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "웨스트브롬위치 알비온",
+   "away": "카디프 시티",
+   "date": "2026-12-09",
+   "eid": 214207,
+   "goals": [
+    {
+     "scorer": "J. Moylan",
+     "assist": "Y. Salech",
+     "team": null,
+     "is_home": false,
+     "minute": 57,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "A. S. Heggebø",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 18,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "스완지 시티",
+   "away": "볼턴 원더러스",
+   "date": "2026-12-09",
+   "eid": 214206,
+   "goals": [
+    {
+     "scorer": "R. Stewart",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 88,
+     "goal_type": "penalty",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Hardie",
+     "assist": "X. Simons",
+     "team": null,
+     "is_home": false,
+     "minute": 79,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "G. Larrazabal",
+     "assist": "T. Bair",
+     "team": null,
+     "is_home": false,
+     "minute": 26,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "QPR",
+   "away": "울버햄튼 원더러스",
+   "date": "2026-12-09",
+   "eid": 214205,
+   "goals": [
+    {
+     "scorer": "L. Krejčí",
+     "assist": "K. Trippier",
+     "team": null,
+     "is_home": false,
+     "minute": 81,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
+  {
+   "home": "밀월",
+   "away": "셰필드 유나이티드",
+   "date": "2026-12-09",
+   "eid": 214204,
+   "goals": [
+    {
+     "scorer": "J. Tanganga",
+     "assist": "K. Phillips",
      "team": null,
      "is_home": false,
      "minute": 90,
      "goal_type": "regular",
-     "body": null
+     "body": "head"
     },
     {
-     "scorer": "M. Salah",
-     "assist": "C. Jones",
+     "scorer": "O. Arblaster",
+     "assist": "H. Burrows",
      "team": null,
      "is_home": false,
-     "minute": 76,
+     "minute": 84,
      "goal_type": "regular",
-     "body": null
+     "body": "right-foot"
     },
     {
-     "scorer": "J. Mateta",
+     "scorer": "M. Servais",
+     "assist": "M. Sykes",
+     "team": null,
+     "is_home": true,
+     "minute": 72,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "L. Cundle",
+     "assist": "R. Esse",
+     "team": null,
+     "is_home": true,
+     "minute": 11,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "블랙번 로버스",
+   "away": "노리치 시티",
+   "date": "2026-12-09",
+   "eid": 214203,
+   "goals": [
+    {
+     "scorer": "M. Baradji",
      "assist": null,
      "team": null,
      "is_home": true,
-     "minute": 57,
-     "goal_type": "penalty",
-     "body": null
+     "minute": 72,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "Y. Ohashi",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 70,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "K. McLean",
+     "assist": "B. Chrisene",
+     "team": null,
+     "is_home": false,
+     "minute": 50,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "H. Darling",
+     "assist": "K. McLean",
+     "team": null,
+     "is_home": false,
+     "minute": 5,
+     "goal_type": "regular",
+     "body": "head"
     }
    ]
-  }
- ],
- "championship": [
+  },
   {
    "home": "번리",
    "away": "프레스턴 노스엔드",
