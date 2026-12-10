@@ -342912,5 +342912,1105 @@
             }
         ],
         "collected_at": "2026-12-09T16:04:19.049730+00:00"
+    },
+    "1400144276": {
+        "match": {
+            "id": 1400144276,
+            "round": "Group Stage",
+            "date": "2026-12-10T23:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 10397451,
+                "logo": "https://highlightly.net/soccer/images/teams/10397451.png",
+                "name": "PVV"
+            },
+            "homeTeam": {
+                "id": 10394047,
+                "logo": null,
+                "name": "Broki"
+            },
+            "league": {
+                "id": 484152,
+                "logo": "https://highlightly.net/soccer/images/leagues/484152.png",
+                "name": "Eerste Divisie",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 10394047,
+                    "logo": null,
+                    "name": "Broki"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 10397451,
+                    "logo": "https://highlightly.net/soccer/images/teams/10397451.png",
+                    "name": "PVV"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:25.892606+00:00"
+    },
+    "1407919012": {
+        "match": {
+            "id": 1407919012,
+            "round": "Apertura - Semi-finals",
+            "date": "2026-12-10T21:00:00.000Z",
+            "country": {
+                "code": "GT",
+                "name": "Guatemala",
+                "logo": "https://highlightly.net/soccer/images/countries/GT.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 3112040,
+                "logo": "https://highlightly.net/soccer/images/teams/3112040.png",
+                "name": "Antigua GFC"
+            },
+            "homeTeam": {
+                "id": 3121401,
+                "logo": "https://highlightly.net/soccer/images/teams/3121401.png",
+                "name": "Xelajú"
+            },
+            "league": {
+                "id": 289273,
+                "logo": "https://highlightly.net/soccer/images/leagues/289273.png",
+                "name": "Liga Nacional",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 3121401,
+                    "logo": "https://highlightly.net/soccer/images/teams/3121401.png",
+                    "name": "Xelajú"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 3112040,
+                    "logo": "https://highlightly.net/soccer/images/teams/3112040.png",
+                    "name": "Antigua GFC"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:26.134116+00:00"
+    },
+    "1405746409": {
+        "match": {
+            "id": 1405746409,
+            "round": "Semi-finals",
+            "date": "2026-12-10T21:00:00.000Z",
+            "country": {
+                "code": "CL",
+                "name": "Chile",
+                "logo": "https://highlightly.net/soccer/images/countries/CL.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1983614,
+                "logo": "https://highlightly.net/soccer/images/teams/1983614.png",
+                "name": "Coquimbo Unido"
+            },
+            "homeTeam": {
+                "id": 1977657,
+                "logo": "https://highlightly.net/soccer/images/teams/1977657.png",
+                "name": "Universidad de Chile"
+            },
+            "league": {
+                "id": 228001,
+                "logo": "https://highlightly.net/soccer/images/leagues/228001.png",
+                "name": "Copa Chile",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1977657,
+                    "logo": "https://highlightly.net/soccer/images/teams/1977657.png",
+                    "name": "Universidad de Chile"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1983614,
+                    "logo": "https://highlightly.net/soccer/images/teams/1983614.png",
+                    "name": "Coquimbo Unido"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:26.378889+00:00"
+    },
+    "1405745558": {
+        "match": {
+            "id": 1405745558,
+            "round": "Semi-finals",
+            "date": "2026-12-10T21:00:00.000Z",
+            "country": {
+                "code": "CL",
+                "name": "Chile",
+                "logo": "https://highlightly.net/soccer/images/countries/CL.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1975104,
+                "logo": "https://highlightly.net/soccer/images/teams/1975104.png",
+                "name": "O'Higgins"
+            },
+            "homeTeam": {
+                "id": 1970849,
+                "logo": "https://highlightly.net/soccer/images/teams/1970849.png",
+                "name": "Colo-Colo"
+            },
+            "league": {
+                "id": 228001,
+                "logo": "https://highlightly.net/soccer/images/leagues/228001.png",
+                "name": "Copa Chile",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1970849,
+                    "logo": "https://highlightly.net/soccer/images/teams/1970849.png",
+                    "name": "Colo-Colo"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1975104,
+                    "logo": "https://highlightly.net/soccer/images/teams/1975104.png",
+                    "name": "O'Higgins"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:26.635798+00:00"
+    },
+    "1392638456": {
+        "match": {
+            "id": 1392638456,
+            "round": "League Stage - 5",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 537765,
+                "logo": "https://highlightly.net/soccer/images/teams/537765.png",
+                "name": "Gent"
+            },
+            "homeTeam": {
+                "id": 861996,
+                "logo": "https://highlightly.net/soccer/images/teams/861996.png",
+                "name": "FC Thun"
+            },
+            "league": {
+                "id": 722432,
+                "logo": "https://highlightly.net/soccer/images/leagues/722432.png",
+                "name": "UEFA Europa Conference League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 861996,
+                    "logo": "https://highlightly.net/soccer/images/teams/861996.png",
+                    "name": "FC Thun"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 537765,
+                    "logo": "https://highlightly.net/soccer/images/teams/537765.png",
+                    "name": "Gent"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:26.889966+00:00"
+    },
+    "1392636754": {
+        "match": {
+            "id": 1392636754,
+            "round": "League Stage - 5",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 165878,
+                "logo": "https://highlightly.net/soccer/images/teams/165878.png",
+                "name": "Ajax"
+            },
+            "homeTeam": {
+                "id": 626269,
+                "logo": "https://highlightly.net/soccer/images/teams/626269.png",
+                "name": "St. Truiden"
+            },
+            "league": {
+                "id": 722432,
+                "logo": "https://highlightly.net/soccer/images/leagues/722432.png",
+                "name": "UEFA Europa Conference League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 626269,
+                    "logo": "https://highlightly.net/soccer/images/teams/626269.png",
+                    "name": "St. Truiden"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 165878,
+                    "logo": "https://highlightly.net/soccer/images/teams/165878.png",
+                    "name": "Ajax"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:27.130135+00:00"
+    },
+    "1392620585": {
+        "match": {
+            "id": 1392620585,
+            "round": "League Stage - 5",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 2896737,
+                "logo": "https://highlightly.net/soccer/images/teams/2896737.png",
+                "name": "Pafos FC"
+            },
+            "homeTeam": {
+                "id": 1907024,
+                "logo": "https://highlightly.net/soccer/images/teams/1907024.png",
+                "name": "Mjällby AIF"
+            },
+            "league": {
+                "id": 722432,
+                "logo": "https://highlightly.net/soccer/images/leagues/722432.png",
+                "name": "UEFA Europa Conference League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1907024,
+                    "logo": "https://highlightly.net/soccer/images/teams/1907024.png",
+                    "name": "Mjällby AIF"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2896737,
+                    "logo": "https://highlightly.net/soccer/images/teams/2896737.png",
+                    "name": "Pafos FC"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:27.389426+00:00"
+    },
+    "1392595906": {
+        "match": {
+            "id": 1392595906,
+            "round": "League Stage - 5",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 2863548,
+                "logo": "https://highlightly.net/soccer/images/teams/2863548.png",
+                "name": "Borac Banja Luka"
+            },
+            "homeTeam": {
+                "id": 216938,
+                "logo": "https://highlightly.net/soccer/images/teams/216938.png",
+                "name": "Heart of Midlothian"
+            },
+            "league": {
+                "id": 722432,
+                "logo": "https://highlightly.net/soccer/images/leagues/722432.png",
+                "name": "UEFA Europa Conference League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 216938,
+                    "logo": "https://highlightly.net/soccer/images/teams/216938.png",
+                    "name": "Heart of Midlothian"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2863548,
+                    "logo": "https://highlightly.net/soccer/images/teams/2863548.png",
+                    "name": "Borac Banja Luka"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:27.743475+00:00"
+    },
+    "1392592502": {
+        "match": {
+            "id": 1392592502,
+            "round": "League Stage - 5",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 339482,
+                "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+                "name": "FC Nordsjaelland"
+            },
+            "homeTeam": {
+                "id": 518192,
+                "logo": "https://highlightly.net/soccer/images/teams/518192.png",
+                "name": "HNK Hajduk Split"
+            },
+            "league": {
+                "id": 722432,
+                "logo": "https://highlightly.net/soccer/images/leagues/722432.png",
+                "name": "UEFA Europa Conference League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 518192,
+                    "logo": "https://highlightly.net/soccer/images/teams/518192.png",
+                    "name": "HNK Hajduk Split"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 339482,
+                    "logo": "https://highlightly.net/soccer/images/teams/339482.png",
+                    "name": "FC Nordsjaelland"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:27.979413+00:00"
+    },
+    "1392579737": {
+        "match": {
+            "id": 1392579737,
+            "round": "League Stage - 5",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 3295856,
+                "logo": "https://highlightly.net/soccer/images/teams/3295856.png",
+                "name": "Kauno Žalgiris"
+            },
+            "homeTeam": {
+                "id": 2832061,
+                "logo": "https://highlightly.net/soccer/images/teams/2832061.png",
+                "name": "Egnatia Rrogozhinë"
+            },
+            "league": {
+                "id": 722432,
+                "logo": "https://highlightly.net/soccer/images/leagues/722432.png",
+                "name": "UEFA Europa Conference League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2832061,
+                    "logo": "https://highlightly.net/soccer/images/teams/2832061.png",
+                    "name": "Egnatia Rrogozhinë"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 3295856,
+                    "logo": "https://highlightly.net/soccer/images/teams/3295856.png",
+                    "name": "Kauno Žalgiris"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:28.237148+00:00"
+    },
+    "1392572078": {
+        "match": {
+            "id": 1392572078,
+            "round": "League Stage - 5",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 78225,
+                "logo": "https://highlightly.net/soccer/images/teams/78225.png",
+                "name": "Monaco"
+            },
+            "homeTeam": {
+                "id": 44185,
+                "logo": "https://highlightly.net/soccer/images/teams/44185.png",
+                "name": "Brighton"
+            },
+            "league": {
+                "id": 722432,
+                "logo": "https://highlightly.net/soccer/images/leagues/722432.png",
+                "name": "UEFA Europa Conference League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 44185,
+                    "logo": "https://highlightly.net/soccer/images/teams/44185.png",
+                    "name": "Brighton"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 78225,
+                    "logo": "https://highlightly.net/soccer/images/teams/78225.png",
+                    "name": "Monaco"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:28.480683+00:00"
+    },
+    "1392557611": {
+        "match": {
+            "id": 1392557611,
+            "round": "League Stage - 5",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 353949,
+                "logo": "https://highlightly.net/soccer/images/teams/353949.png",
+                "name": "FC Twente"
+            },
+            "homeTeam": {
+                "id": 346290,
+                "logo": "https://highlightly.net/soccer/images/teams/346290.png",
+                "name": "Aarhus GF"
+            },
+            "league": {
+                "id": 722432,
+                "logo": "https://highlightly.net/soccer/images/leagues/722432.png",
+                "name": "UEFA Europa Conference League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 346290,
+                    "logo": "https://highlightly.net/soccer/images/teams/346290.png",
+                    "name": "Aarhus GF"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 353949,
+                    "logo": "https://highlightly.net/soccer/images/teams/353949.png",
+                    "name": "FC Twente"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:28.760318+00:00"
+    },
+    "1392518465": {
+        "match": {
+            "id": 1392518465,
+            "round": "League Stage - 6",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 535212,
+                "logo": "https://highlightly.net/soccer/images/teams/535212.png",
+                "name": "Sparta Praha"
+            },
+            "homeTeam": {
+                "id": 486705,
+                "logo": "https://highlightly.net/soccer/images/teams/486705.png",
+                "name": "RB Salzburg"
+            },
+            "league": {
+                "id": 3337,
+                "logo": "https://highlightly.net/soccer/images/leagues/3337.png",
+                "name": "UEFA Europa League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 486705,
+                    "logo": "https://highlightly.net/soccer/images/teams/486705.png",
+                    "name": "RB Salzburg"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 535212,
+                    "logo": "https://highlightly.net/soccer/images/teams/535212.png",
+                    "name": "Sparta Praha"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:29.008600+00:00"
+    },
+    "1392510806": {
+        "match": {
+            "id": 1392510806,
+            "round": "League Stage - 6",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 4084733,
+                "logo": "https://highlightly.net/soccer/images/teams/4084733.png",
+                "name": "Torreense"
+            },
+            "homeTeam": {
+                "id": 467132,
+                "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+                "name": "Real Sociedad"
+            },
+            "league": {
+                "id": 3337,
+                "logo": "https://highlightly.net/soccer/images/leagues/3337.png",
+                "name": "UEFA Europa League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 467132,
+                    "logo": "https://highlightly.net/soccer/images/teams/467132.png",
+                    "name": "Real Sociedad"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 4084733,
+                    "logo": "https://highlightly.net/soccer/images/teams/4084733.png",
+                    "name": "Torreense"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:29.222831+00:00"
+    },
+    "1392485276": {
+        "match": {
+            "id": 1392485276,
+            "round": "League Stage - 6",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1186227,
+                "logo": "https://highlightly.net/soccer/images/teams/1186227.png",
+                "name": "Union Saint-Gilloise"
+            },
+            "homeTeam": {
+                "id": 68864,
+                "logo": "https://highlightly.net/soccer/images/teams/68864.png",
+                "name": "Lyon"
+            },
+            "league": {
+                "id": 3337,
+                "logo": "https://highlightly.net/soccer/images/leagues/3337.png",
+                "name": "UEFA Europa League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 68864,
+                    "logo": "https://highlightly.net/soccer/images/teams/68864.png",
+                    "name": "Lyon"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1186227,
+                    "logo": "https://highlightly.net/soccer/images/teams/1186227.png",
+                    "name": "Union Saint-Gilloise"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:29.463935+00:00"
+    },
+    "1392478468": {
+        "match": {
+            "id": 1392478468,
+            "round": "League Stage - 6",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 273955,
+                "logo": "https://highlightly.net/soccer/images/teams/273955.png",
+                "name": "Lillestrøm"
+            },
+            "homeTeam": {
+                "id": 550530,
+                "logo": "https://highlightly.net/soccer/images/teams/550530.png",
+                "name": "Levski Sofia"
+            },
+            "league": {
+                "id": 3337,
+                "logo": "https://highlightly.net/soccer/images/leagues/3337.png",
+                "name": "UEFA Europa League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 550530,
+                    "logo": "https://highlightly.net/soccer/images/teams/550530.png",
+                    "name": "Levski Sofia"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 273955,
+                    "logo": "https://highlightly.net/soccer/images/teams/273955.png",
+                    "name": "Lillestrøm"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:29.739431+00:00"
+    },
+    "1392475915": {
+        "match": {
+            "id": 1392475915,
+            "round": "League Stage - 6",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 554785,
+                "logo": "https://highlightly.net/soccer/images/teams/554785.png",
+                "name": "Ferencvárosi TC"
+            },
+            "homeTeam": {
+                "id": 296081,
+                "logo": "https://highlightly.net/soccer/images/teams/296081.png",
+                "name": "Lech Poznan"
+            },
+            "league": {
+                "id": 3337,
+                "logo": "https://highlightly.net/soccer/images/leagues/3337.png",
+                "name": "UEFA Europa League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 296081,
+                    "logo": "https://highlightly.net/soccer/images/teams/296081.png",
+                    "name": "Lech Poznan"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 554785,
+                    "logo": "https://highlightly.net/soccer/images/teams/554785.png",
+                    "name": "Ferencvárosi TC"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:29.982190+00:00"
+    },
+    "1392438471": {
+        "match": {
+            "id": 1392438471,
+            "round": "League Stage - 6",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 483301,
+                "logo": "https://highlightly.net/soccer/images/teams/483301.png",
+                "name": "Plzen"
+            },
+            "homeTeam": {
+                "id": 30569,
+                "logo": "https://highlightly.net/soccer/images/teams/30569.png",
+                "name": "Bournemouth"
+            },
+            "league": {
+                "id": 3337,
+                "logo": "https://highlightly.net/soccer/images/leagues/3337.png",
+                "name": "UEFA Europa League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 30569,
+                    "logo": "https://highlightly.net/soccer/images/teams/30569.png",
+                    "name": "Bournemouth"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 483301,
+                    "logo": "https://highlightly.net/soccer/images/teams/483301.png",
+                    "name": "Plzen"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:30.275928+00:00"
+    },
+    "1392432514": {
+        "match": {
+            "id": 1392432514,
+            "round": "League Stage - 6",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 957308,
+                "logo": "https://highlightly.net/soccer/images/teams/957308.png",
+                "name": "OFI Crete"
+            },
+            "homeTeam": {
+                "id": 180345,
+                "logo": "https://highlightly.net/soccer/images/teams/180345.png",
+                "name": "Benfica"
+            },
+            "league": {
+                "id": 3337,
+                "logo": "https://highlightly.net/soccer/images/leagues/3337.png",
+                "name": "UEFA Europa League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 180345,
+                    "logo": "https://highlightly.net/soccer/images/teams/180345.png",
+                    "name": "Benfica"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 957308,
+                    "logo": "https://highlightly.net/soccer/images/teams/957308.png",
+                    "name": "OFI Crete"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:30.509786+00:00"
+    },
+    "1392429110": {
+        "match": {
+            "id": 1392429110,
+            "round": "League Stage - 6",
+            "date": "2026-12-10T20:00:00.000Z",
+            "country": {
+                "code": "World",
+                "name": "World",
+                "logo": "https://highlightly.net/soccer/images/countries/World.png"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 467983,
+                "logo": "https://highlightly.net/soccer/images/teams/467983.png",
+                "name": "Besiktas"
+            },
+            "homeTeam": {
+                "id": 143752,
+                "logo": "https://highlightly.net/soccer/images/teams/143752.png",
+                "name": "Bayer Leverkusen"
+            },
+            "league": {
+                "id": 3337,
+                "logo": "https://highlightly.net/soccer/images/leagues/3337.png",
+                "name": "UEFA Europa League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 143752,
+                    "logo": "https://highlightly.net/soccer/images/teams/143752.png",
+                    "name": "Bayer Leverkusen"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 467983,
+                    "logo": "https://highlightly.net/soccer/images/teams/467983.png",
+                    "name": "Besiktas"
+                }
+            }
+        ],
+        "collected_at": "2026-12-10T09:15:30.746082+00:00"
     }
 }
