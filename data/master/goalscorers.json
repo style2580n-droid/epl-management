@@ -26157,6 +26157,23 @@
  ],
  "championship": [
   {
+   "home": "볼턴 원더러스",
+   "away": "렉섬",
+   "date": "2026-12-12",
+   "eid": 214215,
+   "goals": [
+    {
+     "scorer": "S. I. Junior",
+     "assist": "T. Bair",
+     "team": null,
+     "is_home": true,
+     "minute": 39,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
    "home": "사우샘프턴",
    "away": "번리",
    "date": "2026-12-10",
@@ -34208,6 +34225,32 @@
  ],
  "ligue1": [
   {
+   "home": "AJ 오세르",
+   "away": "툴루즈",
+   "date": "2026-12-12",
+   "eid": 210555,
+   "goals": [
+    {
+     "scorer": "C. Tapé",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 79,
+     "goal_type": "ownGoal",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "I. Diallo",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 49,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
    "home": "올랭피크 마르세유",
    "away": "OGC 니스",
    "date": "2026-12-07",
@@ -38259,6 +38302,50 @@
   }
  ],
  "bundesliga": [
+  {
+   "home": "함부르크SV",
+   "away": "샬케04",
+   "date": "2026-12-12",
+   "eid": 213780,
+   "goals": [
+    {
+     "scorer": "S. Bornauw",
+     "assist": "F. Vieira",
+     "team": null,
+     "is_home": true,
+     "minute": 83,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "H. Hee-chan",
+     "assist": "S. El-Faouzi",
+     "team": null,
+     "is_home": false,
+     "minute": 45,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "M. Sylla",
+     "assist": "R. Gosens",
+     "team": null,
+     "is_home": false,
+     "minute": 11,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "K. Karaman",
+     "assist": "N. Katić",
+     "team": null,
+     "is_home": false,
+     "minute": 10,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
   {
    "home": "SV 엘버스베르크",
    "away": "VfB 슈투트가르트",
@@ -42455,6 +42542,59 @@
   }
  ],
  "seriea": [
+  {
+   "home": "우디네세",
+   "away": "프로시노네",
+   "date": "2026-12-12",
+   "eid": 210206,
+   "goals": [
+    {
+     "scorer": "I. Monterisi",
+     "assist": "G. Calò",
+     "team": null,
+     "is_home": false,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "N. Zaniolo",
+     "assist": "M. Vojvoda",
+     "team": null,
+     "is_home": true,
+     "minute": 75,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "J. Abankwah",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 32,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Schmid",
+     "assist": "F. Ghedjemis",
+     "team": null,
+     "is_home": false,
+     "minute": 10,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "F. Ghedjemis",
+     "assist": "A. Zerbin",
+     "team": null,
+     "is_home": false,
+     "minute": 3,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
   {
    "home": "피오렌티나",
    "away": "칼리아리",
@@ -62106,6 +62246,14 @@
   }
  ],
  "laliga": [
+  {
+   "home": "엘체",
+   "away": "세비야",
+   "date": "2026-12-12",
+   "eid": 215672,
+   "goals": [],
+   "nil": true
+  },
   {
    "home": "라요 바예카노",
    "away": "아틀레틱 빌바오",
