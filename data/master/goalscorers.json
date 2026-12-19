@@ -1,6 +1,59 @@
 {
  "epl": [
   {
+   "home": "브렌트포드",
+   "away": "뉴캐슬",
+   "date": "2026-12-19",
+   "eid": 209687,
+   "goals": [
+    {
+     "scorer": "M. Fernández-Pardo",
+     "assist": "J. Murphy",
+     "team": null,
+     "is_home": false,
+     "minute": 57,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "H. Barnes",
+     "assist": "J. Ramsey",
+     "team": null,
+     "is_home": false,
+     "minute": 51,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "Joelinton",
+     "assist": "H. Barnes",
+     "team": null,
+     "is_home": false,
+     "minute": 47,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "H. Barnes",
+     "assist": "L. Hall",
+     "team": null,
+     "is_home": false,
+     "minute": 34,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "D. Ouattara",
+     "assist": "I. Thiago",
+     "team": null,
+     "is_home": true,
+     "minute": 4,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
    "home": "헐 시티",
    "away": "토트넘",
    "date": "2026-12-15",
@@ -26368,6 +26421,190 @@
   }
  ],
  "championship": [
+  {
+   "home": "왓포드",
+   "away": "볼턴 원더러스",
+   "date": "2026-12-19",
+   "eid": 214235,
+   "goals": [
+    {
+     "scorer": "L. Stephenson",
+     "assist": "R. Rodrigues",
+     "team": null,
+     "is_home": false,
+     "minute": 56,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Rodrigues",
+     "assist": "G. Larrazabal",
+     "team": null,
+     "is_home": false,
+     "minute": 41,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "I. Bravo",
+     "assist": "E. Kayembe",
+     "team": null,
+     "is_home": true,
+     "minute": 36,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "I. Bravo",
+     "assist": "K. Baah",
+     "team": null,
+     "is_home": true,
+     "minute": 17,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "M. Boadu",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 7,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "스완지 시티",
+   "away": "프레스턴 노스엔드",
+   "date": "2026-12-19",
+   "eid": 214234,
+   "goals": [
+    {
+     "scorer": "A. Devine",
+     "assist": "A. Moran",
+     "team": null,
+     "is_home": false,
+     "minute": 54,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "J. Eom",
+     "assist": "E. Just",
+     "team": null,
+     "is_home": true,
+     "minute": 32,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "밀월",
+   "away": "찰턴 애슬레틱",
+   "date": "2026-12-19",
+   "eid": 214231,
+   "goals": [
+    {
+     "scorer": "J. Cooper",
+     "assist": "C. Taylor",
+     "team": null,
+     "is_home": true,
+     "minute": 21,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "M. Godden",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 2,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "브리스톨 시티",
+   "away": "카디프 시티",
+   "date": "2026-12-19",
+   "eid": 214227,
+   "goals": [
+    {
+     "scorer": "Y. Salech",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 79,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "D. Turnbull",
+     "assist": "C. Willock",
+     "team": null,
+     "is_home": false,
+     "minute": 60,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "J. Moylan",
+     "assist": "C. Ashford",
+     "team": null,
+     "is_home": false,
+     "minute": 55,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "D. Ballard",
+     "assist": "T. Horvat",
+     "team": null,
+     "is_home": true,
+     "minute": 45,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Colwill",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 13,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "버밍엄 시티",
+   "away": "웨스트햄 유나이티드",
+   "date": "2026-12-19",
+   "eid": 214226,
+   "goals": [
+    {
+     "scorer": "J. Ajala",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 51,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "K. Mavropanos",
+     "assist": "D. Mukasa",
+     "team": null,
+     "is_home": false,
+     "minute": 42,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
   {
    "home": "웨스트브롬위치 알비온",
    "away": "셰필드 유나이티드",
@@ -64525,6 +64762,50 @@
   }
  ],
  "laliga": [
+  {
+   "home": "세비야",
+   "away": "라싱 산탄데르",
+   "date": "2026-12-19",
+   "eid": 215688,
+   "goals": [
+    {
+     "scorer": "M. S. Martí",
+     "assist": "G. Kochorashvili",
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "G. Kochorashvili",
+     "assist": "C. Ejuke",
+     "team": null,
+     "is_home": true,
+     "minute": 83,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Vargas",
+     "assist": "J. Guridi",
+     "team": null,
+     "is_home": true,
+     "minute": 34,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Ure",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 14,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
   {
    "home": "에스파뇰",
    "away": "셀타 비고",
