@@ -1,6 +1,102 @@
 {
  "epl": [
   {
+   "home": "맨체스터 시티",
+   "away": "헐 시티",
+   "date": "2026-12-20",
+   "eid": 209692,
+   "goals": [
+    {
+     "scorer": "I. Ansah",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 86,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "E. Haaland",
+     "assist": "E. Fernández",
+     "team": null,
+     "is_home": true,
+     "minute": 76,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "E. Haaland",
+     "assist": "J. Gvardiol",
+     "team": null,
+     "is_home": true,
+     "minute": 42,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
+  {
+   "home": "리즈 유나이티드",
+   "away": "풀럼",
+   "date": "2026-12-20",
+   "eid": 209690,
+   "goals": [
+    {
+     "scorer": "D. Calvert-Lewin",
+     "assist": "D. James",
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "D. James",
+     "assist": "H. Wilson",
+     "team": null,
+     "is_home": true,
+     "minute": 86,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "D. Calvert-Lewin",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 78,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "본머스",
+   "away": "코번트리 시티",
+   "date": "2026-12-20",
+   "eid": 209686,
+   "goals": [
+    {
+     "scorer": "T. Sakamoto",
+     "assist": "G. Hamer",
+     "team": null,
+     "is_home": false,
+     "minute": 89,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "A. Silva",
+     "assist": "J. Hill",
+     "team": null,
+     "is_home": true,
+     "minute": 45,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
+  {
    "home": "브렌트포드",
    "away": "뉴캐슬",
    "date": "2026-12-19",
@@ -26422,6 +26518,243 @@
  ],
  "championship": [
   {
+   "home": "렉섬",
+   "away": "QPR",
+   "date": "2026-12-20",
+   "eid": 214237,
+   "goals": [
+    {
+     "scorer": "I. Chair",
+     "assist": "R. Kone",
+     "team": null,
+     "is_home": false,
+     "minute": 82,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "K. Moore",
+     "assist": "C. Doyle",
+     "team": null,
+     "is_home": true,
+     "minute": 65,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "I. Kaboré",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 60,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "사우샘프턴",
+   "away": "블랙번 로버스",
+   "date": "2026-12-20",
+   "eid": 214233,
+   "goals": [
+    {
+     "scorer": "C. Larin",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 68,
+     "goal_type": "penalty",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "T. Cantwell",
+     "assist": "M. Baradji",
+     "team": null,
+     "is_home": false,
+     "minute": 63,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "K. Matsuki",
+     "assist": "R. Manning",
+     "team": null,
+     "is_home": true,
+     "minute": 52,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "C. Larin",
+     "assist": "F. Azaz",
+     "team": null,
+     "is_home": true,
+     "minute": 15,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "G. Beyuku",
+     "assist": "Y. Ohashi",
+     "team": null,
+     "is_home": false,
+     "minute": 11,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "노리치 시티",
+   "away": "울버햄튼 원더러스",
+   "date": "2026-12-20",
+   "eid": 214232,
+   "goals": [
+    {
+     "scorer": "M. Kvistgaarden",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 78,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "J. Wright",
+     "assist": "J. Córdoba",
+     "team": null,
+     "is_home": true,
+     "minute": 51,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "A. Brooks",
+     "assist": "J. Wright",
+     "team": null,
+     "is_home": true,
+     "minute": 39,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "R. Gomes",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 3,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "미들즈브러",
+   "away": "포츠머스",
+   "date": "2026-12-20",
+   "eid": 214230,
+   "goals": [
+    {
+     "scorer": "T. Conway",
+     "assist": "S. Berhalter",
+     "team": null,
+     "is_home": true,
+     "minute": 55,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "더비 카운티",
+   "away": "링컨 시티",
+   "date": "2026-12-20",
+   "eid": 214229,
+   "goals": [
+    {
+     "scorer": "L. Salvesen",
+     "assist": "C. Taylor",
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "R. Hackett-Fairchild",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 64,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "번리",
+   "away": "스토크 시티",
+   "date": "2026-12-20",
+   "eid": 214228,
+   "goals": [
+    {
+     "scorer": "L. Ramazani",
+     "assist": "J. Cullen",
+     "team": null,
+     "is_home": true,
+     "minute": 83,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "B. Lawal",
+     "assist": "E. Galbraith",
+     "team": null,
+     "is_home": false,
+     "minute": 65,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "L. Pires",
+     "assist": "A. Ahmedhodžić",
+     "team": null,
+     "is_home": true,
+     "minute": 58,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "V. Johansson",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 50,
+     "goal_type": "ownGoal",
+     "body": "other"
+    },
+    {
+     "scorer": "B. Lawal",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 32,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "B. Wilmot",
+     "assist": "J. McGlynn",
+     "team": null,
+     "is_home": false,
+     "minute": 23,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
+  {
    "home": "왓포드",
    "away": "볼턴 원더러스",
    "date": "2026-12-19",
@@ -39380,6 +39713,182 @@
  ],
  "bundesliga": [
   {
+   "home": "SV 엘버스베르크",
+   "away": "함부르크SV",
+   "date": "2026-12-19",
+   "eid": 213793,
+   "goals": [
+    {
+     "scorer": "F. Onyeka",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 52,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "A. Grønbæk",
+     "assist": "Z. El Ouahdi",
+     "team": null,
+     "is_home": false,
+     "minute": 49,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "FC 아우크스부르크",
+   "away": "SC 파더보른07",
+   "date": "2026-12-19",
+   "eid": 213788,
+   "goals": [
+    {
+     "scorer": "M. Pieringer",
+     "assist": "R. Philippe",
+     "team": null,
+     "is_home": false,
+     "minute": 82,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "A. Claude-Maurice",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 75,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "J. Ter-Horst",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 71,
+     "goal_type": "ownGoal",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "M. Gregoritsch",
+     "assist": "A. Claude-Maurice",
+     "team": null,
+     "is_home": true,
+     "minute": 62,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "S. Tigges",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 20,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "바이어 레버쿠젠",
+   "away": "아인트라흐트 프랑크푸르트",
+   "date": "2026-12-19",
+   "eid": 213787,
+   "goals": [
+    {
+     "scorer": "N. Tella",
+     "assist": "I. Maza",
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "M. Pimpong",
+     "assist": "C. Uzun",
+     "team": null,
+     "is_home": false,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "A. Moreira",
+     "assist": "M. Tillman",
+     "team": null,
+     "is_home": true,
+     "minute": 88,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "P. Schick",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 83,
+     "goal_type": "penalty",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "A. Moreira",
+     "assist": "M. Diaby",
+     "team": null,
+     "is_home": true,
+     "minute": 11,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "1.FSV 마인츠05",
+   "away": "1.FC 쾰른",
+   "date": "2026-12-19",
+   "eid": 213786,
+   "goals": [
+    {
+     "scorer": "S. Sebulonsen",
+     "assist": "L. Maina",
+     "team": null,
+     "is_home": false,
+     "minute": 65,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "S. El Mala",
+     "assist": "J. Simpson-Pusey",
+     "team": null,
+     "is_home": false,
+     "minute": 21,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "S. Posch",
+     "assist": "E. Martel",
+     "team": null,
+     "is_home": true,
+     "minute": 11,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "P. Tietz",
+     "assist": "P. Mwene",
+     "team": null,
+     "is_home": true,
+     "minute": 4,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
    "home": "바이에른 뮌헨",
    "away": "베르더 브레멘",
    "date": "2026-12-19",
@@ -44024,6 +44533,85 @@
   }
  ],
  "seriea": [
+  {
+   "home": "AC밀란",
+   "away": "코모",
+   "date": "2026-12-20",
+   "eid": 210207,
+   "goals": [
+    {
+     "scorer": "N. Paz",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 62,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "C. Pulišić",
+     "assist": "F. Tomori",
+     "team": null,
+     "is_home": true,
+     "minute": 40,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "사수올로",
+   "away": "파르마",
+   "date": "2026-12-19",
+   "eid": 210214,
+   "goals": [
+    {
+     "scorer": "B. Domínguez",
+     "assist": "K. Bowie",
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "E. Valeri",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "ownGoal",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "K. Thorstvedt",
+     "assist": "J. Idzes",
+     "team": null,
+     "is_home": true,
+     "minute": 89,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "S. Esposito",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 68,
+     "goal_type": "penalty",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "E. Valeri",
+     "assist": "E. Delprato",
+     "team": null,
+     "is_home": false,
+     "minute": 40,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
   {
    "home": "레체",
    "away": "인테르",
@@ -49508,6 +50096,50 @@
   }
  ],
  "eredivisie": [
+  {
+   "home": "엑셀시오르 로테르담",
+   "away": "AZ 알크마르",
+   "date": "2026-12-20",
+   "eid": 210943,
+   "goals": [
+    {
+     "scorer": "M. Meerdink",
+     "assist": "W. Patati",
+     "team": null,
+     "is_home": false,
+     "minute": 85,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "M. De Wit",
+     "assist": "C. Stengs",
+     "team": null,
+     "is_home": false,
+     "minute": 69,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "B. Kovács",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 33,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "I. Yegoian",
+     "assist": "A. Sliti",
+     "team": null,
+     "is_home": true,
+     "minute": 3,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
   {
    "home": "텔스타르",
    "away": "빌럼II",
@@ -64762,6 +65394,32 @@
   }
  ],
  "laliga": [
+  {
+   "home": "발렌시아",
+   "away": "에스파뇰",
+   "date": "2026-12-20",
+   "eid": 215689,
+   "goals": [
+    {
+     "scorer": "J. Copete",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 45,
+     "goal_type": "ownGoal",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Fernández",
+     "assist": "B. Zaragoza",
+     "team": null,
+     "is_home": false,
+     "minute": 9,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
   {
    "home": "세비야",
    "away": "라싱 산탄데르",
