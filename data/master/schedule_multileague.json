@@ -2542,7 +2542,9 @@
    "date": "2026-12-19",
    "time": "05:00",
    "id": 214236,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "home": "왓포드",
@@ -8816,7 +8818,9 @@
    "date": "2026-12-19",
    "time": "04:30",
    "id": 213789,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "home": "SV 엘버스베르크",
@@ -9171,10 +9175,18 @@
    "friendly": false
   },
   {
+   "home": "FC 아우크스부르크",
+   "away": "아인트라흐트 프랑크푸르트",
+   "date": "2027-01-30",
+   "time": "04:30",
+   "id": 213834,
+   "friendly": false
+  },
+  {
    "home": "SV 엘버스베르크",
    "away": "보루시아 묀헨글라드바흐",
    "date": "2027-01-30",
-   "time": "19:00",
+   "time": "23:30",
    "id": 213838,
    "friendly": false
   },
@@ -9182,7 +9194,7 @@
    "home": "SC 프라이부르크",
    "away": "SC 파더보른07",
    "date": "2027-01-30",
-   "time": "19:00",
+   "time": "23:30",
    "id": 213837,
    "friendly": false
   },
@@ -9190,71 +9202,55 @@
    "home": "RB 라이프치히",
    "away": "베르더 브레멘",
    "date": "2027-01-30",
-   "time": "19:00",
+   "time": "23:30",
    "id": 213836,
-   "friendly": false
-  },
-  {
-   "home": "바이에른 뮌헨",
-   "away": "샬케04",
-   "date": "2027-01-30",
-   "time": "19:00",
-   "id": 213835,
-   "friendly": false
-  },
-  {
-   "home": "FC 아우크스부르크",
-   "away": "아인트라흐트 프랑크푸르트",
-   "date": "2027-01-30",
-   "time": "19:00",
-   "id": 213834,
-   "friendly": false
-  },
-  {
-   "home": "보루시아 도르트문트",
-   "away": "TSG 호펜하임",
-   "date": "2027-01-30",
-   "time": "19:00",
-   "id": 213833,
    "friendly": false
   },
   {
    "home": "1.FSV 마인츠05",
    "away": "함부르크SV",
    "date": "2027-01-30",
-   "time": "19:00",
+   "time": "23:30",
    "id": 213832,
+   "friendly": false
+  },
+  {
+   "home": "바이에른 뮌헨",
+   "away": "샬케04",
+   "date": "2027-01-31",
+   "time": "02:30",
+   "id": 213835,
    "friendly": false
   },
   {
    "home": "우니온 베를린",
    "away": "바이어 레버쿠젠",
-   "date": "2027-01-30",
-   "time": "19:00",
+   "date": "2027-01-31",
+   "time": "23:30",
    "id": 213831,
+   "friendly": false
+  },
+  {
+   "home": "보루시아 도르트문트",
+   "away": "TSG 호펜하임",
+   "date": "2027-02-01",
+   "time": "01:30",
+   "id": 213833,
    "friendly": false
   },
   {
    "home": "1.FC 쾰른",
    "away": "VfB 슈투트가르트",
-   "date": "2027-01-30",
-   "time": "19:00",
+   "date": "2027-02-01",
+   "time": "03:30",
    "id": 213830,
-   "friendly": false
-  },
-  {
-   "home": "VfB 슈투트가르트",
-   "away": "TSG 호펜하임",
-   "date": "2027-02-06",
-   "time": "19:00",
-   "id": 213847,
    "friendly": false
   },
   {
    "home": "베르더 브레멘",
    "away": "1.FC 쾰른",
    "date": "2027-02-06",
-   "time": "19:00",
+   "time": "04:30",
    "id": 213846,
    "friendly": false
   },
@@ -9267,22 +9263,6 @@
    "friendly": false
   },
   {
-   "home": "함부르크SV",
-   "away": "RB 라이프치히",
-   "date": "2027-02-06",
-   "time": "19:00",
-   "id": 213844,
-   "friendly": false
-  },
-  {
-   "home": "샬케04",
-   "away": "우니온 베를린",
-   "date": "2027-02-06",
-   "time": "19:00",
-   "id": 213843,
-   "friendly": false
-  },
-  {
    "home": "바이에른 뮌헨",
    "away": "SV 엘버스베르크",
    "date": "2027-02-06",
@@ -9291,10 +9271,26 @@
    "friendly": false
   },
   {
+   "home": "VfB 슈투트가르트",
+   "away": "TSG 호펜하임",
+   "date": "2027-02-06",
+   "time": "23:30",
+   "id": 213847,
+   "friendly": false
+  },
+  {
+   "home": "샬케04",
+   "away": "우니온 베를린",
+   "date": "2027-02-06",
+   "time": "23:30",
+   "id": 213843,
+   "friendly": false
+  },
+  {
    "home": "아인트라흐트 프랑크푸르트",
    "away": "1.FSV 마인츠05",
    "date": "2027-02-06",
-   "time": "19:00",
+   "time": "23:30",
    "id": 213841,
    "friendly": false
   },
@@ -9302,7 +9298,7 @@
    "home": "보루시아 묀헨글라드바흐",
    "away": "SC 프라이부르크",
    "date": "2027-02-06",
-   "time": "19:00",
+   "time": "23:30",
    "id": 213840,
    "friendly": false
   },
@@ -9310,8 +9306,16 @@
    "home": "바이어 레버쿠젠",
    "away": "FC 아우크스부르크",
    "date": "2027-02-06",
-   "time": "19:00",
+   "time": "23:30",
    "id": 213839,
+   "friendly": false
+  },
+  {
+   "home": "함부르크SV",
+   "away": "RB 라이프치히",
+   "date": "2027-02-07",
+   "time": "02:30",
+   "id": 213844,
    "friendly": false
   },
   {
@@ -11830,7 +11834,9 @@
    "date": "2026-12-19",
    "time": "02:30",
    "id": 210211,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 2,
+   "awayGoals": 6
   },
   {
    "home": "레체",
@@ -11838,7 +11844,9 @@
    "date": "2026-12-19",
    "time": "04:45",
    "id": 210213,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 1,
+   "awayGoals": 5
   },
   {
    "home": "사수올로",
@@ -12153,6 +12161,14 @@
    "friendly": false
   },
   {
+   "home": "아탈란타",
+   "away": "AS로마",
+   "date": "2027-01-16",
+   "time": "04:45",
+   "id": 210248,
+   "friendly": false
+  },
+  {
    "home": "칼리아리",
    "away": "코모",
    "date": "2027-01-16",
@@ -12185,14 +12201,6 @@
    "friendly": false
   },
   {
-   "home": "아탈란타",
-   "away": "AS로마",
-   "date": "2027-01-17",
-   "time": "22:00",
-   "id": 210248,
-   "friendly": false
-  },
-  {
    "home": "사수올로",
    "away": "몬차",
    "date": "2027-01-17",
@@ -12222,6 +12230,14 @@
    "date": "2027-01-19",
    "time": "04:45",
    "id": 210256,
+   "friendly": false
+  },
+  {
+   "home": "볼로냐",
+   "away": "아탈란타",
+   "date": "2027-01-23",
+   "time": "04:45",
+   "id": 210258,
    "friendly": false
   },
   {
@@ -12262,14 +12278,6 @@
    "date": "2027-01-24",
    "time": "20:30",
    "id": 210260,
-   "friendly": false
-  },
-  {
-   "home": "볼로냐",
-   "away": "아탈란타",
-   "date": "2027-01-24",
-   "time": "22:00",
-   "id": 210258,
    "friendly": false
   },
   {
@@ -15108,7 +15116,9 @@
    "date": "2026-12-19",
    "time": "04:00",
    "id": 210951,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 2,
+   "awayGoals": 0
   },
   {
    "home": "엑셀시오르 로테르담",
@@ -15247,14 +15257,6 @@
    "friendly": false
   },
   {
-   "home": "sc 헤렌베인",
-   "away": "스파르타 로테르담",
-   "date": "2027-01-16",
-   "time": "04:00",
-   "id": 210968,
-   "friendly": false
-  },
-  {
    "home": "텔스타르",
    "away": "N.E.C. 네이메헌",
    "date": "2027-01-17",
@@ -15268,6 +15270,14 @@
    "date": "2027-01-17",
    "time": "02:45",
    "id": 210963,
+   "friendly": false
+  },
+  {
+   "home": "sc 헤렌베인",
+   "away": "스파르타 로테르담",
+   "date": "2027-01-17",
+   "time": "04:00",
+   "id": 210968,
    "friendly": false
   },
   {
@@ -20743,6 +20753,14 @@
    "friendly": false
   },
   {
+   "home": "엘체",
+   "away": "헤타페",
+   "date": "2027-01-09",
+   "time": "05:00",
+   "id": 215704,
+   "friendly": false
+  },
+  {
    "home": "아틀레티코 마드리드",
    "away": "라싱 산탄데르",
    "date": "2027-01-09",
@@ -20796,14 +20814,6 @@
    "date": "2027-01-11",
    "time": "02:30",
    "id": 215700,
-   "friendly": false
-  },
-  {
-   "home": "엘체",
-   "away": "헤타페",
-   "date": "2027-01-11",
-   "time": "04:00",
-   "id": 215704,
    "friendly": false
   },
   {

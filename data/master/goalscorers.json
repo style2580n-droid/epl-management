@@ -26369,6 +26369,32 @@
  ],
  "championship": [
   {
+   "home": "웨스트브롬위치 알비온",
+   "away": "셰필드 유나이티드",
+   "date": "2026-12-19",
+   "eid": 214236,
+   "goals": [
+    {
+     "scorer": "R. Nzingoula",
+     "assist": "F. Myhre",
+     "team": null,
+     "is_home": true,
+     "minute": 52,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "H. Whitwell",
+     "assist": "J. Morgan",
+     "team": null,
+     "is_home": true,
+     "minute": 6,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
+  {
    "home": "링컨 시티",
    "away": "노리치 시티",
    "date": "2026-12-13",
@@ -39117,6 +39143,32 @@
  ],
  "bundesliga": [
   {
+   "home": "바이에른 뮌헨",
+   "away": "베르더 브레멘",
+   "date": "2026-12-19",
+   "eid": 213789,
+   "goals": [
+    {
+     "scorer": "D. Upamecano",
+     "assist": "T. Bischof",
+     "team": null,
+     "is_home": true,
+     "minute": 66,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "L. Díaz",
+     "assist": "A. Davies",
+     "team": null,
+     "is_home": true,
+     "minute": 13,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
    "home": "베르더 브레멘",
    "away": "바이어 레버쿠젠",
    "date": "2026-12-14",
@@ -43735,6 +43787,148 @@
   }
  ],
  "seriea": [
+  {
+   "home": "레체",
+   "away": "인테르",
+   "date": "2026-12-19",
+   "eid": 210213,
+   "goals": [
+    {
+     "scorer": "A. Bonny",
+     "assist": "F. Dimarco",
+     "team": null,
+     "is_home": false,
+     "minute": 83,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "M. Thuram",
+     "assist": "F. Esposito",
+     "team": null,
+     "is_home": false,
+     "minute": 64,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "W. Geubbels",
+     "assist": "K. N’Dri",
+     "team": null,
+     "is_home": true,
+     "minute": 55,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "N. Barella",
+     "assist": "L. Martínez",
+     "team": null,
+     "is_home": false,
+     "minute": 43,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "N. Barella",
+     "assist": "F. Dimarco",
+     "team": null,
+     "is_home": false,
+     "minute": 17,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "F. Esposito",
+     "assist": "L. Martínez",
+     "team": null,
+     "is_home": false,
+     "minute": 15,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "프로시노네",
+   "away": "라치오",
+   "date": "2026-12-19",
+   "eid": 210211,
+   "goals": [
+    {
+     "scorer": "R. Schmid",
+     "assist": "A. Zerbin",
+     "team": null,
+     "is_home": true,
+     "minute": 86,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "A. Raimondo",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 82,
+     "goal_type": "penalty",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "D. Frattesi",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 64,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "M. Zaccagni",
+     "assist": "D. Frattesi",
+     "team": null,
+     "is_home": false,
+     "minute": 63,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "N. Rovella",
+     "assist": "N. Tavares",
+     "team": null,
+     "is_home": false,
+     "minute": 55,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "N. Rovella",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 46,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "G. Isaksen",
+     "assist": "F. Dele-Bashiru",
+     "team": null,
+     "is_home": false,
+     "minute": 44,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "F. Dele-Bashiru",
+     "assist": "G. Isaksen",
+     "team": null,
+     "is_home": false,
+     "minute": 29,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
   {
    "home": "유벤투스",
    "away": "몬차",
@@ -49077,6 +49271,32 @@
   }
  ],
  "eredivisie": [
+  {
+   "home": "텔스타르",
+   "away": "빌럼II",
+   "date": "2026-12-19",
+   "eid": 210951,
+   "goals": [
+    {
+     "scorer": "M. Peersman",
+     "assist": "P. Brouwer",
+     "team": null,
+     "is_home": true,
+     "minute": 23,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "R. Mendes",
+     "assist": "P. Brouwer",
+     "team": null,
+     "is_home": true,
+     "minute": 20,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
   {
    "home": "아약스",
    "away": "SC 캄뷔르",
