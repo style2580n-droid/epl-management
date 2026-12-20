@@ -360555,7 +360555,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:40.935515+00:00"
+        "collected_at": "2026-12-20T19:08:31.943573+00:00"
     },
     "1404179718": {
         "match": {
@@ -360610,7 +360610,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:42.084764+00:00"
+        "collected_at": "2026-12-20T19:08:32.429477+00:00"
     },
     "1410895810": {
         "match": {
@@ -360665,7 +360665,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:42.865058+00:00"
+        "collected_at": "2026-12-20T19:08:32.711699+00:00"
     },
     "1411745108": {
         "match": {
@@ -360720,7 +360720,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:43.213171+00:00"
+        "collected_at": "2026-12-20T19:08:33.098471+00:00"
     },
     "1404178867": {
         "match": {
@@ -360775,7 +360775,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:43.659167+00:00"
+        "collected_at": "2026-12-20T19:08:33.715263+00:00"
     },
     "1340818513": {
         "match": {
@@ -360830,7 +360830,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:44.137539+00:00"
+        "collected_at": "2026-12-20T19:08:34.171385+00:00"
     },
     "1412331447": {
         "match": {
@@ -360885,7 +360885,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:44.474633+00:00"
+        "collected_at": "2026-12-20T19:08:34.398209+00:00"
     },
     "1412330596": {
         "match": {
@@ -360940,7 +360940,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:46.074503+00:00"
+        "collected_at": "2026-12-20T19:08:34.694501+00:00"
     },
     "1412329745": {
         "match": {
@@ -360995,7 +360995,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:46.270523+00:00"
+        "collected_at": "2026-12-20T19:08:35.263137+00:00"
     },
     "1412328894": {
         "match": {
@@ -361050,7 +361050,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:46.519007+00:00"
+        "collected_at": "2026-12-20T19:08:35.708457+00:00"
     },
     "1407273103": {
         "match": {
@@ -361105,7 +361105,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:47.072734+00:00"
+        "collected_at": "2026-12-20T19:08:35.952113+00:00"
     },
     "1336493731": {
         "match": {
@@ -361160,7 +361160,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:47.302371+00:00"
+        "collected_at": "2026-12-20T19:08:36.234367+00:00"
     },
     "1336132907": {
         "match": {
@@ -361215,7 +361215,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:47.525181+00:00"
+        "collected_at": "2026-12-20T19:08:36.517109+00:00"
     },
     "1319254173": {
         "match": {
@@ -361270,7 +361270,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:47.875602+00:00"
+        "collected_at": "2026-12-20T19:08:36.981481+00:00"
     },
     "1410894959": {
         "match": {
@@ -361325,7 +361325,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:48.184227+00:00"
+        "collected_at": "2026-12-20T19:08:37.226023+00:00"
     },
     "1410096721": {
         "match": {
@@ -361338,12 +361338,12 @@
                 "logo": "https://highlightly.net/soccer/images/countries/BO.svg"
             },
             "state": {
-                "clock": null,
+                "clock": 8,
                 "score": {
-                    "current": null,
+                    "current": "0 - 0",
                     "penalties": null
                 },
-                "description": "Not started"
+                "description": "First half"
             },
             "awayTeam": {
                 "id": 24078127,
@@ -361364,23 +361364,137 @@
         },
         "statistics": [
             {
-                "statistics": [],
                 "team": {
                     "id": 15100077,
                     "logo": null,
                     "name": "ABB"
-                }
+                },
+                "statistics": [
+                    {
+                        "value": 0,
+                        "displayName": "Big Chances Created"
+                    },
+                    {
+                        "value": 17,
+                        "displayName": "Attacks"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Free Kicks"
+                    },
+                    {
+                        "value": 2,
+                        "displayName": "Throw-Ins"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Goal Kicks"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots accuracy"
+                    },
+                    {
+                        "value": 0.68,
+                        "displayName": "Possession"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots on target"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Corners"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Offsides"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Red cards"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots off target"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Blocked shots"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Yellow cards"
+                    }
+                ]
             },
             {
-                "statistics": [],
                 "team": {
                     "id": 24078127,
                     "logo": null,
                     "name": "Mineros Potosi"
-                }
+                },
+                "statistics": [
+                    {
+                        "value": 0,
+                        "displayName": "Big Chances Created"
+                    },
+                    {
+                        "value": 2,
+                        "displayName": "Attacks"
+                    },
+                    {
+                        "value": 1,
+                        "displayName": "Free Kicks"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Throw-Ins"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Goal Kicks"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots accuracy"
+                    },
+                    {
+                        "value": 0.32,
+                        "displayName": "Possession"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots on target"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Corners"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Offsides"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Red cards"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots off target"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Blocked shots"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Yellow cards"
+                    }
+                ]
             }
         ],
-        "collected_at": "2026-12-20T09:05:48.646098+00:00"
+        "collected_at": "2026-12-20T19:08:37.491151+00:00"
     },
     "1402226673": {
         "match": {
@@ -361393,12 +361507,12 @@
                 "logo": "https://highlightly.net/soccer/images/countries/World.png"
             },
             "state": {
-                "clock": null,
+                "clock": 8,
                 "score": {
-                    "current": null,
+                    "current": "0 - 0",
                     "penalties": null
                 },
-                "description": "Not started"
+                "description": "First half"
             },
             "awayTeam": {
                 "id": 837317,
@@ -361419,23 +361533,201 @@
         },
         "statistics": [
             {
-                "statistics": [],
                 "team": {
                     "id": 775194,
                     "logo": "https://highlightly.net/soccer/images/teams/775194.png",
                     "name": "USM Alger"
-                }
+                },
+                "statistics": [
+                    {
+                        "value": 0,
+                        "displayName": "Big Chances Created"
+                    },
+                    {
+                        "value": 9,
+                        "displayName": "Attacks"
+                    },
+                    {
+                        "value": 2,
+                        "displayName": "Free Kicks"
+                    },
+                    {
+                        "value": 2,
+                        "displayName": "Throw-Ins"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Goal Kicks"
+                    },
+                    {
+                        "value": 1,
+                        "displayName": "Successful Tackles"
+                    },
+                    {
+                        "value": 1,
+                        "displayName": "Tackles"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Clearances"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots accuracy"
+                    },
+                    {
+                        "value": 9,
+                        "displayName": "Failed passes"
+                    },
+                    {
+                        "value": 0.72,
+                        "displayName": "Possession"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots on target"
+                    },
+                    {
+                        "value": 1,
+                        "displayName": "Corners"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Offsides"
+                    },
+                    {
+                        "value": 29,
+                        "displayName": "Successful passes"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Red cards"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots off target"
+                    },
+                    {
+                        "value": 1,
+                        "displayName": "Blocked shots"
+                    },
+                    {
+                        "value": 38,
+                        "displayName": "Total passes"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Goalkeeper saves"
+                    },
+                    {
+                        "value": 1,
+                        "displayName": "Fouls"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Yellow cards"
+                    }
+                ]
             },
             {
-                "statistics": [],
                 "team": {
                     "id": 837317,
                     "logo": "https://highlightly.net/soccer/images/teams/837317.png",
                     "name": "CS Sfaxien"
-                }
+                },
+                "statistics": [
+                    {
+                        "value": 0,
+                        "displayName": "Big Chances Created"
+                    },
+                    {
+                        "value": 1,
+                        "displayName": "Attacks"
+                    },
+                    {
+                        "value": 1,
+                        "displayName": "Free Kicks"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Throw-Ins"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Goal Kicks"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Successful Tackles"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Tackles"
+                    },
+                    {
+                        "value": 3,
+                        "displayName": "Clearances"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots accuracy"
+                    },
+                    {
+                        "value": 4,
+                        "displayName": "Failed passes"
+                    },
+                    {
+                        "value": 0.28,
+                        "displayName": "Possession"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots on target"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Corners"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Offsides"
+                    },
+                    {
+                        "value": 11,
+                        "displayName": "Successful passes"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Red cards"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots off target"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Blocked shots"
+                    },
+                    {
+                        "value": 15,
+                        "displayName": "Total passes"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Goalkeeper saves"
+                    },
+                    {
+                        "value": 2,
+                        "displayName": "Fouls"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Yellow cards"
+                    }
+                ]
             }
         ],
-        "collected_at": "2026-12-20T09:05:48.942496+00:00"
+        "collected_at": "2026-12-20T19:08:37.748963+00:00"
     },
     "1320979150": {
         "match": {
@@ -361448,12 +361740,12 @@
                 "logo": "https://highlightly.net/soccer/images/countries/NL.svg"
             },
             "state": {
-                "clock": null,
+                "clock": 5,
                 "score": {
-                    "current": null,
+                    "current": "0 - 0",
                     "penalties": null
                 },
-                "description": "Not started"
+                "description": "First half"
             },
             "awayTeam": {
                 "id": 165027,
@@ -361474,23 +361766,153 @@
         },
         "statistics": [
             {
-                "statistics": [],
                 "team": {
                     "id": 168431,
                     "logo": "https://highlightly.net/soccer/images/teams/168431.png",
                     "name": "PSV Eindhoven"
-                }
+                },
+                "statistics": [
+                    {
+                        "value": 0,
+                        "displayName": "Big Chances Created"
+                    },
+                    {
+                        "value": 5,
+                        "displayName": "Attacks"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Free Kicks"
+                    },
+                    {
+                        "value": 2,
+                        "displayName": "Throw-Ins"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Goal Kicks"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots accuracy"
+                    },
+                    {
+                        "value": 0.5,
+                        "displayName": "Possession"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots on target"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Corners"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Offsides"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Red cards"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots off target"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Blocked shots"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Goalkeeper saves"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Fouls"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Yellow cards"
+                    }
+                ]
             },
             {
-                "statistics": [],
                 "team": {
                     "id": 165027,
                     "logo": "https://highlightly.net/soccer/images/teams/165027.png",
                     "name": "PEC Zwolle"
-                }
+                },
+                "statistics": [
+                    {
+                        "value": 0,
+                        "displayName": "Big Chances Created"
+                    },
+                    {
+                        "value": 3,
+                        "displayName": "Attacks"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Free Kicks"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Throw-Ins"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Goal Kicks"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots accuracy"
+                    },
+                    {
+                        "value": 0.5,
+                        "displayName": "Possession"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots on target"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Corners"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Offsides"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Red cards"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Shots off target"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Blocked shots"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Goalkeeper saves"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Fouls"
+                    },
+                    {
+                        "value": 0,
+                        "displayName": "Yellow cards"
+                    }
+                ]
             }
         ],
-        "collected_at": "2026-12-20T09:05:49.193111+00:00"
+        "collected_at": "2026-12-20T19:08:37.979493+00:00"
     },
     "1378442074": {
         "match": {
@@ -361545,7 +361967,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-20T09:05:49.435524+00:00"
+        "collected_at": "2026-12-20T19:08:38.225282+00:00"
     },
     "1348082649": {
         "match": {
@@ -361601,5 +362023,60 @@
             }
         ],
         "collected_at": "2026-12-20T09:05:49.642959+00:00"
+    },
+    "1412857365": {
+        "match": {
+            "id": 1412857365,
+            "round": "Regular Season - 11",
+            "date": "2026-12-20T19:50:00.000Z",
+            "country": {
+                "code": "MR",
+                "name": "Mauritania",
+                "logo": "https://highlightly.net/soccer/images/countries/MR.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 17420754,
+                "logo": null,
+                "name": "Gendrim"
+            },
+            "homeTeam": {
+                "id": 22817796,
+                "logo": null,
+                "name": "Nouakchott Academie"
+            },
+            "league": {
+                "id": 649246,
+                "logo": "https://highlightly.net/soccer/images/leagues/649246.png",
+                "name": "Premier League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 22817796,
+                    "logo": null,
+                    "name": "Nouakchott Academie"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 17420754,
+                    "logo": null,
+                    "name": "Gendrim"
+                }
+            }
+        ],
+        "collected_at": "2026-12-20T19:08:36.747579+00:00"
     }
 }
