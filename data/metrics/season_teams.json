@@ -93,20 +93,20 @@
         }
     },
     "리버풀": {
-        "matches": 163,
+        "matches": 164,
         "totals": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
-            "clean_sheet": 163.0,
+            "clean_sheet": 164.0,
             "passes": 0.0,
             "xG": 0.0,
             "goals": 0.0,
             "passes_own40": 0.0,
             "shots_on_target": 0.0,
             "passes_into_final_third": 0.0,
-            "possession_pct": 2337.9
+            "possession_pct": 2395.8
         },
         "per_match": {
             "buildup_attempts": 0.0,
@@ -120,11 +120,11 @@
             "passes_own40": 0.0,
             "shots_on_target": 0.0,
             "passes_into_final_third": 0.0,
-            "possession_pct": 14.343
+            "possession_pct": 14.609
         }
     },
     "토트넘": {
-        "matches": 163,
+        "matches": 164,
         "totals": {
             "passes": 0.0,
             "xG": 0.0,
@@ -136,8 +136,8 @@
             "counter_attacks": 0.0,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
-            "clean_sheet": 163.0,
-            "possession_pct": 2400.9
+            "clean_sheet": 164.0,
+            "possession_pct": 2443.0
         },
         "per_match": {
             "passes": 0.0,
@@ -151,7 +151,7 @@
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
             "clean_sheet": 1.0,
-            "possession_pct": 14.729
+            "possession_pct": 14.896
         }
     },
     "QPR": {
@@ -620,14 +620,14 @@
         }
     },
     "바르셀로나": {
-        "matches": 17,
+        "matches": 18,
         "totals": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 945.5,
+            "possession_pct": 1006.6,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
-            "clean_sheet": 17.0,
+            "clean_sheet": 18.0,
             "passes": 0.0,
             "xG": 0.0,
             "goals": 0.0,
@@ -638,7 +638,7 @@
         "per_match": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 55.618,
+            "possession_pct": 55.922,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
             "clean_sheet": 1.0,
@@ -1220,14 +1220,14 @@
         }
     },
     "유벤투스": {
-        "matches": 15,
+        "matches": 16,
         "totals": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 743.3,
+            "possession_pct": 796.2,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
-            "clean_sheet": 15.0,
+            "clean_sheet": 16.0,
             "passes": 0.0,
             "xG": 0.0,
             "goals": 0.0,
@@ -1238,7 +1238,7 @@
         "per_match": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 49.553,
+            "possession_pct": 49.763,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
             "clean_sheet": 1.0,
@@ -2259,6 +2259,68 @@
             "clean_sheet": 1.0
         }
     },
+    "오사수나": {
+        "matches": 17,
+        "totals": {
+            "buildup_attempts": 0.0,
+            "counter_attacks": 0.0,
+            "possession_pct": 902.0,
+            "xGA": 0.0,
+            "goals_minus_xG": 0.0,
+            "clean_sheet": 17.0,
+            "passes": 0.0,
+            "xG": 0.0,
+            "goals": 0.0,
+            "passes_own40": 0.0,
+            "shots_on_target": 0.0,
+            "passes_into_final_third": 0.0
+        },
+        "per_match": {
+            "buildup_attempts": 0.0,
+            "counter_attacks": 0.0,
+            "possession_pct": 53.059,
+            "xGA": 0.0,
+            "goals_minus_xG": 0.0,
+            "clean_sheet": 1.0,
+            "passes": 0.0,
+            "xG": 0.0,
+            "goals": 0.0,
+            "passes_own40": 0.0,
+            "shots_on_target": 0.0,
+            "passes_into_final_third": 0.0
+        }
+    },
+    "비야레알": {
+        "matches": 17,
+        "totals": {
+            "passes": 0.0,
+            "xG": 0.0,
+            "goals": 0.0,
+            "passes_own40": 0.0,
+            "shots_on_target": 0.0,
+            "passes_into_final_third": 0.0,
+            "buildup_attempts": 0.0,
+            "counter_attacks": 0.0,
+            "possession_pct": 840.1,
+            "xGA": 0.0,
+            "goals_minus_xG": 0.0,
+            "clean_sheet": 17.0
+        },
+        "per_match": {
+            "passes": 0.0,
+            "xG": 0.0,
+            "goals": 0.0,
+            "passes_own40": 0.0,
+            "shots_on_target": 0.0,
+            "passes_into_final_third": 0.0,
+            "buildup_attempts": 0.0,
+            "counter_attacks": 0.0,
+            "possession_pct": 49.418,
+            "xGA": 0.0,
+            "goals_minus_xG": 0.0,
+            "clean_sheet": 1.0
+        }
+    },
     "사르프스보르그 08": {
         "matches": 30,
         "totals": {
@@ -2631,14 +2693,14 @@
         }
     },
     "보루시아 도르트문트": {
-        "matches": 13,
+        "matches": 14,
         "totals": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 683.5,
+            "possession_pct": 733.5,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
-            "clean_sheet": 13.0,
+            "clean_sheet": 14.0,
             "passes": 0.0,
             "xG": 0.0,
             "goals": 0.0,
@@ -2649,7 +2711,7 @@
         "per_match": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 52.577,
+            "possession_pct": 52.393,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
             "clean_sheet": 1.0,
@@ -3060,14 +3122,14 @@
         }
     },
     "sc 헤렌베인": {
-        "matches": 16,
+        "matches": 17,
         "totals": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 828.9,
+            "possession_pct": 874.4,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
-            "clean_sheet": 16.0,
+            "clean_sheet": 17.0,
             "passes": 0.0,
             "xG": 0.0,
             "goals": 0.0,
@@ -3078,7 +3140,7 @@
         "per_match": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 51.806,
+            "possession_pct": 51.435,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
             "clean_sheet": 1.0,
@@ -3934,14 +3996,14 @@
         }
     },
     "포르투나 시타르드": {
-        "matches": 16,
+        "matches": 17,
         "totals": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 814.0,
+            "possession_pct": 861.1,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
-            "clean_sheet": 16.0,
+            "clean_sheet": 17.0,
             "passes": 0.0,
             "xG": 0.0,
             "goals": 0.0,
@@ -3952,7 +4014,7 @@
         "per_match": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 50.875,
+            "possession_pct": 50.653,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
             "clean_sheet": 1.0,
@@ -4316,46 +4378,15 @@
             "clean_sheet": 1.0
         }
     },
-    "비야레알": {
+    "스파르타 로테르담": {
         "matches": 16,
         "totals": {
-            "passes": 0.0,
-            "xG": 0.0,
-            "goals": 0.0,
-            "passes_own40": 0.0,
-            "shots_on_target": 0.0,
-            "passes_into_final_third": 0.0,
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 792.1,
+            "possession_pct": 764.0,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
-            "clean_sheet": 16.0
-        },
-        "per_match": {
-            "passes": 0.0,
-            "xG": 0.0,
-            "goals": 0.0,
-            "passes_own40": 0.0,
-            "shots_on_target": 0.0,
-            "passes_into_final_third": 0.0,
-            "buildup_attempts": 0.0,
-            "counter_attacks": 0.0,
-            "possession_pct": 49.506,
-            "xGA": 0.0,
-            "goals_minus_xG": 0.0,
-            "clean_sheet": 1.0
-        }
-    },
-    "스파르타 로테르담": {
-        "matches": 15,
-        "totals": {
-            "buildup_attempts": 0.0,
-            "counter_attacks": 0.0,
-            "possession_pct": 711.1,
-            "xGA": 0.0,
-            "goals_minus_xG": 0.0,
-            "clean_sheet": 15.0,
+            "clean_sheet": 16.0,
             "passes": 0.0,
             "xG": 0.0,
             "goals": 0.0,
@@ -4366,7 +4397,7 @@
         "per_match": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 47.407,
+            "possession_pct": 47.75,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
             "clean_sheet": 1.0,
@@ -4425,14 +4456,14 @@
         }
     },
     "레알 소시에다드": {
-        "matches": 17,
+        "matches": 18,
         "totals": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 848.8,
+            "possession_pct": 887.7,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
-            "clean_sheet": 17.0,
+            "clean_sheet": 18.0,
             "passes": 0.0,
             "xG": 0.0,
             "goals": 0.0,
@@ -4443,7 +4474,7 @@
         "per_match": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 49.929,
+            "possession_pct": 49.317,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
             "clean_sheet": 1.0,
@@ -4735,14 +4766,14 @@
         }
     },
     "RB 라이프치히": {
-        "matches": 13,
+        "matches": 14,
         "totals": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 683.0,
+            "possession_pct": 733.0,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
-            "clean_sheet": 13.0,
+            "clean_sheet": 14.0,
             "passes": 0.0,
             "xG": 0.0,
             "goals": 0.0,
@@ -4753,7 +4784,7 @@
         "per_match": {
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 52.538,
+            "possession_pct": 52.357,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
             "clean_sheet": 1.0,
@@ -6955,7 +6986,7 @@
         }
     },
     "FC 위트레흐트": {
-        "matches": 16,
+        "matches": 17,
         "totals": {
             "passes": 0.0,
             "xG": 0.0,
@@ -6965,10 +6996,10 @@
             "passes_into_final_third": 0.0,
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 809.2,
+            "possession_pct": 863.7,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
-            "clean_sheet": 16.0
+            "clean_sheet": 17.0
         },
         "per_match": {
             "passes": 0.0,
@@ -6979,7 +7010,7 @@
             "passes_into_final_third": 0.0,
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 50.575,
+            "possession_pct": 50.806,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
             "clean_sheet": 1.0
@@ -8098,37 +8129,6 @@
             "clean_sheet": 1.0
         }
     },
-    "오사수나": {
-        "matches": 16,
-        "totals": {
-            "passes": 0.0,
-            "xG": 0.0,
-            "goals": 0.0,
-            "passes_own40": 0.0,
-            "shots_on_target": 0.0,
-            "passes_into_final_third": 0.0,
-            "buildup_attempts": 0.0,
-            "counter_attacks": 0.0,
-            "possession_pct": 850.0,
-            "xGA": 0.0,
-            "goals_minus_xG": 0.0,
-            "clean_sheet": 16.0
-        },
-        "per_match": {
-            "passes": 0.0,
-            "xG": 0.0,
-            "goals": 0.0,
-            "passes_own40": 0.0,
-            "shots_on_target": 0.0,
-            "passes_into_final_third": 0.0,
-            "buildup_attempts": 0.0,
-            "counter_attacks": 0.0,
-            "possession_pct": 53.125,
-            "xGA": 0.0,
-            "goals_minus_xG": 0.0,
-            "clean_sheet": 1.0
-        }
-    },
     "앙제SCO": {
         "matches": 14,
         "totals": {
@@ -8383,7 +8383,7 @@
         }
     },
     "AS로마": {
-        "matches": 15,
+        "matches": 16,
         "totals": {
             "passes": 0.0,
             "xG": 0.0,
@@ -8393,10 +8393,10 @@
             "passes_into_final_third": 0.0,
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 866.6,
+            "possession_pct": 913.7,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
-            "clean_sheet": 15.0
+            "clean_sheet": 16.0
         },
         "per_match": {
             "passes": 0.0,
@@ -8407,7 +8407,7 @@
             "passes_into_final_third": 0.0,
             "buildup_attempts": 0.0,
             "counter_attacks": 0.0,
-            "possession_pct": 57.773,
+            "possession_pct": 57.106,
             "xGA": 0.0,
             "goals_minus_xG": 0.0,
             "clean_sheet": 1.0

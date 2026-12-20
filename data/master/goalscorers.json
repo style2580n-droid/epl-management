@@ -1,6 +1,41 @@
 {
  "epl": [
   {
+   "home": "리버풀",
+   "away": "토트넘",
+   "date": "2026-12-20",
+   "eid": 209691,
+   "goals": [
+    {
+     "scorer": "C. Gakpo",
+     "assist": "B. Barcola",
+     "team": null,
+     "is_home": true,
+     "minute": 83,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "J. Maddison",
+     "assist": "M. Kudus",
+     "team": null,
+     "is_home": false,
+     "minute": 55,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "C. Gakpo",
+     "assist": "F. Wirtz",
+     "team": null,
+     "is_home": true,
+     "minute": 37,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
    "home": "맨체스터 시티",
    "away": "헐 시티",
    "date": "2026-12-20",
@@ -39713,6 +39748,32 @@
  ],
  "bundesliga": [
   {
+   "home": "RB 라이프치히",
+   "away": "보루시아 도르트문트",
+   "date": "2026-12-20",
+   "eid": 213791,
+   "goals": [
+    {
+     "scorer": "C. Nkunku",
+     "assist": "C. Baumgartner",
+     "team": null,
+     "is_home": true,
+     "minute": 81,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "C. Nkunku",
+     "assist": "A. Nusa",
+     "team": null,
+     "is_home": true,
+     "minute": 10,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
    "home": "SV 엘버스베르크",
    "away": "함부르크SV",
    "date": "2026-12-19",
@@ -44533,6 +44594,41 @@
   }
  ],
  "seriea": [
+  {
+   "home": "AS로마",
+   "away": "유벤투스",
+   "date": "2026-12-20",
+   "eid": 210208,
+   "goals": [
+    {
+     "scorer": "F. Conceição",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 79,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "N. Woltemade",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 42,
+     "goal_type": "penalty",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Kolo Muani",
+     "assist": "J. Lucumí",
+     "team": null,
+     "is_home": false,
+     "minute": 18,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
   {
    "home": "AC밀란",
    "away": "코모",
@@ -50096,6 +50192,49 @@
   }
  ],
  "eredivisie": [
+  {
+   "home": "FC 위트레흐트",
+   "away": "sc 헤렌베인",
+   "date": "2026-12-20",
+   "eid": 210944,
+   "goals": [],
+   "nil": true
+  },
+  {
+   "home": "포르투나 시타르드",
+   "away": "스파르타 로테르담",
+   "date": "2026-12-20",
+   "eid": 210946,
+   "goals": [
+    {
+     "scorer": "S. Mito",
+     "assist": "J. Ideho",
+     "team": null,
+     "is_home": false,
+     "minute": 78,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "M. Zonneveld",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 64,
+     "goal_type": "penalty",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "S. Van Ottele",
+     "assist": "D. Sinkgraven",
+     "team": null,
+     "is_home": true,
+     "minute": 36,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
   {
    "home": "엑셀시오르 로테르담",
    "away": "AZ 알크마르",
@@ -65394,6 +65533,85 @@
   }
  ],
  "laliga": [
+  {
+   "home": "바르셀로나",
+   "away": "레알 소시에다드",
+   "date": "2026-12-20",
+   "eid": 215684,
+   "goals": [
+    {
+     "scorer": "J. Cancelo",
+     "assist": "Raphinha",
+     "team": null,
+     "is_home": true,
+     "minute": 51,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "Raphinha",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 5,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "Raphinha",
+     "assist": "Rodri",
+     "team": null,
+     "is_home": true,
+     "minute": 1,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "오사수나",
+   "away": "비야레알",
+   "date": "2026-12-20",
+   "eid": 215686,
+   "goals": [
+    {
+     "scorer": "G. Mikautadze",
+     "assist": "S. Cardona",
+     "team": null,
+     "is_home": false,
+     "minute": 35,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "G. Mikautadze",
+     "assist": "N. Pépé",
+     "team": null,
+     "is_home": false,
+     "minute": 31,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "C. Romero",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 8,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "A. Oroz",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 5,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
   {
    "home": "발렌시아",
    "away": "에스파뇰",
