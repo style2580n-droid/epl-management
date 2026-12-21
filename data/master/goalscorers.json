@@ -1,6 +1,32 @@
 {
  "epl": [
   {
+   "home": "첼시",
+   "away": "아스톤 빌라",
+   "date": "2026-12-22",
+   "eid": 209689,
+   "goals": [
+    {
+     "scorer": "Alysson",
+     "assist": "J. Manzambi",
+     "team": null,
+     "is_home": false,
+     "minute": 37,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "Alysson",
+     "assist": "J. Manzambi",
+     "team": null,
+     "is_home": false,
+     "minute": 9,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
+  {
    "home": "아스날",
    "away": "맨체스터 유나이티드",
    "date": "2026-12-21",
@@ -66137,6 +66163,41 @@
   }
  ],
  "laliga": [
+  {
+   "home": "아틀레틱 빌바오",
+   "away": "레알 베티스",
+   "date": "2026-12-22",
+   "eid": 215680,
+   "goals": [
+    {
+     "scorer": "N. Williams",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 66,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Navarro",
+     "assist": "O. Sancet",
+     "team": null,
+     "is_home": true,
+     "minute": 49,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "N. Deossa",
+     "assist": "A. Ruibal",
+     "team": null,
+     "is_home": false,
+     "minute": 10,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
   {
    "home": "데포르티보 라코루냐",
    "away": "레알 마드리드",
