@@ -26707,32 +26707,6 @@
      "body": null
     }
    ]
-  },
-  {
-   "home": "크리스탈 팰리스",
-   "away": "브라이튼",
-   "date": "2023-12-22",
-   "eid": 312293,
-   "goals": [
-    {
-     "scorer": "D. Welbeck",
-     "assist": "P. Groß",
-     "team": null,
-     "is_home": false,
-     "minute": 82,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "J. Ayew",
-     "assist": "M. Olise",
-     "team": null,
-     "is_home": true,
-     "minute": 45,
-     "goal_type": "regular",
-     "body": null
-    }
-   ]
   }
  ],
  "championship": [
@@ -39932,6 +39906,41 @@
  ],
  "bundesliga": [
   {
+   "home": "샬케04",
+   "away": "보루시아 묀헨글라드바흐",
+   "date": "2026-12-21",
+   "eid": 213790,
+   "goals": [
+    {
+     "scorer": "M. Ayhan",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "T. Kleindienst",
+     "assist": "R. Hack",
+     "team": null,
+     "is_home": false,
+     "minute": 50,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "H. Hee-chan",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 30,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
    "home": "우니온 베를린",
    "away": "TSG 호펜하임",
    "date": "2026-12-21",
@@ -44875,6 +44884,50 @@
   }
  ],
  "seriea": [
+  {
+   "home": "아탈란타",
+   "away": "나폴리",
+   "date": "2026-12-21",
+   "eid": 210209,
+   "goals": [
+    {
+     "scorer": "N. Krstović",
+     "assist": "N. Zalewski",
+     "team": null,
+     "is_home": true,
+     "minute": 65,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "S. McTominay",
+     "assist": "G. Di Lorenzo",
+     "team": null,
+     "is_home": false,
+     "minute": 45,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "F. Kessié",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 40,
+     "goal_type": "penalty",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Højlund",
+     "assist": "M. Politano",
+     "team": null,
+     "is_home": false,
+     "minute": 15,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
   {
    "home": "제노아",
    "away": "우디네세",
@@ -50595,6 +50648,23 @@
   }
  ],
  "eredivisie": [
+  {
+   "home": "PSV 에인트호번",
+   "away": "PEC 즈볼레",
+   "date": "2026-12-21",
+   "eid": 210949,
+   "goals": [
+    {
+     "scorer": "R. Pepi",
+     "assist": "A. Obispo",
+     "team": null,
+     "is_home": true,
+     "minute": 52,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
   {
    "home": "호 어헤드 이글스",
    "away": "아약스",
@@ -66067,6 +66137,58 @@
   }
  ],
  "laliga": [
+  {
+   "home": "데포르티보 라코루냐",
+   "away": "레알 마드리드",
+   "date": "2026-12-21",
+   "eid": 215683,
+   "goals": [
+    {
+     "scorer": "J. Bellingham",
+     "assist": "K. Mbappé",
+     "team": null,
+     "is_home": false,
+     "minute": 78,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "K. Mbappé",
+     "assist": "A. Güler",
+     "team": null,
+     "is_home": false,
+     "minute": 65,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "K. Mbappé",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 20,
+     "goal_type": "penalty",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "헤타페",
+   "away": "레반테",
+   "date": "2026-12-21",
+   "eid": 215685,
+   "goals": [
+    {
+     "scorer": "E. Ünal",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "penalty",
+     "body": "right-foot"
+    }
+   ]
+  },
   {
    "home": "알라베스",
    "away": "엘체",
