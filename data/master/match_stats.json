@@ -376147,5 +376147,1105 @@
             }
         ],
         "collected_at": "2026-12-24T20:30:40.792836+00:00"
+    },
+    "1413268398": {
+        "match": {
+            "id": 1413268398,
+            "round": "Regular Season - 12",
+            "date": "2026-12-25T19:50:00.000Z",
+            "country": {
+                "code": "MR",
+                "name": "Mauritania",
+                "logo": "https://highlightly.net/soccer/images/countries/MR.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 13763156,
+                "logo": "https://highlightly.net/soccer/images/teams/13763156.png",
+                "name": "Nouakchott King's"
+            },
+            "homeTeam": {
+                "id": 17420754,
+                "logo": null,
+                "name": "Gendrim"
+            },
+            "league": {
+                "id": 649246,
+                "logo": "https://highlightly.net/soccer/images/leagues/649246.png",
+                "name": "Premier League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 17420754,
+                    "logo": null,
+                    "name": "Gendrim"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 13763156,
+                    "logo": "https://highlightly.net/soccer/images/teams/13763156.png",
+                    "name": "Nouakchott King's"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:22.169341+00:00"
+    },
+    "1413267547": {
+        "match": {
+            "id": 1413267547,
+            "round": "Regular Season - 12",
+            "date": "2026-12-25T17:00:00.000Z",
+            "country": {
+                "code": "MR",
+                "name": "Mauritania",
+                "logo": "https://highlightly.net/soccer/images/countries/MR.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 13765709,
+                "logo": null,
+                "name": "Police"
+            },
+            "homeTeam": {
+                "id": 15254108,
+                "logo": null,
+                "name": "AC Douane"
+            },
+            "league": {
+                "id": 649246,
+                "logo": "https://highlightly.net/soccer/images/leagues/649246.png",
+                "name": "Premier League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 15254108,
+                    "logo": null,
+                    "name": "AC Douane"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 13765709,
+                    "logo": null,
+                    "name": "Police"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:22.401608+00:00"
+    },
+    "1371358350": {
+        "match": {
+            "id": 1371358350,
+            "round": "Regular Season - 11",
+            "date": "2026-12-25T17:00:00.000Z",
+            "country": {
+                "code": "DZ",
+                "name": "Algeria",
+                "logo": "https://highlightly.net/soccer/images/countries/DZ.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 771790,
+                "logo": "https://highlightly.net/soccer/images/teams/771790.png",
+                "name": "MC Alger"
+            },
+            "homeTeam": {
+                "id": 775194,
+                "logo": "https://highlightly.net/soccer/images/teams/775194.png",
+                "name": "USM Alger"
+            },
+            "league": {
+                "id": 159070,
+                "logo": "https://highlightly.net/soccer/images/leagues/159070.png",
+                "name": "Ligue 1",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 775194,
+                    "logo": "https://highlightly.net/soccer/images/teams/775194.png",
+                    "name": "USM Alger"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 771790,
+                    "logo": "https://highlightly.net/soccer/images/teams/771790.png",
+                    "name": "MC Alger"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:22.650073+00:00"
+    },
+    "1390977304": {
+        "match": {
+            "id": 1390977304,
+            "round": "Regular Season - 14",
+            "date": "2026-12-25T16:20:00.000Z",
+            "country": {
+                "code": "SA",
+                "name": "Saudi Arabia",
+                "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 2545274,
+                "logo": null,
+                "name": "Al Safa FC"
+            },
+            "homeTeam": {
+                "id": 24114720,
+                "logo": null,
+                "name": "Baish"
+            },
+            "league": {
+                "id": 263743,
+                "logo": null,
+                "name": "Division 2",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 24114720,
+                    "logo": null,
+                    "name": "Baish"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2545274,
+                    "logo": null,
+                    "name": "Al Safa FC"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:22.903524+00:00"
+    },
+    "1410534986": {
+        "match": {
+            "id": 1410534986,
+            "round": "Regular Season - 12",
+            "date": "2026-12-25T16:00:00.000Z",
+            "country": {
+                "code": "MA",
+                "name": "Morocco",
+                "logo": "https://highlightly.net/soccer/images/countries/MA.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 832211,
+                "logo": "https://highlightly.net/soccer/images/teams/832211.png",
+                "name": "FUS Rabat"
+            },
+            "homeTeam": {
+                "id": 827105,
+                "logo": "https://highlightly.net/soccer/images/teams/827105.png",
+                "name": "Kawkab Marrakech"
+            },
+            "league": {
+                "id": 170984,
+                "logo": "https://highlightly.net/soccer/images/leagues/170984.png",
+                "name": "Botola Pro",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 827105,
+                    "logo": "https://highlightly.net/soccer/images/teams/827105.png",
+                    "name": "Kawkab Marrakech"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 832211,
+                    "logo": "https://highlightly.net/soccer/images/teams/832211.png",
+                    "name": "FUS Rabat"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:23.166072+00:00"
+    },
+    "1403581465": {
+        "match": {
+            "id": 1403581465,
+            "round": "Regular season",
+            "date": "2026-12-25T16:00:00.000Z",
+            "country": {
+                "code": "LY",
+                "name": "Libya",
+                "logo": "https://highlightly.net/soccer/images/countries/LY.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 10574459,
+                "logo": null,
+                "name": "Al Sadaqa"
+            },
+            "homeTeam": {
+                "id": 10572757,
+                "logo": null,
+                "name": "Al Ahli Benghazi"
+            },
+            "league": {
+                "id": 497768,
+                "logo": "https://highlightly.net/soccer/images/leagues/497768.png",
+                "name": "Premier League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 10572757,
+                    "logo": null,
+                    "name": "Al Ahli Benghazi"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 10574459,
+                    "logo": null,
+                    "name": "Al Sadaqa"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:23.406140+00:00"
+    },
+    "1408080702": {
+        "match": {
+            "id": 1408080702,
+            "round": "Quarter-finals",
+            "date": "2026-12-25T15:45:00.000Z",
+            "country": {
+                "code": "OM",
+                "name": "Oman",
+                "logo": "https://highlightly.net/soccer/images/countries/OM.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 6388390,
+                "logo": null,
+                "name": "Fanja"
+            },
+            "homeTeam": {
+                "id": 2449962,
+                "logo": "https://highlightly.net/soccer/images/teams/2449962.png",
+                "name": "Al Nasr"
+            },
+            "league": {
+                "id": 618610,
+                "logo": "https://highlightly.net/soccer/images/leagues/618610.png",
+                "name": "Sultan Cup",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2449962,
+                    "logo": "https://highlightly.net/soccer/images/teams/2449962.png",
+                    "name": "Al Nasr"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 6388390,
+                    "logo": null,
+                    "name": "Fanja"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:23.662321+00:00"
+    },
+    "1390973900": {
+        "match": {
+            "id": 1390973900,
+            "round": "Regular Season - 14",
+            "date": "2026-12-25T15:40:00.000Z",
+            "country": {
+                "code": "SA",
+                "name": "Saudi Arabia",
+                "logo": "https://highlightly.net/soccer/images/countries/SA.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 2528254,
+                "logo": null,
+                "name": "Afif"
+            },
+            "homeTeam": {
+                "id": 23387966,
+                "logo": null,
+                "name": "Mudhar Club"
+            },
+            "league": {
+                "id": 263743,
+                "logo": null,
+                "name": "Division 2",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 23387966,
+                    "logo": null,
+                    "name": "Mudhar Club"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2528254,
+                    "logo": null,
+                    "name": "Afif"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:23.968688+00:00"
+    },
+    "1398267821": {
+        "match": {
+            "id": 1398267821,
+            "round": "Regular Season - 12",
+            "date": "2026-12-25T15:35:00.000Z",
+            "country": {
+                "code": "AE",
+                "name": "United Arab Emirates",
+                "logo": "https://highlightly.net/soccer/images/countries/AE.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 2447409,
+                "logo": "https://highlightly.net/soccer/images/teams/2447409.png",
+                "name": "Al Wahda FC"
+            },
+            "homeTeam": {
+                "id": 2443154,
+                "logo": "https://highlightly.net/soccer/images/teams/2443154.png",
+                "name": "Shabab Al Ahli Dubai"
+            },
+            "league": {
+                "id": 256935,
+                "logo": "https://highlightly.net/soccer/images/leagues/256935.png",
+                "name": "Pro League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2443154,
+                    "logo": "https://highlightly.net/soccer/images/teams/2443154.png",
+                    "name": "Shabab Al Ahli Dubai"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2447409,
+                    "logo": "https://highlightly.net/soccer/images/teams/2447409.png",
+                    "name": "Al Wahda FC"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:24.242994+00:00"
+    },
+    "1405234958": {
+        "match": {
+            "id": 1405234958,
+            "round": "Regular Season - 11",
+            "date": "2026-12-25T15:00:00.000Z",
+            "country": {
+                "code": "BH",
+                "name": "Bahrain",
+                "logo": "https://highlightly.net/soccer/images/countries/BH.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 4663413,
+                "logo": "https://highlightly.net/soccer/images/teams/4663413.png",
+                "name": "Al Najma"
+            },
+            "homeTeam": {
+                "id": 4670221,
+                "logo": "https://highlightly.net/soccer/images/teams/4670221.png",
+                "name": "Manama"
+            },
+            "league": {
+                "id": 355651,
+                "logo": "https://highlightly.net/soccer/images/leagues/355651.png",
+                "name": "Premier League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 4670221,
+                    "logo": "https://highlightly.net/soccer/images/teams/4670221.png",
+                    "name": "Manama"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 4663413,
+                    "logo": "https://highlightly.net/soccer/images/teams/4663413.png",
+                    "name": "Al Najma"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:24.487702+00:00"
+    },
+    "1405234107": {
+        "match": {
+            "id": 1405234107,
+            "round": "Regular Season - 11",
+            "date": "2026-12-25T15:00:00.000Z",
+            "country": {
+                "code": "BH",
+                "name": "Bahrain",
+                "logo": "https://highlightly.net/soccer/images/countries/BH.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 17349270,
+                "logo": null,
+                "name": "A'Ali"
+            },
+            "homeTeam": {
+                "id": 8709918,
+                "logo": "https://highlightly.net/soccer/images/teams/8709918.png",
+                "name": "Al Ittifaq Maqaba"
+            },
+            "league": {
+                "id": 355651,
+                "logo": "https://highlightly.net/soccer/images/leagues/355651.png",
+                "name": "Premier League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 8709918,
+                    "logo": "https://highlightly.net/soccer/images/teams/8709918.png",
+                    "name": "Al Ittifaq Maqaba"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 17349270,
+                    "logo": null,
+                    "name": "A'Ali"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:24.753729+00:00"
+    },
+    "1403578912": {
+        "match": {
+            "id": 1403578912,
+            "round": "Regular season",
+            "date": "2026-12-25T15:00:00.000Z",
+            "country": {
+                "code": "LY",
+                "name": "Libya",
+                "logo": "https://highlightly.net/soccer/images/countries/LY.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 6853887,
+                "logo": "https://highlightly.net/soccer/images/teams/6853887.png",
+                "name": "Al-Ittihad"
+            },
+            "homeTeam": {
+                "id": 23364138,
+                "logo": null,
+                "name": "Assabah Sc"
+            },
+            "league": {
+                "id": 497768,
+                "logo": "https://highlightly.net/soccer/images/leagues/497768.png",
+                "name": "Premier League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 23364138,
+                    "logo": null,
+                    "name": "Assabah Sc"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 6853887,
+                    "logo": "https://highlightly.net/soccer/images/teams/6853887.png",
+                    "name": "Al-Ittihad"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:25.019245+00:00"
+    },
+    "1388039652": {
+        "match": {
+            "id": 1388039652,
+            "round": "Regular Season - 13",
+            "date": "2026-12-25T15:00:00.000Z",
+            "country": {
+                "code": "GH",
+                "name": "Ghana",
+                "logo": "https://highlightly.net/soccer/images/countries/GH.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 19376352,
+                "logo": null,
+                "name": "Home Stars"
+            },
+            "homeTeam": {
+                "id": 19370395,
+                "logo": null,
+                "name": "Attram de Visser"
+            },
+            "league": {
+                "id": 1018580,
+                "logo": null,
+                "name": "Division One League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 19370395,
+                    "logo": null,
+                    "name": "Attram de Visser"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 19376352,
+                    "logo": null,
+                    "name": "Home Stars"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:25.521714+00:00"
+    },
+    "1385496864": {
+        "match": {
+            "id": 1385496864,
+            "round": "Regular Season - 18",
+            "date": "2026-12-25T15:00:00.000Z",
+            "country": {
+                "code": "IQ",
+                "name": "Iraq",
+                "logo": "https://highlightly.net/soccer/images/countries/IQ.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 24017706,
+                "logo": null,
+                "name": "Al-jolan Sc"
+            },
+            "homeTeam": {
+                "id": 9417099,
+                "logo": "https://highlightly.net/soccer/images/teams/9417099.png",
+                "name": "Al Minaa Basra"
+            },
+            "league": {
+                "id": 462026,
+                "logo": "https://highlightly.net/soccer/images/leagues/462026.png",
+                "name": "Iraqi League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 9417099,
+                    "logo": "https://highlightly.net/soccer/images/teams/9417099.png",
+                    "name": "Al Minaa Basra"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 24017706,
+                    "logo": null,
+                    "name": "Al-jolan Sc"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:25.967392+00:00"
+    },
+    "1363510428": {
+        "match": {
+            "id": 1363510428,
+            "round": "Regular Season - 16",
+            "date": "2026-12-25T15:00:00.000Z",
+            "country": {
+                "code": "GH",
+                "name": "Ghana",
+                "logo": "https://highlightly.net/soccer/images/countries/GH.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 17950927,
+                "logo": null,
+                "name": "Swedru All Blacks"
+            },
+            "homeTeam": {
+                "id": 22811839,
+                "logo": null,
+                "name": "Port City"
+            },
+            "league": {
+                "id": 485854,
+                "logo": "https://highlightly.net/soccer/images/leagues/485854.png",
+                "name": "Premier League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 22811839,
+                    "logo": null,
+                    "name": "Port City"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 17950927,
+                    "logo": null,
+                    "name": "Swedru All Blacks"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:26.203449+00:00"
+    },
+    "1403849530": {
+        "match": {
+            "id": 1403849530,
+            "round": "Regular Season - 12",
+            "date": "2026-12-25T14:00:00.000Z",
+            "country": {
+                "code": "JO",
+                "name": "Jordan",
+                "logo": "https://highlightly.net/soccer/images/countries/JO.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 3861771,
+                "logo": "https://highlightly.net/soccer/images/teams/3861771.png",
+                "name": "Al Wihdat"
+            },
+            "homeTeam": {
+                "id": 3859218,
+                "logo": "https://highlightly.net/soccer/images/teams/3859218.png",
+                "name": "Al Ramtha"
+            },
+            "league": {
+                "id": 330121,
+                "logo": "https://highlightly.net/soccer/images/leagues/330121.png",
+                "name": "League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 3859218,
+                    "logo": "https://highlightly.net/soccer/images/teams/3859218.png",
+                    "name": "Al Ramtha"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 3861771,
+                    "logo": "https://highlightly.net/soccer/images/teams/3861771.png",
+                    "name": "Al Wihdat"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:26.502385+00:00"
+    },
+    "1403834212": {
+        "match": {
+            "id": 1403834212,
+            "round": "Regular Season - 17",
+            "date": "2026-12-25T13:30:00.000Z",
+            "country": {
+                "code": "IR",
+                "name": "Iran",
+                "logo": "https://highlightly.net/soccer/images/countries/IR.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 2310398,
+                "logo": "https://highlightly.net/soccer/images/teams/2310398.png",
+                "name": "Gol Gohar"
+            },
+            "homeTeam": {
+                "id": 2327418,
+                "logo": "https://highlightly.net/soccer/images/teams/2327418.png",
+                "name": "Foolad FC"
+            },
+            "league": {
+                "id": 247574,
+                "logo": "https://highlightly.net/soccer/images/leagues/247574.png",
+                "name": "Persian Gulf Pro League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2327418,
+                    "logo": "https://highlightly.net/soccer/images/teams/2327418.png",
+                    "name": "Foolad FC"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 2310398,
+                    "logo": "https://highlightly.net/soccer/images/teams/2310398.png",
+                    "name": "Gol Gohar"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:26.768435+00:00"
+    },
+    "1403582316": {
+        "match": {
+            "id": 1403582316,
+            "round": "Regular season",
+            "date": "2026-12-25T13:30:00.000Z",
+            "country": {
+                "code": "LY",
+                "name": "Libya",
+                "logo": "https://highlightly.net/soccer/images/countries/LY.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 5455694,
+                "logo": "https://highlightly.net/soccer/images/teams/5455694.png",
+                "name": "Al-Nasr"
+            },
+            "homeTeam": {
+                "id": 10593181,
+                "logo": null,
+                "name": "Al-sharara"
+            },
+            "league": {
+                "id": 497768,
+                "logo": "https://highlightly.net/soccer/images/leagues/497768.png",
+                "name": "Premier League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 10593181,
+                    "logo": null,
+                    "name": "Al-sharara"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 5455694,
+                    "logo": "https://highlightly.net/soccer/images/teams/5455694.png",
+                    "name": "Al-Nasr"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:27.009994+00:00"
+    },
+    "1403578061": {
+        "match": {
+            "id": 1403578061,
+            "round": "Regular season",
+            "date": "2026-12-25T13:30:00.000Z",
+            "country": {
+                "code": "LY",
+                "name": "Libya",
+                "logo": "https://highlightly.net/soccer/images/countries/LY.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 21662989,
+                "logo": null,
+                "name": "Al-Magd"
+            },
+            "homeTeam": {
+                "id": 21662138,
+                "logo": null,
+                "name": "Al Watan"
+            },
+            "league": {
+                "id": 497768,
+                "logo": "https://highlightly.net/soccer/images/leagues/497768.png",
+                "name": "Premier League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 21662138,
+                    "logo": null,
+                    "name": "Al Watan"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 21662989,
+                    "logo": null,
+                    "name": "Al-Magd"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:27.354849+00:00"
+    },
+    "1385499417": {
+        "match": {
+            "id": 1385499417,
+            "round": "Regular Season - 18",
+            "date": "2026-12-25T13:30:00.000Z",
+            "country": {
+                "code": "IQ",
+                "name": "Iraq",
+                "logo": "https://highlightly.net/soccer/images/countries/IQ.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 21329397,
+                "logo": null,
+                "name": "Al-Karma"
+            },
+            "homeTeam": {
+                "id": 6817294,
+                "logo": "https://highlightly.net/soccer/images/teams/6817294.png",
+                "name": "Al Zawra'a"
+            },
+            "league": {
+                "id": 462026,
+                "logo": "https://highlightly.net/soccer/images/leagues/462026.png",
+                "name": "Iraqi League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 6817294,
+                    "logo": "https://highlightly.net/soccer/images/teams/6817294.png",
+                    "name": "Al Zawra'a"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 21329397,
+                    "logo": null,
+                    "name": "Al-Karma"
+                }
+            }
+        ],
+        "collected_at": "2026-12-25T01:08:27.625437+00:00"
     }
 }
