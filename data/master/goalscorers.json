@@ -1,6 +1,41 @@
 {
  "epl": [
   {
+   "home": "뉴캐슬",
+   "away": "맨체스터 시티",
+   "date": "2026-12-27",
+   "eid": 209703,
+   "goals": [
+    {
+     "scorer": "J. Doku",
+     "assist": "E. Haaland",
+     "team": null,
+     "is_home": false,
+     "minute": 44,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "J. Murphy",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 41,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "E. Haaland",
+     "assist": "J. Gvardiol",
+     "team": null,
+     "is_home": false,
+     "minute": 17,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
    "home": "헐 시티",
    "away": "리버풀",
    "date": "2026-12-27",
@@ -26551,85 +26586,6 @@
      "team": null,
      "is_home": true,
      "minute": 11,
-     "goal_type": "regular",
-     "body": null
-    }
-   ]
-  },
-  {
-   "home": "에버튼",
-   "away": "맨체스터 시티",
-   "date": "2023-12-28",
-   "eid": 312310,
-   "goals": [
-    {
-     "scorer": "B. Silva",
-     "assist": null,
-     "team": null,
-     "is_home": false,
-     "minute": 86,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "J. Álvarez",
-     "assist": null,
-     "team": null,
-     "is_home": false,
-     "minute": 64,
-     "goal_type": "penalty",
-     "body": null
-    },
-    {
-     "scorer": "P. Foden",
-     "assist": "B. Silva",
-     "team": null,
-     "is_home": false,
-     "minute": 53,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "J. Harrison",
-     "assist": "D. McNeil",
-     "team": null,
-     "is_home": true,
-     "minute": 29,
-     "goal_type": "regular",
-     "body": null
-    }
-   ]
-  },
-  {
-   "home": "첼시",
-   "away": "크리스탈 팰리스",
-   "date": "2023-12-28",
-   "eid": 312309,
-   "goals": [
-    {
-     "scorer": "N. Madueke",
-     "assist": null,
-     "team": null,
-     "is_home": true,
-     "minute": 89,
-     "goal_type": "penalty",
-     "body": null
-    },
-    {
-     "scorer": "M. Olise",
-     "assist": "J. Ayew",
-     "team": null,
-     "is_home": false,
-     "minute": 45,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "M. Mudryk",
-     "assist": "M. Gusto",
-     "team": null,
-     "is_home": true,
-     "minute": 13,
      "goal_type": "regular",
      "body": null
     }

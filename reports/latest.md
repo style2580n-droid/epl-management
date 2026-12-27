@@ -1,6 +1,6 @@
-# ⚽ 유럽 축구 데이터 센터 — 데일리 리포트 2026-12-26
+# ⚽ 유럽 축구 데이터 센터 — 데일리 리포트 2026-12-27
 
-생성(UTC): 2026-12-26 19:35
+생성(UTC): 2026-12-27 00:47
 
 ## 🏆 리그 순위 (상위 4팀)
 
@@ -6226,6 +6226,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 뉴캐슬 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | - |
 | 맨체스터 시티 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | - |
+
+### 뉴캐슬_맨체스터시티_209703
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 뉴캐슬 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
+| 맨체스터 시티 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 50.0% |
 
 ### 뉴캐슬_맨체스터시티_306701
 
@@ -24133,6 +24140,13 @@
 | 헐 시티 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 61.5% |
 | 노팅엄 포레스트 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 38.5% |
 
+### 헐시티_리버풀_209700
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 헐 시티 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 60.0% |
+| 리버풀 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 40.0% |
+
 ### 헐시티_맨체스터유나이티드_209536
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -25325,6 +25339,7 @@
 - **뉴캐슬_맨체스터시티_117**: [heatmap(뉴캐슬)](viz/뉴캐슬_맨체스터시티_117_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/뉴캐슬_맨체스터시티_117_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/뉴캐슬_맨체스터시티_117_뉴캐슬_shotmap.svg) · [heatmap(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_117_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_117_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_117_맨체스터 시티_shotmap.svg)
 - **뉴캐슬_맨체스터시티_159993**: [heatmap(뉴캐슬)](viz/뉴캐슬_맨체스터시티_159993_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/뉴캐슬_맨체스터시티_159993_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/뉴캐슬_맨체스터시티_159993_뉴캐슬_shotmap.svg) · [heatmap(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_159993_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_159993_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_159993_맨체스터 시티_shotmap.svg)
 - **뉴캐슬_맨체스터시티_160223**: [heatmap(뉴캐슬)](viz/뉴캐슬_맨체스터시티_160223_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/뉴캐슬_맨체스터시티_160223_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/뉴캐슬_맨체스터시티_160223_뉴캐슬_shotmap.svg) · [heatmap(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_160223_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_160223_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_160223_맨체스터 시티_shotmap.svg)
+- **뉴캐슬_맨체스터시티_209703**: [heatmap(뉴캐슬)](viz/뉴캐슬_맨체스터시티_209703_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/뉴캐슬_맨체스터시티_209703_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/뉴캐슬_맨체스터시티_209703_뉴캐슬_shotmap.svg) · [heatmap(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_209703_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_209703_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_209703_맨체스터 시티_shotmap.svg)
 - **뉴캐슬_맨체스터시티_306701**: [heatmap(뉴캐슬)](viz/뉴캐슬_맨체스터시티_306701_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/뉴캐슬_맨체스터시티_306701_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/뉴캐슬_맨체스터시티_306701_뉴캐슬_shotmap.svg) · [heatmap(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_306701_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_306701_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_306701_맨체스터 시티_shotmap.svg)
 - **뉴캐슬_맨체스터시티_312325**: [heatmap(뉴캐슬)](viz/뉴캐슬_맨체스터시티_312325_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/뉴캐슬_맨체스터시티_312325_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/뉴캐슬_맨체스터시티_312325_뉴캐슬_shotmap.svg) · [heatmap(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_312325_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_312325_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/뉴캐슬_맨체스터시티_312325_맨체스터 시티_shotmap.svg)
 - **뉴캐슬_맨체스터유나이티드_159927**: [heatmap(뉴캐슬)](viz/뉴캐슬_맨체스터유나이티드_159927_뉴캐슬_heatmap.svg) · [network(뉴캐슬)](viz/뉴캐슬_맨체스터유나이티드_159927_뉴캐슬_network.svg) · [shotmap(뉴캐슬)](viz/뉴캐슬_맨체스터유나이티드_159927_뉴캐슬_shotmap.svg) · [heatmap(맨체스터 유나이티드)](viz/뉴캐슬_맨체스터유나이티드_159927_맨체스터 유나이티드_heatmap.svg) · [network(맨체스터 유나이티드)](viz/뉴캐슬_맨체스터유나이티드_159927_맨체스터 유나이티드_network.svg) · [shotmap(맨체스터 유나이티드)](viz/뉴캐슬_맨체스터유나이티드_159927_맨체스터 유나이티드_shotmap.svg)
@@ -27883,6 +27898,7 @@
 - **함캄_트롬쇠_207013**: [heatmap(트롬쇠)](viz/함캄_트롬쇠_207013_트롬쇠_heatmap.svg) · [network(트롬쇠)](viz/함캄_트롬쇠_207013_트롬쇠_network.svg) · [shotmap(트롬쇠)](viz/함캄_트롬쇠_207013_트롬쇠_shotmap.svg) · [heatmap(함캄)](viz/함캄_트롬쇠_207013_함캄_heatmap.svg) · [network(함캄)](viz/함캄_트롬쇠_207013_함캄_network.svg) · [shotmap(함캄)](viz/함캄_트롬쇠_207013_함캄_shotmap.svg)
 - **함캄_프레드릭스타_207117**: [heatmap(프레드릭스타)](viz/함캄_프레드릭스타_207117_프레드릭스타_heatmap.svg) · [network(프레드릭스타)](viz/함캄_프레드릭스타_207117_프레드릭스타_network.svg) · [shotmap(프레드릭스타)](viz/함캄_프레드릭스타_207117_프레드릭스타_shotmap.svg) · [heatmap(함캄)](viz/함캄_프레드릭스타_207117_함캄_heatmap.svg) · [network(함캄)](viz/함캄_프레드릭스타_207117_함캄_network.svg) · [shotmap(함캄)](viz/함캄_프레드릭스타_207117_함캄_shotmap.svg)
 - **헐시티_노팅엄포레스트_209660**: [heatmap(노팅엄 포레스트)](viz/헐시티_노팅엄포레스트_209660_노팅엄 포레스트_heatmap.svg) · [network(노팅엄 포레스트)](viz/헐시티_노팅엄포레스트_209660_노팅엄 포레스트_network.svg) · [shotmap(노팅엄 포레스트)](viz/헐시티_노팅엄포레스트_209660_노팅엄 포레스트_shotmap.svg) · [heatmap(헐 시티)](viz/헐시티_노팅엄포레스트_209660_헐 시티_heatmap.svg) · [network(헐 시티)](viz/헐시티_노팅엄포레스트_209660_헐 시티_network.svg) · [shotmap(헐 시티)](viz/헐시티_노팅엄포레스트_209660_헐 시티_shotmap.svg)
+- **헐시티_리버풀_209700**: [heatmap(리버풀)](viz/헐시티_리버풀_209700_리버풀_heatmap.svg) · [network(리버풀)](viz/헐시티_리버풀_209700_리버풀_network.svg) · [shotmap(리버풀)](viz/헐시티_리버풀_209700_리버풀_shotmap.svg) · [heatmap(헐 시티)](viz/헐시티_리버풀_209700_헐 시티_heatmap.svg) · [network(헐 시티)](viz/헐시티_리버풀_209700_헐 시티_network.svg) · [shotmap(헐 시티)](viz/헐시티_리버풀_209700_헐 시티_shotmap.svg)
 - **헐시티_맨체스터유나이티드_209536**: [heatmap(맨체스터 유나이티드)](viz/헐시티_맨체스터유나이티드_209536_맨체스터 유나이티드_heatmap.svg) · [network(맨체스터 유나이티드)](viz/헐시티_맨체스터유나이티드_209536_맨체스터 유나이티드_network.svg) · [shotmap(맨체스터 유나이티드)](viz/헐시티_맨체스터유나이티드_209536_맨체스터 유나이티드_shotmap.svg) · [heatmap(헐 시티)](viz/헐시티_맨체스터유나이티드_209536_헐 시티_heatmap.svg) · [network(헐 시티)](viz/헐시티_맨체스터유나이티드_209536_헐 시티_network.svg) · [shotmap(헐 시티)](viz/헐시티_맨체스터유나이티드_209536_헐 시티_shotmap.svg)
 - **헐시티_브라이튼_209640**: [heatmap(브라이튼)](viz/헐시티_브라이튼_209640_브라이튼_heatmap.svg) · [network(브라이튼)](viz/헐시티_브라이튼_209640_브라이튼_network.svg) · [shotmap(브라이튼)](viz/헐시티_브라이튼_209640_브라이튼_shotmap.svg) · [heatmap(헐 시티)](viz/헐시티_브라이튼_209640_헐 시티_heatmap.svg) · [network(헐 시티)](viz/헐시티_브라이튼_209640_헐 시티_network.svg) · [shotmap(헐 시티)](viz/헐시티_브라이튼_209640_헐 시티_shotmap.svg)
 - **헐시티_브렌트포드_209610**: [heatmap(브렌트포드)](viz/헐시티_브렌트포드_209610_브렌트포드_heatmap.svg) · [network(브렌트포드)](viz/헐시티_브렌트포드_209610_브렌트포드_network.svg) · [shotmap(브렌트포드)](viz/헐시티_브렌트포드_209610_브렌트포드_shotmap.svg) · [heatmap(헐 시티)](viz/헐시티_브렌트포드_209610_헐 시티_heatmap.svg) · [network(헐 시티)](viz/헐시티_브렌트포드_209610_헐 시티_network.svg) · [shotmap(헐 시티)](viz/헐시티_브렌트포드_209610_헐 시티_shotmap.svg)
