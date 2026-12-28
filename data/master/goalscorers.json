@@ -1,6 +1,32 @@
 {
  "epl": [
   {
+   "home": "크리스탈 팰리스",
+   "away": "아스날",
+   "date": "2026-12-28",
+   "eid": 209697,
+   "goals": [
+    {
+     "scorer": "A. Disasi",
+     "assist": "D. Kamada",
+     "team": null,
+     "is_home": true,
+     "minute": 80,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "K. Havertz",
+     "assist": "M. Ødegaard",
+     "team": null,
+     "is_home": false,
+     "minute": 71,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
    "home": "맨체스터 유나이티드",
    "away": "노팅엄 포레스트",
    "date": "2026-12-28",
@@ -26594,68 +26620,6 @@
      "team": null,
      "is_home": false,
      "minute": 2,
-     "goal_type": "regular",
-     "body": null
-    }
-   ]
-  },
-  {
-   "home": "브라이튼",
-   "away": "토트넘",
-   "date": "2023-12-29",
-   "eid": 312311,
-   "goals": [
-    {
-     "scorer": "B. Davies",
-     "assist": "P. Porro",
-     "team": null,
-     "is_home": false,
-     "minute": 85,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "A. Véliz",
-     "assist": "S. Heung-min",
-     "team": null,
-     "is_home": false,
-     "minute": 81,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "J. Pedro",
-     "assist": null,
-     "team": null,
-     "is_home": true,
-     "minute": 75,
-     "goal_type": "penalty",
-     "body": null
-    },
-    {
-     "scorer": "P. Estupiñán",
-     "assist": "J. Milner",
-     "team": null,
-     "is_home": true,
-     "minute": 63,
-     "goal_type": "regular",
-     "body": null
-    },
-    {
-     "scorer": "J. Pedro",
-     "assist": null,
-     "team": null,
-     "is_home": true,
-     "minute": 23,
-     "goal_type": "penalty",
-     "body": null
-    },
-    {
-     "scorer": "J. Hinshelwood",
-     "assist": "J. Pedro",
-     "team": null,
-     "is_home": true,
-     "minute": 11,
      "goal_type": "regular",
      "body": null
     }
