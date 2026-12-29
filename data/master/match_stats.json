@@ -381503,7 +381503,7 @@
         "match": {
             "id": 1413386687,
             "round": "Regular Season - 4",
-            "date": "2026-12-27T22:00:00.000Z",
+            "date": "2026-12-29T22:00:00.000Z",
             "country": {
                 "code": "TT",
                 "name": "Trinidad And Tobago",
@@ -381552,7 +381552,7 @@
                 }
             }
         ],
-        "collected_at": "2026-12-27T10:00:22.009096+00:00"
+        "collected_at": "2026-12-29T00:06:55.090230+00:00"
     },
     "1413385836": {
         "match": {
@@ -385926,5 +385926,1050 @@
             }
         ],
         "collected_at": "2026-12-28T10:59:45.851377+00:00"
+    },
+    "1413390091": {
+        "match": {
+            "id": 1413390091,
+            "round": "Regular Season - 4",
+            "date": "2026-12-29T22:00:00.000Z",
+            "country": {
+                "code": "TT",
+                "name": "Trinidad And Tobago",
+                "logo": "https://highlightly.net/soccer/images/countries/TT.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 24452567,
+                "logo": null,
+                "name": "Qpcc"
+            },
+            "homeTeam": {
+                "id": 10690195,
+                "logo": "https://highlightly.net/soccer/images/teams/10690195.png",
+                "name": "Club Sando"
+            },
+            "league": {
+                "id": 503725,
+                "logo": "https://highlightly.net/soccer/images/leagues/503725.png",
+                "name": "Pro League",
+                "season": 2027
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 10690195,
+                    "logo": "https://highlightly.net/soccer/images/teams/10690195.png",
+                    "name": "Club Sando"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 24452567,
+                    "logo": null,
+                    "name": "Qpcc"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:54.441294+00:00"
+    },
+    "1340820215": {
+        "match": {
+            "id": 1340820215,
+            "round": "Regular Season - 16",
+            "date": "2026-12-29T20:45:00.000Z",
+            "country": {
+                "code": "PT",
+                "name": "Portugal",
+                "logo": "https://highlightly.net/soccer/images/countries/PT.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 194812,
+                "logo": "https://highlightly.net/soccer/images/teams/194812.png",
+                "name": "Sporting CP"
+            },
+            "homeTeam": {
+                "id": 180345,
+                "logo": "https://highlightly.net/soccer/images/teams/180345.png",
+                "name": "Benfica"
+            },
+            "league": {
+                "id": 80778,
+                "logo": "https://highlightly.net/soccer/images/leagues/80778.png",
+                "name": "Primeira Liga",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 180345,
+                    "logo": "https://highlightly.net/soccer/images/teams/180345.png",
+                    "name": "Benfica"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 194812,
+                    "logo": "https://highlightly.net/soccer/images/teams/194812.png",
+                    "name": "Sporting CP"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:55.924927+00:00"
+    },
+    "1330425250": {
+        "match": {
+            "id": 1330425250,
+            "round": "Regular Season - 24",
+            "date": "2026-12-29T20:15:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 41632,
+                "logo": "https://highlightly.net/soccer/images/teams/41632.png",
+                "name": "West Ham"
+            },
+            "homeTeam": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/teams/35675.png",
+                "name": "Southampton"
+            },
+            "league": {
+                "id": 34824,
+                "logo": "https://highlightly.net/soccer/images/leagues/34824.png",
+                "name": "Championship",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 35675,
+                    "logo": "https://highlightly.net/soccer/images/teams/35675.png",
+                    "name": "Southampton"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 41632,
+                    "logo": "https://highlightly.net/soccer/images/teams/41632.png",
+                    "name": "West Ham"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:56.588809+00:00"
+    },
+    "1325467324": {
+        "match": {
+            "id": 1325467324,
+            "round": "Regular Season - 18",
+            "date": "2026-12-29T20:15:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 43334,
+                "logo": "https://highlightly.net/soccer/images/teams/43334.png",
+                "name": "Manchester City"
+            },
+            "homeTeam": {
+                "id": 39079,
+                "logo": "https://highlightly.net/soccer/images/teams/39079.png",
+                "name": "Everton"
+            },
+            "league": {
+                "id": 33973,
+                "logo": "https://highlightly.net/soccer/images/leagues/33973.png",
+                "name": "Premier League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 39079,
+                    "logo": "https://highlightly.net/soccer/images/teams/39079.png",
+                    "name": "Everton"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 43334,
+                    "logo": "https://highlightly.net/soccer/images/teams/43334.png",
+                    "name": "Manchester City"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:56.824827+00:00"
+    },
+    "1331388582": {
+        "match": {
+            "id": 1331388582,
+            "round": "Regular Season - 22",
+            "date": "2026-12-29T20:00:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1149634,
+                "logo": "https://highlightly.net/soccer/images/teams/1149634.png",
+                "name": "Peterborough"
+            },
+            "homeTeam": {
+                "id": 45887,
+                "logo": "https://highlightly.net/soccer/images/teams/45887.png",
+                "name": "Reading FC"
+            },
+            "league": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/leagues/35675.png",
+                "name": "League One",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 45887,
+                    "logo": "https://highlightly.net/soccer/images/teams/45887.png",
+                    "name": "Reading FC"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1149634,
+                    "logo": "https://highlightly.net/soccer/images/teams/1149634.png",
+                    "name": "Peterborough"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:57.128395+00:00"
+    },
+    "1330419293": {
+        "match": {
+            "id": 1330419293,
+            "round": "Regular Season - 24",
+            "date": "2026-12-29T20:00:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 37377,
+                "logo": "https://highlightly.net/soccer/images/teams/37377.png",
+                "name": "Cardiff"
+            },
+            "homeTeam": {
+                "id": 46738,
+                "logo": "https://highlightly.net/soccer/images/teams/46738.png",
+                "name": "Birmingham"
+            },
+            "league": {
+                "id": 34824,
+                "logo": "https://highlightly.net/soccer/images/leagues/34824.png",
+                "name": "Championship",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 46738,
+                    "logo": "https://highlightly.net/soccer/images/teams/46738.png",
+                    "name": "Birmingham"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 37377,
+                    "logo": "https://highlightly.net/soccer/images/teams/37377.png",
+                    "name": "Cardiff"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:57.351429+00:00"
+    },
+    "1349205118": {
+        "match": {
+            "id": 1349205118,
+            "round": "Regular Season - 25",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1551306,
+                "logo": "https://highlightly.net/soccer/images/teams/1551306.png",
+                "name": "Eastleigh"
+            },
+            "homeTeam": {
+                "id": 7372997,
+                "logo": "https://highlightly.net/soccer/images/teams/7372997.png",
+                "name": "Wealdstone"
+            },
+            "league": {
+                "id": 37377,
+                "logo": "https://highlightly.net/soccer/images/leagues/37377.png",
+                "name": "National League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 7372997,
+                    "logo": "https://highlightly.net/soccer/images/teams/7372997.png",
+                    "name": "Wealdstone"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1551306,
+                    "logo": "https://highlightly.net/soccer/images/teams/1551306.png",
+                    "name": "Eastleigh"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:57.565051+00:00"
+    },
+    "1349199161": {
+        "match": {
+            "id": 1349199161,
+            "round": "Regular Season - 25",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1568326,
+                "logo": "https://highlightly.net/soccer/images/teams/1568326.png",
+                "name": "Harrogate Town"
+            },
+            "homeTeam": {
+                "id": 6933030,
+                "logo": "https://highlightly.net/soccer/images/teams/6933030.png",
+                "name": "Boston United"
+            },
+            "league": {
+                "id": 37377,
+                "logo": "https://highlightly.net/soccer/images/leagues/37377.png",
+                "name": "National League",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 6933030,
+                    "logo": "https://highlightly.net/soccer/images/teams/6933030.png",
+                    "name": "Boston United"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1568326,
+                    "logo": "https://highlightly.net/soccer/images/teams/1568326.png",
+                    "name": "Harrogate Town"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:57.894827+00:00"
+    },
+    "1331387731": {
+        "match": {
+            "id": 1331387731,
+            "round": "Regular Season - 22",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1164952,
+                "logo": "https://highlightly.net/soccer/images/teams/1164952.png",
+                "name": "Stevenage"
+            },
+            "homeTeam": {
+                "id": 1156442,
+                "logo": "https://highlightly.net/soccer/images/teams/1156442.png",
+                "name": "Wycombe"
+            },
+            "league": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/leagues/35675.png",
+                "name": "League One",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1156442,
+                    "logo": "https://highlightly.net/soccer/images/teams/1156442.png",
+                    "name": "Wycombe"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1164952,
+                    "logo": "https://highlightly.net/soccer/images/teams/1164952.png",
+                    "name": "Stevenage"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:58.138753+00:00"
+    },
+    "1331386880": {
+        "match": {
+            "id": 1331386880,
+            "round": "Regular Season - 22",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1171760,
+                "logo": "https://highlightly.net/soccer/images/teams/1171760.png",
+                "name": "Notts County"
+            },
+            "homeTeam": {
+                "id": 52695,
+                "logo": "https://highlightly.net/soccer/images/teams/52695.png",
+                "name": "Wigan"
+            },
+            "league": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/leagues/35675.png",
+                "name": "League One",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 52695,
+                    "logo": "https://highlightly.net/soccer/images/teams/52695.png",
+                    "name": "Wigan"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1171760,
+                    "logo": "https://highlightly.net/soccer/images/teams/1171760.png",
+                    "name": "Notts County"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:58.399625+00:00"
+    },
+    "1331386029": {
+        "match": {
+            "id": 1331386029,
+            "round": "Regular Season - 22",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 32271,
+                "logo": "https://highlightly.net/soccer/images/teams/32271.png",
+                "name": "Huddersfield"
+            },
+            "homeTeam": {
+                "id": 3988570,
+                "logo": "https://highlightly.net/soccer/images/teams/3988570.png",
+                "name": "Stockport County"
+            },
+            "league": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/leagues/35675.png",
+                "name": "League One",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 3988570,
+                    "logo": "https://highlightly.net/soccer/images/teams/3988570.png",
+                    "name": "Stockport County"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 32271,
+                    "logo": "https://highlightly.net/soccer/images/teams/32271.png",
+                    "name": "Huddersfield"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:58.666893+00:00"
+    },
+    "1331385178": {
+        "match": {
+            "id": 1331385178,
+            "round": "Regular Season - 22",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1170058,
+                "logo": "https://highlightly.net/soccer/images/teams/1170058.png",
+                "name": "Mansfield Town FC"
+            },
+            "homeTeam": {
+                "id": 63758,
+                "logo": "https://highlightly.net/soccer/images/teams/63758.png",
+                "name": "Sheffield Wednesday FC"
+            },
+            "league": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/leagues/35675.png",
+                "name": "League One",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 63758,
+                    "logo": "https://highlightly.net/soccer/images/teams/63758.png",
+                    "name": "Sheffield Wednesday FC"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1170058,
+                    "logo": "https://highlightly.net/soccer/images/teams/1170058.png",
+                    "name": "Mansfield Town FC"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:58.863177+00:00"
+    },
+    "1331384327": {
+        "match": {
+            "id": 1331384327,
+            "round": "Regular Season - 22",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1147932,
+                "logo": "https://highlightly.net/soccer/images/teams/1147932.png",
+                "name": "Milton Keynes Dons"
+            },
+            "homeTeam": {
+                "id": 1155591,
+                "logo": "https://highlightly.net/soccer/images/teams/1155591.png",
+                "name": "Plymouth"
+            },
+            "league": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/leagues/35675.png",
+                "name": "League One",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1155591,
+                    "logo": "https://highlightly.net/soccer/images/teams/1155591.png",
+                    "name": "Plymouth"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1147932,
+                    "logo": "https://highlightly.net/soccer/images/teams/1147932.png",
+                    "name": "Milton Keynes Dons"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:59.191761+00:00"
+    },
+    "1331383476": {
+        "match": {
+            "id": 1331383476,
+            "round": "Regular Season - 22",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 39930,
+                "logo": "https://highlightly.net/soccer/images/teams/39930.png",
+                "name": "Leicester"
+            },
+            "homeTeam": {
+                "id": 1169207,
+                "logo": "https://highlightly.net/soccer/images/teams/1169207.png",
+                "name": "Leyton Orient"
+            },
+            "league": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/leagues/35675.png",
+                "name": "League One",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1169207,
+                    "logo": "https://highlightly.net/soccer/images/teams/1169207.png",
+                    "name": "Leyton Orient"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 39930,
+                    "logo": "https://highlightly.net/soccer/images/teams/39930.png",
+                    "name": "Leicester"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:59.378943+00:00"
+    },
+    "1331382625": {
+        "match": {
+            "id": 1331382625,
+            "round": "Regular Season - 22",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1153038,
+                "logo": "https://highlightly.net/soccer/images/teams/1153038.png",
+                "name": "Doncaster"
+            },
+            "homeTeam": {
+                "id": 1166654,
+                "logo": "https://highlightly.net/soccer/images/teams/1166654.png",
+                "name": "Cambridge United"
+            },
+            "league": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/leagues/35675.png",
+                "name": "League One",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1166654,
+                    "logo": "https://highlightly.net/soccer/images/teams/1166654.png",
+                    "name": "Cambridge United"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1153038,
+                    "logo": "https://highlightly.net/soccer/images/teams/1153038.png",
+                    "name": "Doncaster"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:59.582284+00:00"
+    },
+    "1331381774": {
+        "match": {
+            "id": 1331381774,
+            "round": "Regular Season - 22",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1139422,
+                "logo": "https://highlightly.net/soccer/images/teams/1139422.png",
+                "name": "Oxford United"
+            },
+            "homeTeam": {
+                "id": 1559816,
+                "logo": "https://highlightly.net/soccer/images/teams/1559816.png",
+                "name": "Bromley"
+            },
+            "league": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/leagues/35675.png",
+                "name": "League One",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1559816,
+                    "logo": "https://highlightly.net/soccer/images/teams/1559816.png",
+                    "name": "Bromley"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1139422,
+                    "logo": "https://highlightly.net/soccer/images/teams/1139422.png",
+                    "name": "Oxford United"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:06:59.866799+00:00"
+    },
+    "1331380923": {
+        "match": {
+            "id": 1331380923,
+            "round": "Regular Season - 22",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1143677,
+                "logo": "https://highlightly.net/soccer/images/teams/1143677.png",
+                "name": "Bradford"
+            },
+            "homeTeam": {
+                "id": 1154740,
+                "logo": "https://highlightly.net/soccer/images/teams/1154740.png",
+                "name": "Blackpool"
+            },
+            "league": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/leagues/35675.png",
+                "name": "League One",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1154740,
+                    "logo": "https://highlightly.net/soccer/images/teams/1154740.png",
+                    "name": "Blackpool"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1143677,
+                    "logo": "https://highlightly.net/soccer/images/teams/1143677.png",
+                    "name": "Bradford"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:07:00.354596+00:00"
+    },
+    "1331380072": {
+        "match": {
+            "id": 1331380072,
+            "round": "Regular Season - 22",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 637332,
+                "logo": "https://highlightly.net/soccer/images/teams/637332.png",
+                "name": "Burton Albion"
+            },
+            "homeTeam": {
+                "id": 636481,
+                "logo": "https://highlightly.net/soccer/images/teams/636481.png",
+                "name": "Barnsley"
+            },
+            "league": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/leagues/35675.png",
+                "name": "League One",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 636481,
+                    "logo": "https://highlightly.net/soccer/images/teams/636481.png",
+                    "name": "Barnsley"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 637332,
+                    "logo": "https://highlightly.net/soccer/images/teams/637332.png",
+                    "name": "Burton Albion"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:07:00.784741+00:00"
+    },
+    "1331379221": {
+        "match": {
+            "id": 1331379221,
+            "round": "Regular Season - 22",
+            "date": "2026-12-29T19:45:00.000Z",
+            "country": {
+                "code": "GB-ENG",
+                "name": "England",
+                "logo": "https://highlightly.net/soccer/images/countries/GB-ENG.svg"
+            },
+            "state": {
+                "clock": null,
+                "score": {
+                    "current": null,
+                    "penalties": null
+                },
+                "description": "Not started"
+            },
+            "awayTeam": {
+                "id": 1157293,
+                "logo": "https://highlightly.net/soccer/images/teams/1157293.png",
+                "name": "Luton"
+            },
+            "homeTeam": {
+                "id": 1135167,
+                "logo": "https://highlightly.net/soccer/images/teams/1135167.png",
+                "name": "AFC Wimbledon"
+            },
+            "league": {
+                "id": 35675,
+                "logo": "https://highlightly.net/soccer/images/leagues/35675.png",
+                "name": "League One",
+                "season": 2026
+            }
+        },
+        "statistics": [
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1135167,
+                    "logo": "https://highlightly.net/soccer/images/teams/1135167.png",
+                    "name": "AFC Wimbledon"
+                }
+            },
+            {
+                "statistics": [],
+                "team": {
+                    "id": 1157293,
+                    "logo": "https://highlightly.net/soccer/images/teams/1157293.png",
+                    "name": "Luton"
+                }
+            }
+        ],
+        "collected_at": "2026-12-29T00:07:01.024785+00:00"
     }
 }
