@@ -2882,7 +2882,9 @@
    "date": "2026-12-30",
    "time": "05:00",
    "id": 214250,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 3,
+   "awayGoals": 4
   },
   {
    "home": "사우샘프턴",
@@ -2890,7 +2892,9 @@
    "date": "2026-12-30",
    "time": "05:15",
    "id": 214257,
-   "friendly": false
+   "friendly": false,
+   "homeGoals": 0,
+   "awayGoals": 3
   },
   {
    "home": "밀월",
@@ -18440,41 +18444,57 @@
   {
    "home": "비야레알",
    "away": "알라베스",
-   "date": "2027-01-18",
-   "time": "04:00",
+   "date": "2027-01-16",
+   "time": "22:00",
    "id": 215719,
    "friendly": false
   },
   {
-   "home": "라싱 산탄데르",
-   "away": "오사수나",
-   "date": "2027-01-18",
-   "time": "04:00",
-   "id": 215718,
+   "home": "아틀레티코 마드리드",
+   "away": "레알 소시에다드",
+   "date": "2027-01-17",
+   "time": "00:15",
+   "id": 215710,
    "friendly": false
   },
   {
    "home": "레알 베티스",
    "away": "데포르티보 라코루냐",
-   "date": "2027-01-18",
-   "time": "04:00",
+   "date": "2027-01-17",
+   "time": "02:30",
    "id": 215717,
+   "friendly": false
+  },
+  {
+   "home": "말라가",
+   "away": "레알 마드리드",
+   "date": "2027-01-17",
+   "time": "05:00",
+   "id": 215715,
+   "friendly": false
+  },
+  {
+   "home": "헤타페",
+   "away": "아틀레틱 빌바오",
+   "date": "2027-01-17",
+   "time": "22:00",
+   "id": 215713,
+   "friendly": false
+  },
+  {
+   "home": "바르셀로나",
+   "away": "엘체",
+   "date": "2027-01-18",
+   "time": "00:15",
+   "id": 215712,
    "friendly": false
   },
   {
    "home": "라요 바예카노",
    "away": "세비야",
    "date": "2027-01-18",
-   "time": "04:00",
+   "time": "02:30",
    "id": 215716,
-   "friendly": false
-  },
-  {
-   "home": "말라가",
-   "away": "레알 마드리드",
-   "date": "2027-01-18",
-   "time": "04:00",
-   "id": 215715,
    "friendly": false
   },
   {
@@ -18486,35 +18506,19 @@
    "friendly": false
   },
   {
-   "home": "헤타페",
-   "away": "아틀레틱 빌바오",
-   "date": "2027-01-18",
-   "time": "04:00",
-   "id": 215713,
-   "friendly": false
-  },
-  {
-   "home": "바르셀로나",
-   "away": "엘체",
-   "date": "2027-01-18",
-   "time": "04:00",
-   "id": 215712,
-   "friendly": false
-  },
-  {
    "home": "셀타 비고",
    "away": "발렌시아",
    "date": "2027-01-18",
-   "time": "04:00",
+   "time": "05:00",
    "id": 215711,
    "friendly": false
   },
   {
-   "home": "아틀레티코 마드리드",
-   "away": "레알 소시에다드",
-   "date": "2027-01-18",
-   "time": "04:00",
-   "id": 215710,
+   "home": "라싱 산탄데르",
+   "away": "오사수나",
+   "date": "2027-01-19",
+   "time": "05:00",
+   "id": 215718,
    "friendly": false
   },
   {

@@ -1,6 +1,6 @@
-# ⚽ 유럽 축구 데이터 센터 — 데일리 리포트 2026-12-29
+# ⚽ 유럽 축구 데이터 센터 — 데일리 리포트 2026-12-30
 
-생성(UTC): 2026-12-29 21:59
+생성(UTC): 2026-12-30 10:36
 
 ## 🏆 리그 순위 (상위 4팀)
 
@@ -11092,6 +11092,13 @@
 | 버밍엄 시티 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 41.7% |
 | 웨스트햄 유나이티드 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 58.3% |
 
+### 버밍엄시티_카디프시티_214250
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 버밍엄 시티 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 47.6% |
+| 카디프 시티 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 52.4% |
+
 ### 버밍엄시티_프레스턴노스엔드_214082
 
 | 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
@@ -14080,6 +14087,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 사우샘프턴 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 52.4% |
 | 스토크 시티 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 47.6% |
+
+### 사우샘프턴_웨스트햄유나이티드_214257
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 사우샘프턴 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 26.7% |
+| 웨스트햄 유나이티드 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 73.3% |
 
 ### 사우샘프턴_포츠머스_214077
 
@@ -17650,6 +17664,13 @@
 |---|---|---|---|---|---|---|---|---|---|
 | 에버튼 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | - |
 | 맨체스터 시티 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | - |
+
+### 에버튼_맨체스터시티_209708
+
+| 팀 | 득점 | xG | npxG | xA | xT | VAEP | PPDA | Field Tilt | 점유율 |
+|---|---|---|---|---|---|---|---|---|---|
+| 에버튼 | 0 | 0 | 0 | 0 | 0 | 0 | - | - | 37.5% |
+| 맨체스터 시티 | 0 | 0.0 | 0 | 0 | 0 | 0 | - | - | 62.5% |
 
 ### 에버튼_맨체스터시티_306974
 
@@ -26139,6 +26160,7 @@
 - **버밍엄시티_왓포드_214202**: [heatmap(버밍엄 시티)](viz/버밍엄시티_왓포드_214202_버밍엄 시티_heatmap.svg) · [network(버밍엄 시티)](viz/버밍엄시티_왓포드_214202_버밍엄 시티_network.svg) · [shotmap(버밍엄 시티)](viz/버밍엄시티_왓포드_214202_버밍엄 시티_shotmap.svg) · [heatmap(왓포드)](viz/버밍엄시티_왓포드_214202_왓포드_heatmap.svg) · [network(왓포드)](viz/버밍엄시티_왓포드_214202_왓포드_network.svg) · [shotmap(왓포드)](viz/버밍엄시티_왓포드_214202_왓포드_shotmap.svg)
 - **버밍엄시티_울버햄튼원더러스_214033**: [heatmap(버밍엄 시티)](viz/버밍엄시티_울버햄튼원더러스_214033_버밍엄 시티_heatmap.svg) · [network(버밍엄 시티)](viz/버밍엄시티_울버햄튼원더러스_214033_버밍엄 시티_network.svg) · [shotmap(버밍엄 시티)](viz/버밍엄시티_울버햄튼원더러스_214033_버밍엄 시티_shotmap.svg) · [heatmap(울버햄튼 원더러스)](viz/버밍엄시티_울버햄튼원더러스_214033_울버햄튼 원더러스_heatmap.svg) · [network(울버햄튼 원더러스)](viz/버밍엄시티_울버햄튼원더러스_214033_울버햄튼 원더러스_network.svg) · [shotmap(울버햄튼 원더러스)](viz/버밍엄시티_울버햄튼원더러스_214033_울버햄튼 원더러스_shotmap.svg)
 - **버밍엄시티_웨스트햄유나이티드_214226**: [heatmap(버밍엄 시티)](viz/버밍엄시티_웨스트햄유나이티드_214226_버밍엄 시티_heatmap.svg) · [network(버밍엄 시티)](viz/버밍엄시티_웨스트햄유나이티드_214226_버밍엄 시티_network.svg) · [shotmap(버밍엄 시티)](viz/버밍엄시티_웨스트햄유나이티드_214226_버밍엄 시티_shotmap.svg) · [heatmap(웨스트햄 유나이티드)](viz/버밍엄시티_웨스트햄유나이티드_214226_웨스트햄 유나이티드_heatmap.svg) · [network(웨스트햄 유나이티드)](viz/버밍엄시티_웨스트햄유나이티드_214226_웨스트햄 유나이티드_network.svg) · [shotmap(웨스트햄 유나이티드)](viz/버밍엄시티_웨스트햄유나이티드_214226_웨스트햄 유나이티드_shotmap.svg)
+- **버밍엄시티_카디프시티_214250**: [heatmap(버밍엄 시티)](viz/버밍엄시티_카디프시티_214250_버밍엄 시티_heatmap.svg) · [network(버밍엄 시티)](viz/버밍엄시티_카디프시티_214250_버밍엄 시티_network.svg) · [shotmap(버밍엄 시티)](viz/버밍엄시티_카디프시티_214250_버밍엄 시티_shotmap.svg) · [heatmap(카디프 시티)](viz/버밍엄시티_카디프시티_214250_카디프 시티_heatmap.svg) · [network(카디프 시티)](viz/버밍엄시티_카디프시티_214250_카디프 시티_network.svg) · [shotmap(카디프 시티)](viz/버밍엄시티_카디프시티_214250_카디프 시티_shotmap.svg)
 - **버밍엄시티_프레스턴노스엔드_214082**: [heatmap(버밍엄 시티)](viz/버밍엄시티_프레스턴노스엔드_214082_버밍엄 시티_heatmap.svg) · [network(버밍엄 시티)](viz/버밍엄시티_프레스턴노스엔드_214082_버밍엄 시티_network.svg) · [shotmap(버밍엄 시티)](viz/버밍엄시티_프레스턴노스엔드_214082_버밍엄 시티_shotmap.svg) · [heatmap(프레스턴 노스엔드)](viz/버밍엄시티_프레스턴노스엔드_214082_프레스턴 노스엔드_heatmap.svg) · [network(프레스턴 노스엔드)](viz/버밍엄시티_프레스턴노스엔드_214082_프레스턴 노스엔드_network.svg) · [shotmap(프레스턴 노스엔드)](viz/버밍엄시티_프레스턴노스엔드_214082_프레스턴 노스엔드_shotmap.svg)
 - **번리_더비카운티_214063**: [heatmap(더비 카운티)](viz/번리_더비카운티_214063_더비 카운티_heatmap.svg) · [network(더비 카운티)](viz/번리_더비카운티_214063_더비 카운티_network.svg) · [shotmap(더비 카운티)](viz/번리_더비카운티_214063_더비 카운티_shotmap.svg) · [heatmap(번리)](viz/번리_더비카운티_214063_번리_heatmap.svg) · [network(번리)](viz/번리_더비카운티_214063_번리_network.svg) · [shotmap(번리)](viz/번리_더비카운티_214063_번리_shotmap.svg)
 - **번리_링컨시티_214252**: [heatmap(링컨 시티)](viz/번리_링컨시티_214252_링컨 시티_heatmap.svg) · [network(링컨 시티)](viz/번리_링컨시티_214252_링컨 시티_network.svg) · [shotmap(링컨 시티)](viz/번리_링컨시티_214252_링컨 시티_shotmap.svg) · [heatmap(번리)](viz/번리_링컨시티_214252_번리_heatmap.svg) · [network(번리)](viz/번리_링컨시티_214252_번리_network.svg) · [shotmap(번리)](viz/번리_링컨시티_214252_번리_shotmap.svg)
@@ -26566,6 +26588,7 @@
 - **사우샘프턴_블랙번로버스_214233**: [heatmap(블랙번 로버스)](viz/사우샘프턴_블랙번로버스_214233_블랙번 로버스_heatmap.svg) · [network(블랙번 로버스)](viz/사우샘프턴_블랙번로버스_214233_블랙번 로버스_network.svg) · [shotmap(블랙번 로버스)](viz/사우샘프턴_블랙번로버스_214233_블랙번 로버스_shotmap.svg) · [heatmap(사우샘프턴)](viz/사우샘프턴_블랙번로버스_214233_사우샘프턴_heatmap.svg) · [network(사우샘프턴)](viz/사우샘프턴_블랙번로버스_214233_사우샘프턴_network.svg) · [shotmap(사우샘프턴)](viz/사우샘프턴_블랙번로버스_214233_사우샘프턴_shotmap.svg)
 - **사우샘프턴_스완지시티_214038**: [heatmap(사우샘프턴)](viz/사우샘프턴_스완지시티_214038_사우샘프턴_heatmap.svg) · [network(사우샘프턴)](viz/사우샘프턴_스완지시티_214038_사우샘프턴_network.svg) · [shotmap(사우샘프턴)](viz/사우샘프턴_스완지시티_214038_사우샘프턴_shotmap.svg) · [heatmap(스완지 시티)](viz/사우샘프턴_스완지시티_214038_스완지 시티_heatmap.svg) · [network(스완지 시티)](viz/사우샘프턴_스완지시티_214038_스완지 시티_network.svg) · [shotmap(스완지 시티)](viz/사우샘프턴_스완지시티_214038_스완지 시티_shotmap.svg)
 - **사우샘프턴_스토크시티_213993**: [heatmap(사우샘프턴)](viz/사우샘프턴_스토크시티_213993_사우샘프턴_heatmap.svg) · [network(사우샘프턴)](viz/사우샘프턴_스토크시티_213993_사우샘프턴_network.svg) · [shotmap(사우샘프턴)](viz/사우샘프턴_스토크시티_213993_사우샘프턴_shotmap.svg) · [heatmap(스토크 시티)](viz/사우샘프턴_스토크시티_213993_스토크 시티_heatmap.svg) · [network(스토크 시티)](viz/사우샘프턴_스토크시티_213993_스토크 시티_network.svg) · [shotmap(스토크 시티)](viz/사우샘프턴_스토크시티_213993_스토크 시티_shotmap.svg)
+- **사우샘프턴_웨스트햄유나이티드_214257**: [heatmap(사우샘프턴)](viz/사우샘프턴_웨스트햄유나이티드_214257_사우샘프턴_heatmap.svg) · [network(사우샘프턴)](viz/사우샘프턴_웨스트햄유나이티드_214257_사우샘프턴_network.svg) · [shotmap(사우샘프턴)](viz/사우샘프턴_웨스트햄유나이티드_214257_사우샘프턴_shotmap.svg) · [heatmap(웨스트햄 유나이티드)](viz/사우샘프턴_웨스트햄유나이티드_214257_웨스트햄 유나이티드_heatmap.svg) · [network(웨스트햄 유나이티드)](viz/사우샘프턴_웨스트햄유나이티드_214257_웨스트햄 유나이티드_network.svg) · [shotmap(웨스트햄 유나이티드)](viz/사우샘프턴_웨스트햄유나이티드_214257_웨스트햄 유나이티드_shotmap.svg)
 - **사우샘프턴_포츠머스_214077**: [heatmap(사우샘프턴)](viz/사우샘프턴_포츠머스_214077_사우샘프턴_heatmap.svg) · [network(사우샘프턴)](viz/사우샘프턴_포츠머스_214077_사우샘프턴_network.svg) · [shotmap(사우샘프턴)](viz/사우샘프턴_포츠머스_214077_사우샘프턴_shotmap.svg) · [heatmap(포츠머스)](viz/사우샘프턴_포츠머스_214077_포츠머스_heatmap.svg) · [network(포츠머스)](viz/사우샘프턴_포츠머스_214077_포츠머스_network.svg) · [shotmap(포츠머스)](viz/사우샘프턴_포츠머스_214077_포츠머스_shotmap.svg)
 - **산네피오르_IK스타트_207079**: [heatmap(IK 스타트)](viz/산네피오르_IK스타트_207079_IK 스타트_heatmap.svg) · [network(IK 스타트)](viz/산네피오르_IK스타트_207079_IK 스타트_network.svg) · [shotmap(IK 스타트)](viz/산네피오르_IK스타트_207079_IK 스타트_shotmap.svg) · [heatmap(산네피오르)](viz/산네피오르_IK스타트_207079_산네피오르_heatmap.svg) · [network(산네피오르)](viz/산네피오르_IK스타트_207079_산네피오르_network.svg) · [shotmap(산네피오르)](viz/산네피오르_IK스타트_207079_산네피오르_shotmap.svg)
 - **산네피오르_KFUM오슬로_207041**: [heatmap(KFUM 오슬로)](viz/산네피오르_KFUM오슬로_207041_KFUM 오슬로_heatmap.svg) · [network(KFUM 오슬로)](viz/산네피오르_KFUM오슬로_207041_KFUM 오슬로_network.svg) · [shotmap(KFUM 오슬로)](viz/산네피오르_KFUM오슬로_207041_KFUM 오슬로_shotmap.svg) · [heatmap(산네피오르)](viz/산네피오르_KFUM오슬로_207041_산네피오르_heatmap.svg) · [network(산네피오르)](viz/산네피오르_KFUM오슬로_207041_산네피오르_network.svg) · [shotmap(산네피오르)](viz/산네피오르_KFUM오슬로_207041_산네피오르_shotmap.svg)
@@ -27076,6 +27099,7 @@
 - **에버튼_리즈유나이티드_232**: [heatmap(리즈 유나이티드)](viz/에버튼_리즈유나이티드_232_리즈 유나이티드_heatmap.svg) · [network(리즈 유나이티드)](viz/에버튼_리즈유나이티드_232_리즈 유나이티드_network.svg) · [shotmap(리즈 유나이티드)](viz/에버튼_리즈유나이티드_232_리즈 유나이티드_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_리즈유나이티드_232_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_리즈유나이티드_232_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_리즈유나이티드_232_에버튼_shotmap.svg)
 - **에버튼_맨체스터시티_159978**: [heatmap(맨체스터 시티)](viz/에버튼_맨체스터시티_159978_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/에버튼_맨체스터시티_159978_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/에버튼_맨체스터시티_159978_맨체스터 시티_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_맨체스터시티_159978_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_맨체스터시티_159978_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_맨체스터시티_159978_에버튼_shotmap.svg)
 - **에버튼_맨체스터시티_160495**: [heatmap(맨체스터 시티)](viz/에버튼_맨체스터시티_160495_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/에버튼_맨체스터시티_160495_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/에버튼_맨체스터시티_160495_맨체스터 시티_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_맨체스터시티_160495_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_맨체스터시티_160495_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_맨체스터시티_160495_에버튼_shotmap.svg)
+- **에버튼_맨체스터시티_209708**: [heatmap(맨체스터 시티)](viz/에버튼_맨체스터시티_209708_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/에버튼_맨체스터시티_209708_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/에버튼_맨체스터시티_209708_맨체스터 시티_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_맨체스터시티_209708_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_맨체스터시티_209708_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_맨체스터시티_209708_에버튼_shotmap.svg)
 - **에버튼_맨체스터시티_306974**: [heatmap(맨체스터 시티)](viz/에버튼_맨체스터시티_306974_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/에버튼_맨체스터시티_306974_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/에버튼_맨체스터시티_306974_맨체스터 시티_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_맨체스터시티_306974_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_맨체스터시티_306974_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_맨체스터시티_306974_에버튼_shotmap.svg)
 - **에버튼_맨체스터시티_312310**: [heatmap(맨체스터 시티)](viz/에버튼_맨체스터시티_312310_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/에버튼_맨체스터시티_312310_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/에버튼_맨체스터시티_312310_맨체스터 시티_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_맨체스터시티_312310_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_맨체스터시티_312310_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_맨체스터시티_312310_에버튼_shotmap.svg)
 - **에버튼_맨체스터시티_349**: [heatmap(맨체스터 시티)](viz/에버튼_맨체스터시티_349_맨체스터 시티_heatmap.svg) · [network(맨체스터 시티)](viz/에버튼_맨체스터시티_349_맨체스터 시티_network.svg) · [shotmap(맨체스터 시티)](viz/에버튼_맨체스터시티_349_맨체스터 시티_shotmap.svg) · [heatmap(에버튼)](viz/에버튼_맨체스터시티_349_에버튼_heatmap.svg) · [network(에버튼)](viz/에버튼_맨체스터시티_349_에버튼_network.svg) · [shotmap(에버튼)](viz/에버튼_맨체스터시티_349_에버튼_shotmap.svg)
