@@ -26785,6 +26785,453 @@
  ],
  "championship": [
   {
+   "home": "번리",
+   "away": "셰필드 유나이티드",
+   "date": "2027-01-02",
+   "eid": 214264,
+   "goals": [
+    {
+     "scorer": "L. Ramazani",
+     "assist": "Z. Amdouni",
+     "team": null,
+     "is_home": true,
+     "minute": 90,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "J. Laurent",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 74,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "J. Banel",
+     "assist": "A. Ramsey",
+     "team": null,
+     "is_home": true,
+     "minute": 56,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "U. Raghouber",
+     "assist": "L. Ramazani",
+     "team": null,
+     "is_home": true,
+     "minute": 54,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Donovan",
+     "assist": "L. Kitching",
+     "team": null,
+     "is_home": false,
+     "minute": 10,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "J. Ayew",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 1,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "렉섬",
+   "away": "볼턴 원더러스",
+   "date": "2027-01-02",
+   "eid": 214273,
+   "goals": [
+    {
+     "scorer": "R. Longman",
+     "assist": "M. James",
+     "team": null,
+     "is_home": true,
+     "minute": 67,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "G. Larrazabal",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 56,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. Rodrigues",
+     "assist": "A. Ito",
+     "team": null,
+     "is_home": false,
+     "minute": 15,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "웨스트브롬위치 알비온",
+   "away": "스토크 시티",
+   "date": "2027-01-02",
+   "eid": 214272,
+   "goals": [
+    {
+     "scorer": "C. Styles",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 57,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "왓포드",
+   "away": "QPR",
+   "date": "2027-01-02",
+   "eid": 214271,
+   "goals": [
+    {
+     "scorer": "I. Chair",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 3,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "스완지 시티",
+   "away": "찰턴 애슬레틱",
+   "date": "2027-01-02",
+   "eid": 214270,
+   "goals": [
+    {
+     "scorer": "J. Eom",
+     "assist": "F. Lissah",
+     "team": null,
+     "is_home": true,
+     "minute": 45,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "K. Grant",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 42,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "T. Iorpenda",
+     "assist": "Ž. Vipotnik",
+     "team": null,
+     "is_home": true,
+     "minute": 25,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "Ž. Vipotnik",
+     "assist": "J. Tymon",
+     "team": null,
+     "is_home": true,
+     "minute": 8,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
+  {
+   "home": "사우샘프턴",
+   "away": "카디프 시티",
+   "date": "2027-01-02",
+   "eid": 214269,
+   "goals": [
+    {
+     "scorer": "C. Willock",
+     "assist": "R. Colwill",
+     "team": null,
+     "is_home": false,
+     "minute": 87,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "R. Manning",
+     "assist": "C. Bragg",
+     "team": null,
+     "is_home": true,
+     "minute": 53,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "R. Manning",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 40,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "노리치 시티",
+   "away": "링컨 시티",
+   "date": "2027-01-02",
+   "eid": 214268,
+   "goals": [
+    {
+     "scorer": "R. Street",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 59,
+     "goal_type": "ownGoal",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "A. Musaba",
+     "assist": "M. Kvistgaarden",
+     "team": null,
+     "is_home": true,
+     "minute": 53,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "A. Brooks",
+     "assist": "A. Musaba",
+     "team": null,
+     "is_home": true,
+     "minute": 28,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "미들즈브러",
+   "away": "프레스턴 노스엔드",
+   "date": "2027-01-02",
+   "eid": 214266,
+   "goals": [
+    {
+     "scorer": "A. Jones",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 90,
+     "goal_type": "ownGoal",
+     "body": "other"
+    },
+    {
+     "scorer": "K. Joseph",
+     "assist": "J. Sarmiento",
+     "team": null,
+     "is_home": true,
+     "minute": 77,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "A. Cozier-Duberry",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 54,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "S. Byram",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 48,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "A. Cozier-Duberry",
+     "assist": "T. Conway",
+     "team": null,
+     "is_home": true,
+     "minute": 38,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "A. Morris",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 35,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "T. Conway",
+     "assist": "A. Morris",
+     "team": null,
+     "is_home": true,
+     "minute": 18,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "A. Morris",
+     "assist": "A. Cozier-Duberry",
+     "team": null,
+     "is_home": true,
+     "minute": 16,
+     "goal_type": "regular",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "더비 카운티",
+   "away": "블랙번 로버스",
+   "date": "2027-01-02",
+   "eid": 214265,
+   "goals": [
+    {
+     "scorer": "E. J. Cashin",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 74,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "T. Cantwell",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 18,
+     "goal_type": "penalty",
+     "body": "right-foot"
+    }
+   ]
+  },
+  {
+   "home": "브리스톨 시티",
+   "away": "웨스트햄 유나이티드",
+   "date": "2027-01-02",
+   "eid": 214263,
+   "goals": [
+    {
+     "scorer": "M. Kanté",
+     "assist": "S. Magassa",
+     "team": null,
+     "is_home": false,
+     "minute": 84,
+     "goal_type": "regular",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "E. Morrison",
+     "assist": "R. Cardines",
+     "team": null,
+     "is_home": true,
+     "minute": 55,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "T. Castellanos",
+     "assist": "A. Engels",
+     "team": null,
+     "is_home": false,
+     "minute": 3,
+     "goal_type": "regular",
+     "body": "head"
+    }
+   ]
+  },
+  {
+   "home": "버밍엄 시티",
+   "away": "포츠머스",
+   "date": "2027-01-02",
+   "eid": 214262,
+   "goals": [
+    {
+     "scorer": "C. Klarer",
+     "assist": "L. Millar",
+     "team": null,
+     "is_home": true,
+     "minute": 80,
+     "goal_type": "regular",
+     "body": "head"
+    },
+    {
+     "scorer": "A. Priske",
+     "assist": "P. Roberts",
+     "team": null,
+     "is_home": true,
+     "minute": 57,
+     "goal_type": "regular",
+     "body": "right-foot"
+    },
+    {
+     "scorer": "R. K.-McQueen",
+     "assist": null,
+     "team": null,
+     "is_home": false,
+     "minute": 17,
+     "goal_type": "penalty",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
+   "home": "밀월",
+   "away": "울버햄튼 원더러스",
+   "date": "2027-01-01",
+   "eid": 214267,
+   "goals": [
+    {
+     "scorer": "M. Servais",
+     "assist": null,
+     "team": null,
+     "is_home": true,
+     "minute": 23,
+     "goal_type": "penalty",
+     "body": "left-foot"
+    },
+    {
+     "scorer": "M. Servais",
+     "assist": "L. Dykes",
+     "team": null,
+     "is_home": true,
+     "minute": 15,
+     "goal_type": "regular",
+     "body": "left-foot"
+    }
+   ]
+  },
+  {
    "home": "사우샘프턴",
    "away": "웨스트햄 유나이티드",
    "date": "2026-12-30",
