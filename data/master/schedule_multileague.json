@@ -8973,6 +8973,30 @@
    "awayGoals": 1
   },
   {
+   "home": "보루시아 묀헨글라드바흐",
+   "away": "SC 파더보른07",
+   "date": "2027-01-04",
+   "time": "21:00",
+   "id": 662605,
+   "friendly": true
+  },
+  {
+   "home": "TSG 호펜하임",
+   "away": "보되글림트",
+   "date": "2027-01-06",
+   "time": "00:30",
+   "id": 662609,
+   "friendly": true
+  },
+  {
+   "home": "바이에른 뮌헨",
+   "away": "아약스",
+   "date": "2027-01-06",
+   "time": "02:15",
+   "id": 662610,
+   "friendly": true
+  },
+  {
    "home": "보루시아 도르트문트",
    "away": "1.FSV 마인츠05",
    "date": "2027-01-09",
@@ -15303,6 +15327,14 @@
    "awayGoals": 0
   },
   {
+   "home": "바이에른 뮌헨",
+   "away": "아약스",
+   "date": "2027-01-06",
+   "time": "02:15",
+   "id": 662610,
+   "friendly": true
+  },
+  {
    "home": "FC 트벤테",
    "away": "포르투나 시타르드",
    "date": "2027-01-09",
@@ -16543,7 +16575,264 @@
    "friendly": false
   }
  ],
- "eliteserien": [],
+ "eliteserien": [
+  {
+   "home": "TSG 호펜하임",
+   "away": "보되글림트",
+   "date": "2027-01-06",
+   "time": "00:30",
+   "id": 662609,
+   "friendly": true
+  },
+  {
+   "home": "크리스티안순",
+   "away": "프레드릭스타",
+   "date": "2027-10-25",
+   "time": "00:00",
+   "id": 662425,
+   "friendly": false
+  },
+  {
+   "home": "릴레스트룀",
+   "away": "발레렝가",
+   "date": "2027-10-25",
+   "time": "00:00",
+   "id": 662423,
+   "friendly": false
+  },
+  {
+   "home": "로젠보르그",
+   "away": "트롬쇠",
+   "date": "2027-10-25",
+   "time": "00:00",
+   "id": 662422,
+   "friendly": false
+  },
+  {
+   "home": "브란",
+   "away": "KFUM 오슬로",
+   "date": "2027-10-25",
+   "time": "00:00",
+   "id": 662421,
+   "friendly": false
+  },
+  {
+   "home": "비킹",
+   "away": "사르프스보르그 08",
+   "date": "2027-10-25",
+   "time": "00:00",
+   "id": 662420,
+   "friendly": false
+  },
+  {
+   "home": "보되글림트",
+   "away": "몰데",
+   "date": "2027-10-25",
+   "time": "00:00",
+   "id": 662419,
+   "friendly": false
+  },
+  {
+   "home": "KFUM 오슬로",
+   "away": "함캄",
+   "date": "2027-11-08",
+   "time": "01:00",
+   "id": 662433,
+   "friendly": false
+  },
+  {
+   "home": "크리스티안순",
+   "away": "로젠보르그",
+   "date": "2027-11-08",
+   "time": "01:00",
+   "id": 662432,
+   "friendly": false
+  },
+  {
+   "home": "트롬쇠",
+   "away": "릴레스트룀",
+   "date": "2027-11-08",
+   "time": "01:00",
+   "id": 662431,
+   "friendly": false
+  },
+  {
+   "home": "발레렝가",
+   "away": "브란",
+   "date": "2027-11-08",
+   "time": "01:00",
+   "id": 662430,
+   "friendly": false
+  },
+  {
+   "home": "사르프스보르그 08",
+   "away": "몰데",
+   "date": "2027-11-08",
+   "time": "01:00",
+   "id": 662429,
+   "friendly": false
+  },
+  {
+   "home": "산네피오르",
+   "away": "보되글림트",
+   "date": "2027-11-08",
+   "time": "01:00",
+   "id": 662427,
+   "friendly": false
+  },
+  {
+   "home": "함캄",
+   "away": "발레렝가",
+   "date": "2027-11-22",
+   "time": "01:00",
+   "id": 662441,
+   "friendly": false
+  },
+  {
+   "home": "로젠보르그",
+   "away": "KFUM 오슬로",
+   "date": "2027-11-22",
+   "time": "01:00",
+   "id": 662440,
+   "friendly": false
+  },
+  {
+   "home": "릴레스트룀",
+   "away": "프레드릭스타",
+   "date": "2027-11-22",
+   "time": "01:00",
+   "id": 662439,
+   "friendly": false
+  },
+  {
+   "home": "몰데",
+   "away": "크리스티안순",
+   "date": "2027-11-22",
+   "time": "01:00",
+   "id": 662437,
+   "friendly": false
+  },
+  {
+   "home": "비킹",
+   "away": "산네피오르",
+   "date": "2027-11-22",
+   "time": "01:00",
+   "id": 662436,
+   "friendly": false
+  },
+  {
+   "home": "보되글림트",
+   "away": "트롬쇠",
+   "date": "2027-11-22",
+   "time": "01:00",
+   "id": 662435,
+   "friendly": false
+  },
+  {
+   "home": "산네피오르",
+   "away": "함캄",
+   "date": "2027-11-29",
+   "time": "01:00",
+   "id": 662449,
+   "friendly": false
+  },
+  {
+   "home": "KFUM 오슬로",
+   "away": "릴레스트룀",
+   "date": "2027-11-29",
+   "time": "01:00",
+   "id": 662448,
+   "friendly": false
+  },
+  {
+   "home": "프레드릭스타",
+   "away": "로젠보르그",
+   "date": "2027-11-29",
+   "time": "01:00",
+   "id": 662447,
+   "friendly": false
+  },
+  {
+   "home": "발레렝가",
+   "away": "몰데",
+   "date": "2027-11-29",
+   "time": "01:00",
+   "id": 662446,
+   "friendly": false
+  },
+  {
+   "home": "트롬쇠",
+   "away": "브란",
+   "date": "2027-11-29",
+   "time": "01:00",
+   "id": 662445,
+   "friendly": false
+  },
+  {
+   "home": "크리스티안순",
+   "away": "비킹",
+   "date": "2027-11-29",
+   "time": "01:00",
+   "id": 662444,
+   "friendly": false
+  },
+  {
+   "home": "사르프스보르그 08",
+   "away": "보되글림트",
+   "date": "2027-11-29",
+   "time": "01:00",
+   "id": 662443,
+   "friendly": false
+  },
+  {
+   "home": "함캄",
+   "away": "크리스티안순",
+   "date": "2027-12-05",
+   "time": "01:00",
+   "id": 662457,
+   "friendly": false
+  },
+  {
+   "home": "릴레스트룀",
+   "away": "사르프스보르그 08",
+   "date": "2027-12-05",
+   "time": "01:00",
+   "id": 662456,
+   "friendly": false
+  },
+  {
+   "home": "로젠보르그",
+   "away": "발레렝가",
+   "date": "2027-12-05",
+   "time": "01:00",
+   "id": 662455,
+   "friendly": false
+  },
+  {
+   "home": "브란",
+   "away": "프레드릭스타",
+   "date": "2027-12-05",
+   "time": "01:00",
+   "id": 662454,
+   "friendly": false
+  },
+  {
+   "home": "몰데",
+   "away": "산네피오르",
+   "date": "2027-12-05",
+   "time": "01:00",
+   "id": 662453,
+   "friendly": false
+  },
+  {
+   "home": "비킹",
+   "away": "트롬쇠",
+   "date": "2027-12-05",
+   "time": "01:00",
+   "id": 662452,
+   "friendly": false
+  }
+ ],
  "laliga": [
   {
    "home": "알라베스",
@@ -19946,5 +20235,1686 @@
    "friendly": false
   }
  ],
- "mls": []
+ "mls": [
+  {
+   "home": "인터 마이애미",
+   "away": "FC 신시내티",
+   "date": "2027-02-20",
+   "time": "10:00",
+   "id": 661908,
+   "friendly": false
+  },
+  {
+   "home": "필라델피아 유니온",
+   "away": "시카고 파이어",
+   "date": "2027-02-21",
+   "time": "03:00",
+   "id": 661909,
+   "friendly": false
+  },
+  {
+   "home": "내슈빌 SC",
+   "away": "뉴욕 시티 FC",
+   "date": "2027-02-21",
+   "time": "05:00",
+   "id": 661910,
+   "friendly": false
+  },
+  {
+   "home": "포틀랜드 팀버스",
+   "away": "산호세 어스퀘이크스",
+   "date": "2027-02-21",
+   "time": "07:00",
+   "id": 661911,
+   "friendly": false
+  },
+  {
+   "home": "밴쿠버 화이트캡스",
+   "away": "콜로라도 래피즈",
+   "date": "2027-02-21",
+   "time": "09:00",
+   "id": 661914,
+   "friendly": false
+  },
+  {
+   "home": "애틀랜타 유나이티드",
+   "away": "토론토 FC",
+   "date": "2027-02-21",
+   "time": "09:00",
+   "id": 661913,
+   "friendly": false
+  },
+  {
+   "home": "올랜도 시티",
+   "away": "뉴잉글랜드 레볼루션",
+   "date": "2027-02-21",
+   "time": "09:00",
+   "id": 661912,
+   "friendly": false
+  },
+  {
+   "home": "휴스턴 다이나모",
+   "away": "스포르팅 캔자스시티",
+   "date": "2027-02-21",
+   "time": "10:00",
+   "id": 661916,
+   "friendly": false
+  },
+  {
+   "home": "오스틴 FC",
+   "away": "FC 댈러스",
+   "date": "2027-02-21",
+   "time": "10:00",
+   "id": 661915,
+   "friendly": false
+  },
+  {
+   "home": "LA 갤럭시",
+   "away": "세인트루이스 시티",
+   "date": "2027-02-21",
+   "time": "12:00",
+   "id": 661917,
+   "friendly": false
+  },
+  {
+   "home": "DC 유나이티드",
+   "away": "뉴욕 레드불스",
+   "date": "2027-02-22",
+   "time": "03:00",
+   "id": 661918,
+   "friendly": false
+  },
+  {
+   "home": "샬럿 FC",
+   "away": "CF 몬트리올",
+   "date": "2027-02-22",
+   "time": "05:00",
+   "id": 661919,
+   "friendly": false
+  },
+  {
+   "home": "시애틀 사운더스",
+   "away": "리얼 솔트레이크",
+   "date": "2027-02-22",
+   "time": "07:00",
+   "id": 661920,
+   "friendly": false
+  },
+  {
+   "home": "로스앤젤레스 FC",
+   "away": "샌디에이고 FC",
+   "date": "2027-02-22",
+   "time": "09:00",
+   "id": 661921,
+   "friendly": false
+  },
+  {
+   "home": "콜럼버스 크루",
+   "away": "필라델피아 유니온",
+   "date": "2027-02-28",
+   "time": "03:00",
+   "id": 661922,
+   "friendly": false
+  },
+  {
+   "home": "뉴잉글랜드 레볼루션",
+   "away": "DC 유나이티드",
+   "date": "2027-02-28",
+   "time": "04:00",
+   "id": 661924,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 레드불스",
+   "away": "내슈빌 SC",
+   "date": "2027-02-28",
+   "time": "04:00",
+   "id": 661923,
+   "friendly": false
+  },
+  {
+   "home": "토론토 FC",
+   "away": "CF 몬트리올",
+   "date": "2027-02-28",
+   "time": "05:00",
+   "id": 661927,
+   "friendly": false
+  },
+  {
+   "home": "FC 신시내티",
+   "away": "뉴욕 시티 FC",
+   "date": "2027-02-28",
+   "time": "05:00",
+   "id": 661926,
+   "friendly": false
+  },
+  {
+   "home": "시카고 파이어",
+   "away": "올랜도 시티",
+   "date": "2027-02-28",
+   "time": "05:00",
+   "id": 661925,
+   "friendly": false
+  },
+  {
+   "home": "세인트루이스 시티",
+   "away": "오스틴 FC",
+   "date": "2027-02-28",
+   "time": "06:00",
+   "id": 661930,
+   "friendly": false
+  },
+  {
+   "home": "콜로라도 래피즈",
+   "away": "LA 갤럭시",
+   "date": "2027-02-28",
+   "time": "06:00",
+   "id": 661929,
+   "friendly": false
+  },
+  {
+   "home": "스포르팅 캔자스시티",
+   "away": "밴쿠버 화이트캡스",
+   "date": "2027-02-28",
+   "time": "06:00",
+   "id": 661928,
+   "friendly": false
+  },
+  {
+   "home": "애틀랜타 유나이티드",
+   "away": "인터 마이애미",
+   "date": "2027-02-28",
+   "time": "08:00",
+   "id": 661931,
+   "friendly": false
+  },
+  {
+   "home": "산호세 어스퀘이크스",
+   "away": "휴스턴 다이나모",
+   "date": "2027-02-28",
+   "time": "10:00",
+   "id": 661933,
+   "friendly": false
+  },
+  {
+   "home": "FC 댈러스",
+   "away": "포틀랜드 팀버스",
+   "date": "2027-02-28",
+   "time": "10:00",
+   "id": 661932,
+   "friendly": false
+  },
+  {
+   "home": "샌디에이고 FC",
+   "away": "리얼 솔트레이크",
+   "date": "2027-02-28",
+   "time": "12:00",
+   "id": 661934,
+   "friendly": false
+  },
+  {
+   "home": "미네소타 유나이티드",
+   "away": "시애틀 사운더스",
+   "date": "2027-03-01",
+   "time": "05:00",
+   "id": 661935,
+   "friendly": false
+  },
+  {
+   "home": "샬럿 FC",
+   "away": "FC 신시내티",
+   "date": "2027-03-04",
+   "time": "09:00",
+   "id": 661939,
+   "friendly": false
+  },
+  {
+   "home": "올랜도 시티",
+   "away": "토론토 FC",
+   "date": "2027-03-04",
+   "time": "09:00",
+   "id": 661938,
+   "friendly": false
+  },
+  {
+   "home": "DC 유나이티드",
+   "away": "시카고 파이어",
+   "date": "2027-03-04",
+   "time": "09:00",
+   "id": 661937,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 시티 FC",
+   "away": "인터 마이애미",
+   "date": "2027-03-04",
+   "time": "09:00",
+   "id": 661936,
+   "friendly": false
+  },
+  {
+   "home": "오스틴 FC",
+   "away": "콜로라도 래피즈",
+   "date": "2027-03-04",
+   "time": "10:00",
+   "id": 661943,
+   "friendly": false
+  },
+  {
+   "home": "FC 댈러스",
+   "away": "LA 갤럭시",
+   "date": "2027-03-04",
+   "time": "10:00",
+   "id": 661942,
+   "friendly": false
+  },
+  {
+   "home": "휴스턴 다이나모",
+   "away": "밴쿠버 화이트캡스",
+   "date": "2027-03-04",
+   "time": "10:00",
+   "id": 661941,
+   "friendly": false
+  },
+  {
+   "home": "내슈빌 SC",
+   "away": "뉴잉글랜드 레볼루션",
+   "date": "2027-03-04",
+   "time": "10:00",
+   "id": 661940,
+   "friendly": false
+  },
+  {
+   "home": "포틀랜드 팀버스",
+   "away": "세인트루이스 시티",
+   "date": "2027-03-04",
+   "time": "12:00",
+   "id": 661944,
+   "friendly": false
+  },
+  {
+   "home": "뉴잉글랜드 레볼루션",
+   "away": "샬럿 FC",
+   "date": "2027-03-07",
+   "time": "04:00",
+   "id": 661945,
+   "friendly": false
+  },
+  {
+   "home": "토론토 FC",
+   "away": "콜럼버스 크루",
+   "date": "2027-03-07",
+   "time": "05:00",
+   "id": 661947,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 시티 FC",
+   "away": "필라델피아 유니온",
+   "date": "2027-03-07",
+   "time": "05:00",
+   "id": 661946,
+   "friendly": false
+  },
+  {
+   "home": "콜로라도 래피즈",
+   "away": "리얼 솔트레이크",
+   "date": "2027-03-07",
+   "time": "06:00",
+   "id": 661949,
+   "friendly": false
+  },
+  {
+   "home": "FC 신시내티",
+   "away": "올랜도 시티",
+   "date": "2027-03-07",
+   "time": "06:00",
+   "id": 661948,
+   "friendly": false
+  },
+  {
+   "home": "인터 마이애미",
+   "away": "내슈빌 SC",
+   "date": "2027-03-07",
+   "time": "08:00",
+   "id": 661950,
+   "friendly": false
+  },
+  {
+   "home": "세인트루이스 시티",
+   "away": "휴스턴 다이나모",
+   "date": "2027-03-07",
+   "time": "10:00",
+   "id": 661953,
+   "friendly": false
+  },
+  {
+   "home": "스포르팅 캔자스시티",
+   "away": "미네소타 유나이티드",
+   "date": "2027-03-07",
+   "time": "10:00",
+   "id": 661952,
+   "friendly": false
+  },
+  {
+   "home": "오스틴 FC",
+   "away": "시애틀 사운더스",
+   "date": "2027-03-07",
+   "time": "10:00",
+   "id": 661951,
+   "friendly": false
+  },
+  {
+   "home": "샌디에이고 FC",
+   "away": "FC 댈러스",
+   "date": "2027-03-07",
+   "time": "12:00",
+   "id": 661956,
+   "friendly": false
+  },
+  {
+   "home": "LA 갤럭시",
+   "away": "산호세 어스퀘이크스",
+   "date": "2027-03-07",
+   "time": "12:00",
+   "id": 661955,
+   "friendly": false
+  },
+  {
+   "home": "로스앤젤레스 FC",
+   "away": "밴쿠버 화이트캡스",
+   "date": "2027-03-07",
+   "time": "12:00",
+   "id": 661954,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 레드불스",
+   "away": "애틀랜타 유나이티드",
+   "date": "2027-03-08",
+   "time": "04:00",
+   "id": 661957,
+   "friendly": false
+  },
+  {
+   "home": "CF 몬트리올",
+   "away": "DC 유나이티드",
+   "date": "2027-03-08",
+   "time": "06:00",
+   "id": 661958,
+   "friendly": false
+  },
+  {
+   "home": "시애틀 사운더스",
+   "away": "샌디에이고 FC",
+   "date": "2027-03-11",
+   "time": "12:00",
+   "id": 661959,
+   "friendly": false
+  },
+  {
+   "home": "미네소타 유나이티드",
+   "away": "로스앤젤레스 FC",
+   "date": "2027-03-14",
+   "time": "03:00",
+   "id": 661960,
+   "friendly": false
+  },
+  {
+   "home": "휴스턴 다이나모",
+   "away": "LA 갤럭시",
+   "date": "2027-03-14",
+   "time": "05:00",
+   "id": 661963,
+   "friendly": false
+  },
+  {
+   "home": "올랜도 시티",
+   "away": "콜럼버스 크루",
+   "date": "2027-03-14",
+   "time": "05:00",
+   "id": 661962,
+   "friendly": false
+  },
+  {
+   "home": "샬럿 FC",
+   "away": "시카고 파이어",
+   "date": "2027-03-14",
+   "time": "05:00",
+   "id": 661961,
+   "friendly": false
+  },
+  {
+   "home": "필라델피아 유니온",
+   "away": "뉴잉글랜드 레볼루션",
+   "date": "2027-03-14",
+   "time": "07:00",
+   "id": 661964,
+   "friendly": false
+  },
+  {
+   "home": "시애틀 사운더스",
+   "away": "스포르팅 캔자스시티",
+   "date": "2027-03-14",
+   "time": "09:00",
+   "id": 661968,
+   "friendly": false
+  },
+  {
+   "home": "DC 유나이티드",
+   "away": "FC 신시내티",
+   "date": "2027-03-14",
+   "time": "09:00",
+   "id": 661967,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 시티 FC",
+   "away": "토론토 FC",
+   "date": "2027-03-14",
+   "time": "09:00",
+   "id": 661966,
+   "friendly": false
+  },
+  {
+   "home": "인터 마이애미",
+   "away": "뉴욕 레드불스",
+   "date": "2027-03-14",
+   "time": "09:00",
+   "id": 661965,
+   "friendly": false
+  },
+  {
+   "home": "FC 댈러스",
+   "away": "콜로라도 래피즈",
+   "date": "2027-03-14",
+   "time": "10:00",
+   "id": 661970,
+   "friendly": false
+  },
+  {
+   "home": "내슈빌 SC",
+   "away": "애틀랜타 유나이티드",
+   "date": "2027-03-14",
+   "time": "10:00",
+   "id": 661969,
+   "friendly": false
+  },
+  {
+   "home": "밴쿠버 화이트캡스",
+   "away": "샌디에이고 FC",
+   "date": "2027-03-14",
+   "time": "11:00",
+   "id": 661971,
+   "friendly": false
+  },
+  {
+   "home": "산호세 어스퀘이크스",
+   "away": "리얼 솔트레이크",
+   "date": "2027-03-14",
+   "time": "12:00",
+   "id": 661973,
+   "friendly": false
+  },
+  {
+   "home": "포틀랜드 팀버스",
+   "away": "오스틴 FC",
+   "date": "2027-03-14",
+   "time": "12:00",
+   "id": 661972,
+   "friendly": false
+  },
+  {
+   "home": "필라델피아 유니온",
+   "away": "CF 몬트리올",
+   "date": "2027-03-18",
+   "time": "08:00",
+   "id": 661975,
+   "friendly": false
+  },
+  {
+   "home": "콜럼버스 크루",
+   "away": "애틀랜타 유나이티드",
+   "date": "2027-03-18",
+   "time": "08:00",
+   "id": 661974,
+   "friendly": false
+  },
+  {
+   "home": "산호세 어스퀘이크스",
+   "away": "미네소타 유나이티드",
+   "date": "2027-03-18",
+   "time": "11:00",
+   "id": 661977,
+   "friendly": false
+  },
+  {
+   "home": "로스앤젤레스 FC",
+   "away": "스포르팅 캔자스시티",
+   "date": "2027-03-18",
+   "time": "11:00",
+   "id": 661976,
+   "friendly": false
+  },
+  {
+   "home": "토론토 FC",
+   "away": "필라델피아 유니온",
+   "date": "2027-03-21",
+   "time": "02:00",
+   "id": 661978,
+   "friendly": false
+  },
+  {
+   "home": "시카고 파이어",
+   "away": "인터 마이애미",
+   "date": "2027-03-21",
+   "time": "04:00",
+   "id": 661979,
+   "friendly": false
+  },
+  {
+   "home": "세인트루이스 시티",
+   "away": "로스앤젤레스 FC",
+   "date": "2027-03-21",
+   "time": "06:00",
+   "id": 661980,
+   "friendly": false
+  },
+  {
+   "home": "콜럼버스 크루",
+   "away": "DC 유나이티드",
+   "date": "2027-03-21",
+   "time": "08:00",
+   "id": 661984,
+   "friendly": false
+  },
+  {
+   "home": "애틀랜타 유나이티드",
+   "away": "샬럿 FC",
+   "date": "2027-03-21",
+   "time": "08:00",
+   "id": 661983,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 레드불스",
+   "away": "올랜도 시티",
+   "date": "2027-03-21",
+   "time": "08:00",
+   "id": 661982,
+   "friendly": false
+  },
+  {
+   "home": "FC 신시내티",
+   "away": "내슈빌 SC",
+   "date": "2027-03-21",
+   "time": "08:00",
+   "id": 661981,
+   "friendly": false
+  },
+  {
+   "home": "스포르팅 캔자스시티",
+   "away": "산호세 어스퀘이크스",
+   "date": "2027-03-21",
+   "time": "09:00",
+   "id": 661986,
+   "friendly": false
+  },
+  {
+   "home": "콜로라도 래피즈",
+   "away": "미네소타 유나이티드",
+   "date": "2027-03-21",
+   "time": "09:00",
+   "id": 661985,
+   "friendly": false
+  },
+  {
+   "home": "리얼 솔트레이크",
+   "away": "FC 댈러스",
+   "date": "2027-03-21",
+   "time": "10:00",
+   "id": 661987,
+   "friendly": false
+  },
+  {
+   "home": "샌디에이고 FC",
+   "away": "오스틴 FC",
+   "date": "2027-03-21",
+   "time": "11:00",
+   "id": 661990,
+   "friendly": false
+  },
+  {
+   "home": "LA 갤럭시",
+   "away": "포틀랜드 팀버스",
+   "date": "2027-03-21",
+   "time": "11:00",
+   "id": 661989,
+   "friendly": false
+  },
+  {
+   "home": "밴쿠버 화이트캡스",
+   "away": "시애틀 사운더스",
+   "date": "2027-03-21",
+   "time": "11:00",
+   "id": 661988,
+   "friendly": false
+  },
+  {
+   "home": "뉴잉글랜드 레볼루션",
+   "away": "CF 몬트리올",
+   "date": "2027-03-22",
+   "time": "05:00",
+   "id": 661991,
+   "friendly": false
+  },
+  {
+   "home": "미네소타 유나이티드",
+   "away": "샌디에이고 FC",
+   "date": "2027-03-28",
+   "time": "04:00",
+   "id": 661993,
+   "friendly": false
+  },
+  {
+   "home": "스포르팅 캔자스시티",
+   "away": "LA 갤럭시",
+   "date": "2027-03-28",
+   "time": "04:00",
+   "id": 661992,
+   "friendly": false
+  },
+  {
+   "home": "뉴잉글랜드 레볼루션",
+   "away": "인터 마이애미",
+   "date": "2027-03-28",
+   "time": "06:00",
+   "id": 661994,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 시티 FC",
+   "away": "DC 유나이티드",
+   "date": "2027-03-28",
+   "time": "08:00",
+   "id": 661999,
+   "friendly": false
+  },
+  {
+   "home": "콜럼버스 크루",
+   "away": "CF 몬트리올",
+   "date": "2027-03-28",
+   "time": "08:00",
+   "id": 661998,
+   "friendly": false
+  },
+  {
+   "home": "필라델피아 유니온",
+   "away": "샬럿 FC",
+   "date": "2027-03-28",
+   "time": "08:00",
+   "id": 661997,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 레드불스",
+   "away": "FC 신시내티",
+   "date": "2027-03-28",
+   "time": "08:00",
+   "id": 661996,
+   "friendly": false
+  },
+  {
+   "home": "올랜도 시티",
+   "away": "내슈빌 SC",
+   "date": "2027-03-28",
+   "time": "08:00",
+   "id": 661995,
+   "friendly": false
+  },
+  {
+   "home": "콜로라도 래피즈",
+   "away": "시애틀 사운더스",
+   "date": "2027-03-28",
+   "time": "09:00",
+   "id": 662003,
+   "friendly": false
+  },
+  {
+   "home": "FC 댈러스",
+   "away": "밴쿠버 화이트캡스",
+   "date": "2027-03-28",
+   "time": "09:00",
+   "id": 662002,
+   "friendly": false
+  },
+  {
+   "home": "오스틴 FC",
+   "away": "로스앤젤레스 FC",
+   "date": "2027-03-28",
+   "time": "09:00",
+   "id": 662001,
+   "friendly": false
+  },
+  {
+   "home": "시카고 파이어",
+   "away": "애틀랜타 유나이티드",
+   "date": "2027-03-28",
+   "time": "09:00",
+   "id": 662000,
+   "friendly": false
+  },
+  {
+   "home": "리얼 솔트레이크",
+   "away": "세인트루이스 시티",
+   "date": "2027-03-28",
+   "time": "10:00",
+   "id": 662004,
+   "friendly": false
+  },
+  {
+   "home": "포틀랜드 팀버스",
+   "away": "휴스턴 다이나모",
+   "date": "2027-03-28",
+   "time": "11:00",
+   "id": 662005,
+   "friendly": false
+  },
+  {
+   "home": "애틀랜타 유나이티드",
+   "away": "뉴욕 시티 FC",
+   "date": "2027-04-01",
+   "time": "08:00",
+   "id": 662006,
+   "friendly": false
+  },
+  {
+   "home": "세인트루이스 시티",
+   "away": "밴쿠버 화이트캡스",
+   "date": "2027-04-01",
+   "time": "09:00",
+   "id": 662009,
+   "friendly": false
+  },
+  {
+   "home": "내슈빌 SC",
+   "away": "콜럼버스 크루",
+   "date": "2027-04-01",
+   "time": "09:00",
+   "id": 662008,
+   "friendly": false
+  },
+  {
+   "home": "인터 마이애미",
+   "away": "DC 유나이티드",
+   "date": "2027-04-01",
+   "time": "09:00",
+   "id": 662007,
+   "friendly": false
+  },
+  {
+   "home": "CF 몬트리올",
+   "away": "애틀랜타 유나이티드",
+   "date": "2027-04-04",
+   "time": "04:00",
+   "id": 662010,
+   "friendly": false
+  },
+  {
+   "home": "필라델피아 유니온",
+   "away": "FC 신시내티",
+   "date": "2027-04-04",
+   "time": "06:00",
+   "id": 662011,
+   "friendly": false
+  },
+  {
+   "home": "밴쿠버 화이트캡스",
+   "away": "리얼 솔트레이크",
+   "date": "2027-04-04",
+   "time": "08:00",
+   "id": 662015,
+   "friendly": false
+  },
+  {
+   "home": "샬럿 FC",
+   "away": "뉴욕 레드불스",
+   "date": "2027-04-04",
+   "time": "08:00",
+   "id": 662014,
+   "friendly": false
+  },
+  {
+   "home": "DC 유나이티드",
+   "away": "올랜도 시티",
+   "date": "2027-04-04",
+   "time": "08:00",
+   "id": 662013,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 시티 FC",
+   "away": "콜럼버스 크루",
+   "date": "2027-04-04",
+   "time": "08:00",
+   "id": 662012,
+   "friendly": false
+  },
+  {
+   "home": "스포르팅 캔자스시티",
+   "away": "세인트루이스 시티",
+   "date": "2027-04-04",
+   "time": "09:00",
+   "id": 662019,
+   "friendly": false
+  },
+  {
+   "home": "휴스턴 다이나모",
+   "away": "오스틴 FC",
+   "date": "2027-04-04",
+   "time": "09:00",
+   "id": 662018,
+   "friendly": false
+  },
+  {
+   "home": "내슈빌 SC",
+   "away": "토론토 FC",
+   "date": "2027-04-04",
+   "time": "09:00",
+   "id": 662017,
+   "friendly": false
+  },
+  {
+   "home": "시카고 파이어",
+   "away": "뉴잉글랜드 레볼루션",
+   "date": "2027-04-04",
+   "time": "09:00",
+   "id": 662016,
+   "friendly": false
+  },
+  {
+   "home": "산호세 어스퀘이크스",
+   "away": "콜로라도 래피즈",
+   "date": "2027-04-04",
+   "time": "11:00",
+   "id": 662023,
+   "friendly": false
+  },
+  {
+   "home": "시애틀 사운더스",
+   "away": "포틀랜드 팀버스",
+   "date": "2027-04-04",
+   "time": "11:00",
+   "id": 662022,
+   "friendly": false
+  },
+  {
+   "home": "LA 갤럭시",
+   "away": "미네소타 유나이티드",
+   "date": "2027-04-04",
+   "time": "11:00",
+   "id": 662021,
+   "friendly": false
+  },
+  {
+   "home": "로스앤젤레스 FC",
+   "away": "FC 댈러스",
+   "date": "2027-04-04",
+   "time": "11:00",
+   "id": 662020,
+   "friendly": false
+  },
+  {
+   "home": "토론토 FC",
+   "away": "샬럿 FC",
+   "date": "2027-04-08",
+   "time": "08:00",
+   "id": 662027,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 레드불스",
+   "away": "CF 몬트리올",
+   "date": "2027-04-08",
+   "time": "08:00",
+   "id": 662026,
+   "friendly": false
+  },
+  {
+   "home": "올랜도 시티",
+   "away": "필라델피아 유니온",
+   "date": "2027-04-08",
+   "time": "08:00",
+   "id": 662025,
+   "friendly": false
+  },
+  {
+   "home": "FC 신시내티",
+   "away": "시카고 파이어",
+   "date": "2027-04-08",
+   "time": "08:00",
+   "id": 662024,
+   "friendly": false
+  },
+  {
+   "home": "오스틴 FC",
+   "away": "산호세 어스퀘이크스",
+   "date": "2027-04-08",
+   "time": "09:00",
+   "id": 662029,
+   "friendly": false
+  },
+  {
+   "home": "미네소타 유나이티드",
+   "away": "포틀랜드 팀버스",
+   "date": "2027-04-08",
+   "time": "09:00",
+   "id": 662028,
+   "friendly": false
+  },
+  {
+   "home": "콜로라도 래피즈",
+   "away": "휴스턴 다이나모",
+   "date": "2027-04-08",
+   "time": "10:00",
+   "id": 662032,
+   "friendly": false
+  },
+  {
+   "home": "샌디에이고 FC",
+   "away": "스포르팅 캔자스시티",
+   "date": "2027-04-08",
+   "time": "10:00",
+   "id": 662031,
+   "friendly": false
+  },
+  {
+   "home": "리얼 솔트레이크",
+   "away": "LA 갤럭시",
+   "date": "2027-04-08",
+   "time": "10:00",
+   "id": 662030,
+   "friendly": false
+  },
+  {
+   "home": "시애틀 사운더스",
+   "away": "로스앤젤레스 FC",
+   "date": "2027-04-08",
+   "time": "11:00",
+   "id": 662033,
+   "friendly": false
+  },
+  {
+   "home": "토론토 FC",
+   "away": "뉴욕 레드불스",
+   "date": "2027-04-11",
+   "time": "04:00",
+   "id": 662035,
+   "friendly": false
+  },
+  {
+   "home": "CF 몬트리올",
+   "away": "뉴욕 시티 FC",
+   "date": "2027-04-11",
+   "time": "04:00",
+   "id": 662034,
+   "friendly": false
+  },
+  {
+   "home": "미네소타 유나이티드",
+   "away": "세인트루이스 시티",
+   "date": "2027-04-11",
+   "time": "06:00",
+   "id": 662036,
+   "friendly": false
+  },
+  {
+   "home": "DC 유나이티드",
+   "away": "필라델피아 유니온",
+   "date": "2027-04-11",
+   "time": "08:00",
+   "id": 662040,
+   "friendly": false
+  },
+  {
+   "home": "FC 신시내티",
+   "away": "뉴잉글랜드 레볼루션",
+   "date": "2027-04-11",
+   "time": "08:00",
+   "id": 662039,
+   "friendly": false
+  },
+  {
+   "home": "애틀랜타 유나이티드",
+   "away": "올랜도 시티",
+   "date": "2027-04-11",
+   "time": "08:00",
+   "id": 662038,
+   "friendly": false
+  },
+  {
+   "home": "인터 마이애미",
+   "away": "샬럿 FC",
+   "date": "2027-04-11",
+   "time": "08:00",
+   "id": 662037,
+   "friendly": false
+  },
+  {
+   "home": "FC 댈러스",
+   "away": "산호세 어스퀘이크스",
+   "date": "2027-04-11",
+   "time": "09:00",
+   "id": 662043,
+   "friendly": false
+  },
+  {
+   "home": "휴스턴 다이나모",
+   "away": "시애틀 사운더스",
+   "date": "2027-04-11",
+   "time": "09:00",
+   "id": 662042,
+   "friendly": false
+  },
+  {
+   "home": "시카고 파이어",
+   "away": "콜럼버스 크루",
+   "date": "2027-04-11",
+   "time": "09:00",
+   "id": 662041,
+   "friendly": false
+  },
+  {
+   "home": "리얼 솔트레이크",
+   "away": "스포르팅 캔자스시티",
+   "date": "2027-04-11",
+   "time": "10:00",
+   "id": 662044,
+   "friendly": false
+  },
+  {
+   "home": "샌디에이고 FC",
+   "away": "포틀랜드 팀버스",
+   "date": "2027-04-11",
+   "time": "11:00",
+   "id": 662047,
+   "friendly": false
+  },
+  {
+   "home": "밴쿠버 화이트캡스",
+   "away": "오스틴 FC",
+   "date": "2027-04-11",
+   "time": "11:00",
+   "id": 662046,
+   "friendly": false
+  },
+  {
+   "home": "LA 갤럭시",
+   "away": "로스앤젤레스 FC",
+   "date": "2027-04-11",
+   "time": "11:00",
+   "id": 662045,
+   "friendly": false
+  },
+  {
+   "home": "애틀랜타 유나이티드",
+   "away": "FC 신시내티",
+   "date": "2027-04-18",
+   "time": "04:00",
+   "id": 662049,
+   "friendly": false
+  },
+  {
+   "home": "CF 몬트리올",
+   "away": "시카고 파이어",
+   "date": "2027-04-18",
+   "time": "04:00",
+   "id": 662048,
+   "friendly": false
+  },
+  {
+   "home": "올랜도 시티",
+   "away": "인터 마이애미",
+   "date": "2027-04-18",
+   "time": "06:00",
+   "id": 662050,
+   "friendly": false
+  },
+  {
+   "home": "DC 유나이티드",
+   "away": "토론토 FC",
+   "date": "2027-04-18",
+   "time": "08:00",
+   "id": 662054,
+   "friendly": false
+  },
+  {
+   "home": "뉴잉글랜드 레볼루션",
+   "away": "뉴욕 시티 FC",
+   "date": "2027-04-18",
+   "time": "08:00",
+   "id": 662053,
+   "friendly": false
+  },
+  {
+   "home": "콜럼버스 크루",
+   "away": "뉴욕 레드불스",
+   "date": "2027-04-18",
+   "time": "08:00",
+   "id": 662052,
+   "friendly": false
+  },
+  {
+   "home": "샬럿 FC",
+   "away": "내슈빌 SC",
+   "date": "2027-04-18",
+   "time": "08:00",
+   "id": 662051,
+   "friendly": false
+  },
+  {
+   "home": "세인트루이스 시티",
+   "away": "콜로라도 래피즈",
+   "date": "2027-04-18",
+   "time": "09:00",
+   "id": 662057,
+   "friendly": false
+  },
+  {
+   "home": "오스틴 FC",
+   "away": "스포르팅 캔자스시티",
+   "date": "2027-04-18",
+   "time": "09:00",
+   "id": 662056,
+   "friendly": false
+  },
+  {
+   "home": "시애틀 사운더스",
+   "away": "FC 댈러스",
+   "date": "2027-04-18",
+   "time": "09:00",
+   "id": 662055,
+   "friendly": false
+  },
+  {
+   "home": "리얼 솔트레이크",
+   "away": "미네소타 유나이티드",
+   "date": "2027-04-18",
+   "time": "10:00",
+   "id": 662058,
+   "friendly": false
+  },
+  {
+   "home": "산호세 어스퀘이크스",
+   "away": "샌디에이고 FC",
+   "date": "2027-04-18",
+   "time": "11:00",
+   "id": 662060,
+   "friendly": false
+  },
+  {
+   "home": "포틀랜드 팀버스",
+   "away": "밴쿠버 화이트캡스",
+   "date": "2027-04-18",
+   "time": "11:00",
+   "id": 662059,
+   "friendly": false
+  },
+  {
+   "home": "로스앤젤레스 FC",
+   "away": "휴스턴 다이나모",
+   "date": "2027-04-19",
+   "time": "10:00",
+   "id": 662061,
+   "friendly": false
+  },
+  {
+   "home": "샬럿 FC",
+   "away": "DC 유나이티드",
+   "date": "2027-04-22",
+   "time": "08:00",
+   "id": 662067,
+   "friendly": false
+  },
+  {
+   "home": "뉴잉글랜드 레볼루션",
+   "away": "애틀랜타 유나이티드",
+   "date": "2027-04-22",
+   "time": "08:00",
+   "id": 662066,
+   "friendly": false
+  },
+  {
+   "home": "FC 신시내티",
+   "away": "토론토 FC",
+   "date": "2027-04-22",
+   "time": "08:00",
+   "id": 662065,
+   "friendly": false
+  },
+  {
+   "home": "필라델피아 유니온",
+   "away": "뉴욕 레드불스",
+   "date": "2027-04-22",
+   "time": "08:00",
+   "id": 662064,
+   "friendly": false
+  },
+  {
+   "home": "CF 몬트리올",
+   "away": "내슈빌 SC",
+   "date": "2027-04-22",
+   "time": "08:00",
+   "id": 662063,
+   "friendly": false
+  },
+  {
+   "home": "콜럼버스 크루",
+   "away": "인터 마이애미",
+   "date": "2027-04-22",
+   "time": "08:00",
+   "id": 662062,
+   "friendly": false
+  },
+  {
+   "home": "세인트루이스 시티",
+   "away": "산호세 어스퀘이크스",
+   "date": "2027-04-22",
+   "time": "09:00",
+   "id": 662071,
+   "friendly": false
+  },
+  {
+   "home": "스포르팅 캔자스시티",
+   "away": "FC 댈러스",
+   "date": "2027-04-22",
+   "time": "09:00",
+   "id": 662070,
+   "friendly": false
+  },
+  {
+   "home": "휴스턴 다이나모",
+   "away": "샌디에이고 FC",
+   "date": "2027-04-22",
+   "time": "09:00",
+   "id": 662069,
+   "friendly": false
+  },
+  {
+   "home": "시카고 파이어",
+   "away": "뉴욕 시티 FC",
+   "date": "2027-04-22",
+   "time": "09:00",
+   "id": 662068,
+   "friendly": false
+  },
+  {
+   "home": "포틀랜드 팀버스",
+   "away": "콜로라도 래피즈",
+   "date": "2027-04-22",
+   "time": "11:00",
+   "id": 662075,
+   "friendly": false
+  },
+  {
+   "home": "밴쿠버 화이트캡스",
+   "away": "미네소타 유나이티드",
+   "date": "2027-04-22",
+   "time": "11:00",
+   "id": 662074,
+   "friendly": false
+  },
+  {
+   "home": "LA 갤럭시",
+   "away": "시애틀 사운더스",
+   "date": "2027-04-22",
+   "time": "11:00",
+   "id": 662073,
+   "friendly": false
+  },
+  {
+   "home": "로스앤젤레스 FC",
+   "away": "리얼 솔트레이크",
+   "date": "2027-04-22",
+   "time": "11:00",
+   "id": 662072,
+   "friendly": false
+  },
+  {
+   "home": "토론토 FC",
+   "away": "뉴잉글랜드 레볼루션",
+   "date": "2027-04-25",
+   "time": "04:00",
+   "id": 662077,
+   "friendly": false
+  },
+  {
+   "home": "CF 몬트리올",
+   "away": "올랜도 시티",
+   "date": "2027-04-25",
+   "time": "04:00",
+   "id": 662076,
+   "friendly": false
+  },
+  {
+   "home": "FC 신시내티",
+   "away": "콜럼버스 크루",
+   "date": "2027-04-25",
+   "time": "06:00",
+   "id": 662078,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 시티 FC",
+   "away": "샬럿 FC",
+   "date": "2027-04-25",
+   "time": "08:00",
+   "id": 662081,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 레드불스",
+   "away": "시카고 파이어",
+   "date": "2027-04-25",
+   "time": "08:00",
+   "id": 662080,
+   "friendly": false
+  },
+  {
+   "home": "인터 마이애미",
+   "away": "필라델피아 유니온",
+   "date": "2027-04-25",
+   "time": "08:00",
+   "id": 662079,
+   "friendly": false
+  },
+  {
+   "home": "FC 댈러스",
+   "away": "휴스턴 다이나모",
+   "date": "2027-04-25",
+   "time": "09:00",
+   "id": 662084,
+   "friendly": false
+  },
+  {
+   "home": "미네소타 유나이티드",
+   "away": "오스틴 FC",
+   "date": "2027-04-25",
+   "time": "09:00",
+   "id": 662083,
+   "friendly": false
+  },
+  {
+   "home": "내슈빌 SC",
+   "away": "DC 유나이티드",
+   "date": "2027-04-25",
+   "time": "09:00",
+   "id": 662082,
+   "friendly": false
+  },
+  {
+   "home": "콜로라도 래피즈",
+   "away": "스포르팅 캔자스시티",
+   "date": "2027-04-25",
+   "time": "10:00",
+   "id": 662086,
+   "friendly": false
+  },
+  {
+   "home": "리얼 솔트레이크",
+   "away": "포틀랜드 팀버스",
+   "date": "2027-04-25",
+   "time": "10:00",
+   "id": 662085,
+   "friendly": false
+  },
+  {
+   "home": "샌디에이고 FC",
+   "away": "세인트루이스 시티",
+   "date": "2027-04-25",
+   "time": "11:00",
+   "id": 662089,
+   "friendly": false
+  },
+  {
+   "home": "밴쿠버 화이트캡스",
+   "away": "LA 갤럭시",
+   "date": "2027-04-25",
+   "time": "11:00",
+   "id": 662088,
+   "friendly": false
+  },
+  {
+   "home": "산호세 어스퀘이크스",
+   "away": "로스앤젤레스 FC",
+   "date": "2027-04-25",
+   "time": "11:00",
+   "id": 662087,
+   "friendly": false
+  },
+  {
+   "home": "DC 유나이티드",
+   "away": "애틀랜타 유나이티드",
+   "date": "2027-05-02",
+   "time": "04:00",
+   "id": 662090,
+   "friendly": false
+  },
+  {
+   "home": "시애틀 사운더스",
+   "away": "산호세 어스퀘이크스",
+   "date": "2027-05-02",
+   "time": "06:00",
+   "id": 662092,
+   "friendly": false
+  },
+  {
+   "home": "콜럼버스 크루",
+   "away": "샬럿 FC",
+   "date": "2027-05-02",
+   "time": "06:00",
+   "id": 662091,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 레드불스",
+   "away": "뉴잉글랜드 레볼루션",
+   "date": "2027-05-02",
+   "time": "08:00",
+   "id": 662095,
+   "friendly": false
+  },
+  {
+   "home": "올랜도 시티",
+   "away": "뉴욕 시티 FC",
+   "date": "2027-05-02",
+   "time": "08:00",
+   "id": 662094,
+   "friendly": false
+  },
+  {
+   "home": "필라델피아 유니온",
+   "away": "내슈빌 SC",
+   "date": "2027-05-02",
+   "time": "08:00",
+   "id": 662093,
+   "friendly": false
+  },
+  {
+   "home": "스포르팅 캔자스시티",
+   "away": "포틀랜드 팀버스",
+   "date": "2027-05-02",
+   "time": "09:00",
+   "id": 662101,
+   "friendly": false
+  },
+  {
+   "home": "오스틴 FC",
+   "away": "리얼 솔트레이크",
+   "date": "2027-05-02",
+   "time": "09:00",
+   "id": 662100,
+   "friendly": false
+  },
+  {
+   "home": "FC 댈러스",
+   "away": "세인트루이스 시티",
+   "date": "2027-05-02",
+   "time": "09:00",
+   "id": 662099,
+   "friendly": false
+  },
+  {
+   "home": "휴스턴 다이나모",
+   "away": "미네소타 유나이티드",
+   "date": "2027-05-02",
+   "time": "09:00",
+   "id": 662098,
+   "friendly": false
+  },
+  {
+   "home": "시카고 파이어",
+   "away": "토론토 FC",
+   "date": "2027-05-02",
+   "time": "09:00",
+   "id": 662097,
+   "friendly": false
+  },
+  {
+   "home": "인터 마이애미",
+   "away": "CF 몬트리올",
+   "date": "2027-05-02",
+   "time": "09:00",
+   "id": 662096,
+   "friendly": false
+  },
+  {
+   "home": "샌디에이고 FC",
+   "away": "LA 갤럭시",
+   "date": "2027-05-02",
+   "time": "11:00",
+   "id": 662103,
+   "friendly": false
+  },
+  {
+   "home": "로스앤젤레스 FC",
+   "away": "콜로라도 래피즈",
+   "date": "2027-05-02",
+   "time": "11:00",
+   "id": 662102,
+   "friendly": false
+  },
+  {
+   "home": "뉴잉글랜드 레볼루션",
+   "away": "콜럼버스 크루",
+   "date": "2027-05-09",
+   "time": "06:00",
+   "id": 662110,
+   "friendly": false
+  },
+  {
+   "home": "뉴욕 시티 FC",
+   "away": "뉴욕 레드불스",
+   "date": "2027-05-09",
+   "time": "06:00",
+   "id": 662109,
+   "friendly": false
+  },
+  {
+   "home": "CF 몬트리올",
+   "away": "FC 신시내티",
+   "date": "2027-05-09",
+   "time": "06:00",
+   "id": 662108,
+   "friendly": false
+  },
+  {
+   "home": "샬럿 FC",
+   "away": "올랜도 시티",
+   "date": "2027-05-09",
+   "time": "06:00",
+   "id": 662107,
+   "friendly": false
+  },
+  {
+   "home": "애틀랜타 유나이티드",
+   "away": "필라델피아 유니온",
+   "date": "2027-05-09",
+   "time": "06:00",
+   "id": 662106,
+   "friendly": false
+  },
+  {
+   "home": "내슈빌 SC",
+   "away": "시카고 파이어",
+   "date": "2027-05-09",
+   "time": "06:00",
+   "id": 662105,
+   "friendly": false
+  },
+  {
+   "home": "토론토 FC",
+   "away": "인터 마이애미",
+   "date": "2027-05-09",
+   "time": "06:00",
+   "id": 662104,
+   "friendly": false
+  },
+  {
+   "home": "리얼 솔트레이크",
+   "away": "휴스턴 다이나모",
+   "date": "2027-05-09",
+   "time": "09:00",
+   "id": 662117,
+   "friendly": false
+  },
+  {
+   "home": "콜로라도 래피즈",
+   "away": "샌디에이고 FC",
+   "date": "2027-05-09",
+   "time": "09:00",
+   "id": 662116,
+   "friendly": false
+  },
+  {
+   "home": "미네소타 유나이티드",
+   "away": "FC 댈러스",
+   "date": "2027-05-09",
+   "time": "09:00",
+   "id": 662115,
+   "friendly": false
+  },
+  {
+   "home": "세인트루이스 시티",
+   "away": "시애틀 사운더스",
+   "date": "2027-05-09",
+   "time": "09:00",
+   "id": 662114,
+   "friendly": false
+  },
+  {
+   "home": "LA 갤럭시",
+   "away": "오스틴 FC",
+   "date": "2027-05-09",
+   "time": "09:00",
+   "id": 662113,
+   "friendly": false
+  },
+  {
+   "home": "산호세 어스퀘이크스",
+   "away": "밴쿠버 화이트캡스",
+   "date": "2027-05-09",
+   "time": "09:00",
+   "id": 662112,
+   "friendly": false
+  },
+  {
+   "home": "포틀랜드 팀버스",
+   "away": "로스앤젤레스 FC",
+   "date": "2027-05-09",
+   "time": "09:00",
+   "id": 662111,
+   "friendly": false
+  }
+ ]
 }
